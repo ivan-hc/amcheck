@@ -1,4 +1,3 @@
-bat-extras
 bypass-cors
 claude-code-trace
 frag
@@ -17,4 +16,7 @@ pocketpaw
 repetier-host
 rustled-4k
 sai
-switch
+vhc-viewer-wayland
+vhc-viewer-x11
+vrew
+wine
