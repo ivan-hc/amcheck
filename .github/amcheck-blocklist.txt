@@ -2,8 +2,8 @@
 # against app names. A match means "do not install; record as excluded".
 # Lines starting with # are comments.
 #SAMPLE
-#mudlet|openxcom|vhc-viewer-wayland|vhc-viewer-x11
+mudlet|openxcom|vhc-viewer-wayland|vhc-viewer-x11
 #SAMPLE
 #^(SAMPLE|SAMPLE)$
-#wine
+#SAMPLE
 #SAMPLE
