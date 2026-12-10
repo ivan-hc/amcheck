@@ -1,0 +1,9 @@
+# Base plus libfuse2, for the FUSE mount mode only (REQ_APPIMAGE_MODE=mount).
+# The requirement check's base has no FUSE on purpose: a missing libfuse is a
+# requirement the check reports (and FUSE2 comes from the AM string rule).
+FROM amcheck-req-base:local
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends libfuse2t64 \
+ && rm -rf /var/lib/apt/lists/*
+RUN dpkg-query -W -f='${Package}=${Version}\n' | sort > /etc/amcheck-packages.txt

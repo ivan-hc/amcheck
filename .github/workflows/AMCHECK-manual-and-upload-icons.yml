@@ -28,6 +28,16 @@ on:
         required: false
         default: ''
         type: integer
+      measure:
+        description: "Size, kind and requirement check (true by default; false skips it)"
+        required: true
+        default: true
+        type: boolean
+      open_pr:
+        description: "Open a PR to the site with the new size and requirements fields (needs secrets PLA_APP_ID and PLA_APP_KEY)"
+        required: true
+        default: false
+        type: boolean
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -48,4 +58,6 @@ jobs:
       retest_excluded: ${{ inputs.retest_excluded == true && 'true' || 'false' }}
       what_test: ${{ inputs.what_test }}
       how_many: ${{ inputs.how_many }}
+      measure: ${{ (github.event_name == 'workflow_dispatch' && inputs.measure == false) && 'never' || 'always' }}
+      open_pr: ${{ inputs.open_pr == true && 'true' || 'false' }}
     secrets: inherit

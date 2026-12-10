@@ -1,0 +1,8 @@
+# Base plus binutils (readelf, strings) for evidence.sh. Used only to read the main
+# executable; binutils adds no shared libraries, so the requirement check is unaffected.
+FROM amcheck-req-base:local
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends binutils \
+ && rm -rf /var/lib/apt/lists/*
+RUN dpkg-query -W -f='${Package}=${Version}\n' | sort > /etc/amcheck-packages.txt

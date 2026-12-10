@@ -1,0 +1,21 @@
+Golden inputs for test-write-back.sh. Every value is a measured output.
+
+007/   Nemo-010/amcheck-measure results/ on main from run 47049584708 (measure=always, success):
+       static-missing (ldd found missing libraries, so no runtime check and no probe),
+       requires-raw, requires, sizes (fuse2=yes). probes is empty: the probe was skipped.
+       (measure=always, success): sizes, requires-raw, probes, requires.
+       Probe for 007: opengl=needs_libraries_from_host, first missing
+       opengl_missing=libglib-2.0.so.0 (also in its run log: "error while
+       loading shared libraries: libglib-2.0.so.0").
+zk/    from run 47009505901 (zk job log):
+         "zk dload=11082007 install=19434125 appimage=no"
+         "requires zk: raw=[] entries=[]"
+       zk is a CLI app: no probe.
+fx-gl/ a compiled program that dlopens libGL.so.1 and sleeps. Its
+       requirement check and probe were run locally, with probe-run.sh and
+       requires-run.sh, on the amcheck-req-gl image (ubuntu:24.04 base digest
+       261d8cb4...). Probe: opengl=yes vulkan=no. Raw: libGL.so.1.
+       dload 0 because nothing was downloaded.
+       Its site app file is a test-only copy of zk.
+bad-dload is not a golden input. The test writes a non-numeric size on
+       purpose to check that the write is refused.

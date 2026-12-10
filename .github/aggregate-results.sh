@@ -60,17 +60,89 @@ for LogFile in results/out-* results/job-*/out-*; do
   rm -f "$LogFile" "$jobdir/log-$appname" "$jobdir/ok-$appname" "$jobdir/skip-$appname"
 done
 sort -u results/tested -o results/tested
+# Apps measured in THIS run: results/run-apps, written after the rebuild below.
+# Not kept across runs, so it holds this run's apps only.
+run_apps_tmp=$(mktemp)
+# Size records from measured runs (one line per app, latest run wins).
+# Consumed here, before results/ is rebuilt below.
+for SizeFile in results/size-* results/job-*/size-*; do
+  [ -f "$SizeFile" ] || continue
+  sizeapp=$(awk '{print $1; exit}' "$SizeFile")
+  echo "$sizeapp" >> "$run_apps_tmp"
+  if [ -f results/sizes ]; then awk -v a="$sizeapp" '$1 != a' results/sizes > results/sizes.tmp && mv results/sizes.tmp results/sizes; fi
+  cat "$SizeFile" >> results/sizes
+  rm -f "$SizeFile"
+done
+[ -f results/sizes ] && sort -u results/sizes -o results/sizes
+# results/sized: every app with a size record. Derived from results/sizes, so the
+# two cannot disagree. The sweep measures apps that are not in this list.
+if [ -f results/sizes ]; then
+  awk '{print $1}' results/sizes | LC_ALL=C sort -u > results/sized
+fi
+# Requirement records from measured runs (one line per app, latest run wins):
+#   results/requires      "<app> <REQUIRES entries>"
+#   results/requires-raw  "<app> <sonames the loader reported>"
+#   results/probes        "<app> opengl=<v> vulkan=<v>"
+#   results/evidence      "<app> MAIN=.. NEEDED=.. DLOPEN=.. BUNDLED=.." (evidence.sh)
+# Consumed here, before results/ is rebuilt below.
+upsert_line() {  # upsert_line <file> <app> <line>
+  local f=$1 a=$2 line=$3
+  if [ -f "$f" ]; then awk -v a="$a" '$1 != a' "$f" > "$f.tmp" && mv "$f.tmp" "$f"; fi
+  printf '%s\n' "$line" >> "$f"
+}
+# Two layouts: the chunk outputs in place, and the same after the artifact merge.
+for ReqDir in results/req-* results/job-*/req-*; do
+  [ -d "$ReqDir" ] || continue
+  reqapp=${ReqDir##*/req-}
+  echo "$reqapp" >> "$run_apps_tmp"
+  # Latest run wins, for every app measured in this run. The app's older records are removed
+  # first, then this run's files are added. A step that failed or hit the time limit (requirements-timed.sh)
+  # writes no file, so nothing from an earlier run stands in for it. Its size is not touched.
+  for f in requires requires-raw probes evidence; do
+    if [ -f "results/$f" ]; then
+      awk -v a="$reqapp" '$1 != a' "results/$f" > "results/$f.tmp" && mv "results/$f.tmp" "results/$f"
+    fi
+  done
+  if [ -f "$ReqDir/requires-$reqapp" ]; then
+    upsert_line results/requires "$reqapp" "$reqapp $(paste -sd' ' "$ReqDir/requires-$reqapp")"
+  fi
+  if [ -f "$ReqDir/requires-raw-$reqapp" ]; then
+    upsert_line results/requires-raw "$reqapp" "$reqapp $(paste -sd' ' "$ReqDir/requires-raw-$reqapp")"
+  fi
+  # results/static-missing: one app per line, latest run wins. The app was measured
+  # in this run, so its line is replaced: removed, then added back if the ldd check
+  # found missing libraries this time.
+  if [ -f results/static-missing ]; then
+    awk -v a="$reqapp" '$0 != a' results/static-missing > results/static-missing.tmp && mv results/static-missing.tmp results/static-missing
+  fi
+  if [ -e "$ReqDir/static-missing-$reqapp" ]; then
+    printf '%s\n' "$reqapp" >> results/static-missing
+  fi
+  if [ -f "$ReqDir/evidence-$reqapp" ]; then
+    upsert_line results/evidence "$reqapp" "$(cat "$ReqDir/evidence-$reqapp")"
+  fi
+  if [ -f "$ReqDir/probe-$reqapp" ]; then
+    upsert_line results/probes "$reqapp" "$reqapp $(paste -sd' ' "$ReqDir/probe-$reqapp")"
+  fi
+  rm -rf "$ReqDir"
+done
+for f in requires requires-raw probes static-missing evidence; do
+  [ -f "results/$f" ] && sort -u "results/$f" -o "results/$f"
+done
 mkdir -p /tmp/keep
-for f in tested tested.prev excluded log; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence; do
   [ -f "results/$f" ] && cp "results/$f" "/tmp/keep-$f"
 done
 rm -rf results
 mkdir -p results
-for f in tested tested.prev excluded log; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence; do
   [ -f "/tmp/keep-$f" ] && cp "/tmp/keep-$f" "results/$f"
 done
+# results/run-apps: the apps this run measured, sorted, one per line (may be empty)
+LC_ALL=C sort -u "$run_apps_tmp" | grep -v '^$' > results/run-apps || : > results/run-apps
+rm -f "$run_apps_tmp"
 git add -A results
-if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' | grep -q '^A '; then
+if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' -e 'results/run-apps$' -e 'results/evidence$' | grep -q '^A '; then
   echo "unexpected new tracked file under results/"
   exit 1
 fi

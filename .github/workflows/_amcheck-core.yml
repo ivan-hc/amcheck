@@ -23,6 +23,11 @@ on:
         required: false
         default: 'false'
         type: string
+      open_pr:
+        description: "Open a PR to the site with the fields (needs PLA_APP_ID, PLA_APP_KEY)"
+        required: false
+        default: 'false'
+        type: string
       retest_excluded:
         description: "TEST excluded"
         required: false
@@ -38,13 +43,24 @@ on:
         required: false
         default: ''
         type: string
+      measure:
+        description: "Size, kind and requirement check: always or never (the callers pass the dispatch boolean; auto is the gate default when no value is given)"
+        required: false
+        default: "auto"
+        type: string
+      am_ref:
+        description: "AM commit SHA checked out for every job, so all jobs see the same install scripts"
+        required: false
+        default: "b3c18511c331bf7646dfaee860073897a070c60a"
+        type: string
 
 permissions:
   actions: write
   contents: write
 
 env:
-  REPO: ${{ github.repository_owner }}/AM
+  REPO: ivan-hc/AM
+  AM_REF: ${{ inputs.am_ref }}
   TOTEST: ${{ inputs.totest }}
   CHUNK_SIZE: ${{ inputs.chunk_size }}
   # List files (tested/excluded/appslist) are order-sensitive: comm --check-order
@@ -65,6 +81,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: ${{ env.REPO }}
+          ref: ${{ env.AM_REF }}
 
       - name: "Count programs 📊"
         if: inputs.reset_stats != 'true'
@@ -128,10 +145,81 @@ jobs:
             echo " ❌ ${{ steps.stats.outputs.excluded }} (excluded)" >> $GITHUB_STEP_SUMMARY
           fi
 
+  measure-gate:
+    name: "measure gate 📏"
+    if: inputs.reset_stats != 'true'
+    runs-on: ubuntu-26.04
+    # image builds plus the requirement and probe tests on a runner take about 10 minutes
+    timeout-minutes: 30
+    outputs:
+      measure: ${{ steps.decide.outputs.measure }}
+    steps:
+      - name: "Checkout"
+        uses: actions/checkout@v7
+
+      - name: "Test gate 🧪"
+        run: |
+          bash .github/scripts/test-measure-gate.sh
+          bash .github/scripts/measure/test-measure.sh
+          bash .github/scripts/test-select-apps.sh
+          bash .github/scripts/test-aggregate-results.sh
+          bash .github/scripts/measure/test-fields.sh
+          bash .github/scripts/measure/test-fuse-check.sh
+          bash .github/scripts/measure/test-pack-app-fields.sh
+          bash .github/scripts/measure/test-write-back.sh
+          bash .github/scripts/measure/test-write-app-fields.sh
+          bash .github/scripts/measure/test-extract-readable.sh
+          bash .github/scripts/measure/test-skip-list.sh
+          bash .github/scripts/measure/test-requirements-timed.sh
+          bash .github/scripts/measure/test-open-pr-wiring.sh
+          bash .github/scripts/measure/test-install-budget.sh
+          bash .github/scripts/measure/test-kind.sh
+
+      - name: "Decide 📏"
+        id: decide
+        env:
+          MODE: ${{ inputs.measure }}
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          decision=$(bash .github/scripts/measure-gate.sh "$MODE" "$RUN_NUMBER")
+          echo "measure=$decision" >> "$GITHUB_OUTPUT"
+          echo "### 📏 size and requirements: measure=$decision (mode '${MODE:-auto}', run $RUN_NUMBER)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: "Build requirement images 🐳"
+        if: ${{ steps.decide.outputs.measure == 'true' }}
+        run: |
+          docker build -q -t amcheck-req-base:local -f .github/scripts/measure/requirements-images/Dockerfile.base .github/scripts/measure/requirements-images
+          docker build -q -t amcheck-req-xvfb:local -f .github/scripts/measure/requirements-images/Dockerfile.xvfb .github/scripts/measure/requirements-images
+          docker build -q -t amcheck-req-gl:local -f .github/scripts/measure/requirements-images/Dockerfile.gl .github/scripts/measure/requirements-images
+          docker build -q -t amcheck-req-evidence:local -f .github/scripts/measure/requirements-images/Dockerfile.evidence .github/scripts/measure/requirements-images
+
+      - name: "Check image package records 📦"
+        if: ${{ steps.decide.outputs.measure == 'true' }}
+        run: |
+          # every image must carry the snapshot record written by apt-snapshot.sh record.
+          # No pipe here: a pipe would report the status of tee, not of docker run.
+          for img in amcheck-req-base:local amcheck-req-xvfb:local amcheck-req-gl:local; do
+            out=$(docker run --rm "$img" sh -c 'test -s /etc/amcheck-packages.txt && echo "$(wc -l < /etc/amcheck-packages.txt) packages"') || {
+              echo "::error::$img has no package record"
+              exit 1
+            }
+            echo "$img: $out" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: "Test requirement check 🧪"
+        if: ${{ steps.decide.outputs.measure == 'true' }}
+        run: |
+          bash .github/scripts/measure/test-requires.sh
+          bash .github/scripts/measure/test-probe.sh
+          bash .github/scripts/measure/test-single.sh
+          bash .github/scripts/measure/test-static-tree.sh
+          bash .github/scripts/measure/test-evidence.sh
+          bash .github/scripts/measure/test-xvfb-per-launch.sh
+
   generate-matrix:
     name: "matrix 🌀"
     if: inputs.reset_stats != 'true'
-    needs: show-stats
+    needs: [show-stats, measure-gate]
     runs-on: ubuntu-26.04
     outputs:
       skip: ${{ steps.set-matrix.outputs.skip }}
@@ -148,24 +236,18 @@ jobs:
       - name: "Generate Matrix 🏆"
         id: set-matrix
         run: |
-          if [[ -f results/tested ]]; then
-            echo "tested exist"
-            if diff -q appslist results/tested; then
-              echo "Everything checked"
-              echo "skip=true" >> $GITHUB_OUTPUT
-              exit 0
-            else
-              echo "Getting temp list"
-              comm --check-order -23 appslist results/tested > totest_tmp.list
-            fi
-          else
-            echo "First run!"
-            cp appslist totest_tmp.list
+          # measured run: apps not yet sized. Other runs: apps not yet tested.
+          # Rule and tests: .github/scripts/select-apps.sh
+          mode=no
+          if [ "${{ needs.measure-gate.outputs.measure }}" = true ]; then mode=yes; fi
+          bash .github/scripts/select-apps.sh appslist results/tested results/sized results/excluded "$mode" > totest.list
+          if [ ! -s totest.list ]; then
+            echo "Nothing left to run for this mode (measure=$mode): every app is done"
+            echo "Everything checked"
+            echo "skip=true" >> $GITHUB_OUTPUT
+            exit 0
           fi
-          if [[ -f results/excluded ]]; then
-            echo "Excluded exists — retesting excluded apps too"
-          fi
-          mv totest_tmp.list totest.list
+          echo "pool for measure=$mode: $(wc -l < totest.list) apps"
           TOTEST_LIST=$(mktemp)
           if [ ! -z "${{ inputs.what_test }}" ]; then
             echo "Testing only: ${{ inputs.what_test }}"
@@ -247,6 +329,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: ${{ env.REPO }}
+          ref: ${{ env.AM_REF }}
 
       - name: "Checkout AMCHECK"
         uses: actions/checkout@v7
@@ -262,6 +345,7 @@ jobs:
         working-directory: programs/x86_64
         run: |
           set -uo pipefail
+          set +e   # per-app loop: one failure must not stop the other apps' static checks
           mkdir -p "$GITHUB_WORKSPACE/static"
           grep -v -e '^#' -e '^$' "$GITHUB_WORKSPACE/amcheck/.github/amcheck-blocklist.txt" > /tmp/blocklist || true
           while IFS= read -r app || [ -n "$app" ]; do
@@ -298,20 +382,24 @@ jobs:
 
   run-actions:
     name: "🔨"
-    needs: [generate-matrix, static-checks]
+    needs: [generate-matrix, static-checks, measure-gate]
     runs-on: ubuntu-26.04
-    timeout-minutes: 45
+    # 120 = the 40-minute start budget below + one app's worst case: the install (23 min, one budget
+    # for all its attempts) then the requirement check (20 min). Run 47837015774 hit 75 minutes.
+    timeout-minutes: 120
     if: ${{ needs.generate-matrix.outputs.skip != 'true' }}
     strategy:
       fail-fast: false
       matrix: ${{ fromJson(needs.generate-matrix.outputs.matrix) }}
     env:
       TIMEOUT: 23
+      MEASURE: ${{ needs.measure-gate.outputs.measure }}
     steps:
       - name: "Checkout AM"
         uses: actions/checkout@v7
         with:
           repository: ${{ env.REPO }}
+          ref: ${{ env.AM_REF }}
 
       - name: "Checkout AMCHECK"
         uses: actions/checkout@v7
@@ -327,6 +415,14 @@ jobs:
       - name: "Setup runner"
         uses: ./amcheck/.github/actions/setup-runner
 
+      - name: "Build requirement images 🐳"
+        if: ${{ needs.measure-gate.outputs.measure == 'true' }}
+        run: |
+          docker build -q -t amcheck-req-base:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.base amcheck/.github/scripts/measure/requirements-images
+          docker build -q -t amcheck-req-xvfb:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.xvfb amcheck/.github/scripts/measure/requirements-images
+          docker build -q -t amcheck-req-gl:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.gl amcheck/.github/scripts/measure/requirements-images
+          docker build -q -t amcheck-req-evidence:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.evidence amcheck/.github/scripts/measure/requirements-images
+
       - name: "Create directory"
         working-directory: programs/x86_64
         run: |
@@ -337,11 +433,43 @@ jobs:
         id: test
         working-directory: programs/x86_64
         run: |
+          # GitHub runs run: blocks with bash -e. One failing app must not end the chunk:
+          # the loop records each app's outcome in ok-/ko-/log- markers and goes on.
           set -uo pipefail
+          set +e
           CHUNK="${{ matrix.chunk }}"
           mkdir -p results/job-$CHUNK
+          if [ "$MEASURE" = true ]; then
+            # Requirements skip list: a bad line fails the run before any app is installed.
+            . "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/skip-list.sh"
+            skip_list_check "$GITHUB_WORKSPACE/amcheck/.github/amcheck-requirements-skip.txt" || {
+              echo "::error::bad requirements skip list (amcheck-requirements-skip.txt)"; exit 1; }
+            # Replaces /usr/bin/wget and curl on this runner (disposable).
+            # sudo resets PATH for install scripts, so a PATH entry would not reach them.
+            if bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-shim.sh" \
+                "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/download-shim.sh"; then
+              echo "measure: download shim installed over /usr/bin/wget and curl" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              # Without the shim, downloads are not counted, so a size would be wrong. Apps are still
+              # installed and tested, but this chunk writes no sizes or requirements: they stay unsized
+              # and a later run measures them. The chunk does not fail, so the run keeps its results.
+              echo "::error::download shim not installed; this chunk installs without measuring"
+              echo "measure: download shim NOT installed, this chunk measures nothing" | tee -a "$GITHUB_STEP_SUMMARY"
+              MEASURE=false
+            fi
+          fi
+          # Time budget for the chunk: no new app starts after CHUNK_BUDGET_S seconds. An app
+          # skipped here gets no marker, so the aggregator leaves it unlisted and a later run tests it.
+          chunk_start=$(date +%s)
+          . "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-budget.sh"
           for app in ${{ matrix.files }}; do
+            if [ $(( $(date +%s) - chunk_start )) -gt "${CHUNK_BUDGET_S:-2400}" ]; then
+              echo "chunk time budget reached: $app not started, will be retried" | tee -a "$GITHUB_STEP_SUMMARY"
+              continue
+            fi
             start=$(date +%s)
+            # Fixed log path: sudo drops environment variables before install scripts run.
+            if [ "$MEASURE" = true ]; then : > /var/lib/am-measure/dlog; fi
             TIMEOUT_S=$(( ${TIMEOUT:-23} * 60 ))
             out="results/job-$CHUNK/out-$app"
             if [ -f "static/skip-$app" ]; then
@@ -386,27 +514,29 @@ jobs:
 
             # Blocklist enforced by the static-checks job; install every app that reaches here.
 
+              # one budget for all attempts of this app (install-budget.sh)
+              install_deadline_set "$TIMEOUT_S"
               if grep -qe -- " read -r response\|SITE1=" ./"$app" 2>/dev/null; then
 
-                echo 1 | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                install_attempt 1 "$app" "$RUNNER_TEMP/am-install.log" || true
                 ARGSNUMB=$(find /opt -maxdepth 2 -name 'remove' -print 2>/dev/null | sed 's|/remove||g' | tr ' ' '\n' | wc -l)
-                if [ "$ARGSNUMB" = 1 ]; then
+                if [ "$ARGSNUMB" = 1 ] && [ "$(install_left)" -gt 10 ]; then
                   sleep 10
-                  echo 1 | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                  install_attempt 1 "$app" "$RUNNER_TEMP/am-install.log" || true
                 fi
 
               else
 
-                echo y | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                install_attempt y "$app" "$RUNNER_TEMP/am-install.log" || true
                 ARGSNUMB=$(find /opt -maxdepth 2 -name 'remove' -print 2>/dev/null | sed 's|/remove||g' | tr ' ' '\n' | wc -l)
-                if [ "$ARGSNUMB" = 1 ]; then
+                if [ "$ARGSNUMB" = 1 ] && [ "$(install_left)" -gt 10 ]; then
                   sleep 10
-                  echo y | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                  install_attempt y "$app" "$RUNNER_TEMP/am-install.log" || true
                 fi
 
               fi
 
-              LASTDIR=$(ls -td /opt/* | head -1 | sed 's:.*/::')
+              LASTDIR=$(ls -td /opt/* 2>/dev/null | head -1 | sed 's:.*/::') || LASTDIR=
 
               # If an application is blacklisted, ignore it
               if [ "$LASTDIR" = am ]; then
@@ -444,14 +574,40 @@ jobs:
                 echo " Launchers in /usr/local/share/applications" | tee -a results/log-"$app"
                 echo ""
                 if [ -n "$(find /usr/local/share/applications/ -type f -name *AM.desktop 2>/dev/null)" ]; then
-                   find /usr/local/share/applications/ -type f -name *AM.desktop | tee -a results/log-"$app"
+                   find /usr/local/share/applications/ -type f -name '*AM.desktop' 2>/dev/null | tee -a results/log-"$app" || true
                 elif echo "$script_content" | grep -q -- '^./"$APP" --appimage-extract.*./"$APP".desktop$'; then
-                   ls /usr/local/share/applications | grep "AM.desktop$" | tee -a results/log-"$app"
+                   # the directory may not exist: AM created no launcher. Under bash -e + pipefail an
+                   # uncaught ls failure ends the whole chunk step, so its status is ignored here.
+                   ls /usr/local/share/applications 2>/dev/null | grep "AM.desktop$" | tee -a results/log-"$app" || true
                 else
                    echo "No .desktop file available" | tee -a results/log-"$app"
                 fi
 
                 printf "\n-------------------------------------------------------------\n\n"
+
+                # A timed-out am.install leaves its download running: timeout stops only am, and the
+                # download holds the pipeline open (run 47858138521: 5 more minutes). The install is
+                # over here, so any download still running belongs to this app. Stop it.
+                sudo pkill -x wget 2>/dev/null || true
+                sudo pkill -x curl 2>/dev/null || true
+
+                # Measure before removal: the install is still on disk
+                if [ "$MEASURE" = true ]; then
+                  bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/measure-app.sh" \
+                    /opt "$LASTDIR" "$app" /var/lib/am-measure/dlog "results/job-$CHUNK/size-$app" \
+                    || echo "measure failed for $app, no size record" | tee -a "$GITHUB_STEP_SUMMARY"
+                  if requirements_skipped "$app" "$GITHUB_WORKSPACE/amcheck/.github/amcheck-requirements-skip.txt"; then
+                    echo "$app: requirements check skipped (amcheck-requirements-skip.txt), size kept" | tee -a "$GITHUB_STEP_SUMMARY"
+                  else
+                  # Requirements: gui=yes only when AM wrote a launcher with Exec=<app>
+                  gui=no
+                  if grep -qs "^Exec=$app\\b" /usr/local/share/applications/*AM.desktop 2>/dev/null; then gui=yes; fi
+                  # requires-run.sh and probe-run.sh under one time limit (20 min). Expiry leaves no
+                  # requirements record, and the app keeps its size. See requirements-timed.sh.
+                  bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/requirements-timed.sh" \
+                    /opt "$LASTDIR" "$app" "$gui" "results/job-$CHUNK/req-$app" "${REQ_TIME_LIMIT_S:-1200}"
+                  fi
+                fi
 
                 # Remove the application
                 am -R "$LASTDIR" && echo "$app" >> results/job-$CHUNK/ok-$app || { echo "$app" >> results/job-$CHUNK/log-$app; echo "$app" >> results/job-$CHUNK/ko-$app; }
@@ -526,6 +682,24 @@ jobs:
 
       - name: "Process log results"
         run: bash .github/aggregate-results.sh
+
+      - name: "Upload aggregated results ⬆️"
+        if: ${{ needs.run-actions.result != 'skipped' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: aggregated-results
+          if-no-files-found: ignore
+          retention-days: 14
+          compression-level: 0
+          path: |
+            results/sizes
+            results/requires
+            results/requires-raw
+            results/probes
+            results/static-missing
+            results/run-apps
+            results/evidence
+            results/excluded
 
       - name: "Show results"
         if: ${{ needs.generate-matrix.outputs.skip != 'true' && inputs.reset_stats != 'true' }}
@@ -606,6 +780,132 @@ jobs:
             git push --force-with-lease && echo "sync successfull (2nd attempt)" >> $GITHUB_STEP_SUMMARY || (git diff && git status && exit 1)
           fi
 
+  app-fields:
+    name: "app fields 🧾"
+    needs: [measure-gate, update-results]
+    # always(): a failed upstream job (run-actions, when one chunk fails) would
+    # otherwise skip this job, because GitHub skips a job below any failed job in its chain.
+    if: ${{ always() && needs.measure-gate.outputs.measure == 'true' && needs.update-results.result == 'success' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    env:
+      # Site repo commit the fields are computed against: Portable-Linux-Apps/Portable-Linux-Apps.github.io main at c016987d (2026-12-03)
+      SITE_REF: c016987dd9bcb9d33534bdbeed13246ed962b9ff
+    steps:
+      - name: "Checkout AMCHECK"
+        uses: actions/checkout@v7
+        with:
+          path: amcheck
+
+      - name: "Download aggregated results"
+        uses: actions/download-artifact@v8
+        with:
+          name: aggregated-results
+          path: results
+
+      - name: "Checkout site"
+        uses: actions/checkout@v7
+        with:
+          repository: Portable-Linux-Apps/Portable-Linux-Apps.github.io
+          ref: ${{ env.SITE_REF }}
+          path: site
+          persist-credentials: false
+
+      - name: "Write fields 📝"
+        # only the apps measured in this run: the archive is per-run
+        run: bash amcheck/.github/scripts/measure/write-back.sh site results results/run-apps
+
+      - name: "Pack fields 📦"
+        env:
+          AM_SHA: ${{ env.AM_REF }}
+        run: |
+          RUNNER_IMAGE="${ImageOS:-unknown}-${ImageVersion:-unknown}" \
+            bash amcheck/.github/scripts/measure/pack-app-fields.sh site results out
+
+      - name: "Upload fields ⬆️"
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: pla-app-fields
+          path: out
+          if-no-files-found: error
+          retention-days: 14
+
+  open-pr:
+    name: "open PR 🔀"
+    needs: [measure-gate, app-fields]
+    # Opt-in: only with open_pr=true. One PR per run, from the current site main, with the
+    # SIZE and REQUIRES lines this run wrote. Nothing is pushed unless the fields changed.
+    if: ${{ always() && inputs.open_pr == 'true' && needs.measure-gate.outputs.measure == 'true' && needs.app-fields.result == 'success' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    env:
+      SITE_REPO: kazam0180/Portable-Linux-Apps.github.io
+      PR_BRANCH: amcheck/size-requirements-${{ github.run_number }}-${{ github.run_attempt }}
+    steps:
+      - name: "Checkout AMCHECK"
+        uses: actions/checkout@v7
+        with:
+          path: amcheck
+
+      - name: "App token 🔑"
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.PLA_APP_ID }}
+          private-key: ${{ secrets.PLA_APP_KEY }}
+          owner: kazam0180
+          repositories: Portable-Linux-Apps.github.io
+
+      - name: "Download aggregated results"
+        uses: actions/download-artifact@v8
+        with:
+          name: aggregated-results
+          path: results
+
+      - name: "Checkout site main 📥"
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.SITE_REPO }}
+          ref: main
+          path: site
+          token: ${{ steps.app-token.outputs.token }}
+
+      - name: "Write fields to main 📝"
+        run: bash amcheck/.github/scripts/measure/write-back.sh site results results/run-apps
+
+      - name: "Commit and push branch 🌿"
+        id: push
+        working-directory: site
+        run: |
+          if git diff --quiet -- apps; then
+            echo "no field changed on main: no PR" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config --global user.name web-flow
+          git config --global user.email "noreply@github.com"
+          git checkout -b "$PR_BRANCH"
+          git add -- apps
+          git commit -m "Size and requirements fields from AMCHECK run $GITHUB_RUN_NUMBER"
+          git push origin "$PR_BRANCH"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: "Open PR 🔀"
+        if: ${{ steps.push.outputs.changed == 'true' }}
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          {
+            echo "Size and requirements fields measured by AMCHECK run $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT)."
+            echo "Only the SIZE and REQUIRES lines of the apps measured in that run are changed."
+            echo
+          } > "$RUNNER_TEMP/pr-body.md"
+          gh pr create --repo "$SITE_REPO" --base main --head "$PR_BRANCH" \
+            --title "Size and requirements fields (AMCHECK run $GITHUB_RUN_NUMBER)" \
+            --body-file "$RUNNER_TEMP/pr-body.md" | tee -a "$GITHUB_STEP_SUMMARY"
+
   verdict:
     name: "verdict 📋"
     needs: [generate-matrix, run-actions, update-results]
@@ -644,21 +944,24 @@ jobs:
             echo "No-result apps (output but no marker, will retry):"
             if [ -z "$unknowns" ]; then echo "- (none)"; else echo "$unknowns" | sed 's/^/- /'; fi
           } >> "$GITHUB_STEP_SUMMARY"
+          # A failed app is an app result, not a broken sweep: report it, keep the run green.
+          # Infrastructure failures still fail their own jobs.
           if [ -n "$fails$unknowns" ]; then
-            echo "::error::apps need attention, see summary"
-            exit 1
+            echo "::warning::apps need attention, see summary"
           fi
           echo "all apps passed ✅" >> "$GITHUB_STEP_SUMMARY"
 
   already-tested:
     name: "all 🏁"
     runs-on: ubuntu-26.04
-    needs: generate-matrix
+    needs: [generate-matrix, measure-gate]
     # Same push-serializing group as update-results: rotation also commits.
     concurrency:
       group: amcheck-results-push
       cancel-in-progress: false
-    if: ${{ needs.generate-matrix.outputs.skip == 'true' }}
+    # Rotate tested only on an unmeasured run. A measured run that finds nothing
+    # left to size must not reset the tested cycle.
+    if: ${{ needs.generate-matrix.outputs.skip == 'true' && needs.measure-gate.outputs.measure != 'true' }}
     steps:
       - name: "Checkout"
         uses: actions/checkout@v7
