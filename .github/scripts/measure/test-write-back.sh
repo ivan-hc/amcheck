@@ -8,7 +8,7 @@ set -uo pipefail
 
 here=$(cd "$(dirname "$0")" && pwd)
 G="$here/fixtures/write-back"
-image=${SITE_TOOL_IMAGE:-registry.gitlab.com/kazam0180/pla-site-tool@sha256:68d5c14834ad12b106267109fc2c12ad9fccf4ce69444b2a4a238f6c13906f0d}
+image=${SITE_TOOL_IMAGE:-registry.gitlab.com/kazam0180/pla-site-tool@sha256:9023cf7721922b7640da1cbd65f9777bf98a1192c37de4e821b788e4df72ada6}
 site_src=${SITE_SRC:-$here/fixtures/app-files}
 work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/wb-test.XXXXXX") || exit 1
 cleanup() {
