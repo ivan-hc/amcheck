@@ -1,0 +1,5 @@
+007-nightfire-remastered dload=130520867 install=- appimage=yes ai_file=007-nightfire-remastered.real ai_bytes=130520867 fuse2=yes kind=AppImage
+0ad dload=1820944888 install=- appimage=yes ai_file=0ad ai_bytes=1820944888 fuse2=no kind=AppImage
+0ad-prerelease dload=1820944888 install=- appimage=yes ai_file=0ad-prerelease ai_bytes=1820944888 fuse2=no kind=AppImage
+0x808 dload=10144248 install=- appimage=yes ai_file=0x808 ai_bytes=10144248 fuse2=no kind=AppImage
+0xchat-app-main dload=45860032 install=- appimage=yes ai_file=0xchat-app-main.real ai_bytes=45860032 fuse2=yes kind=AppImage

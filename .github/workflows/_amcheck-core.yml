@@ -53,6 +53,11 @@ on:
         required: false
         default: "b3c18511c331bf7646dfaee860073897a070c60a"
         type: string
+      req_images_tag:
+        description: "Tag of the published requirement images (see publish-req-images.yml), e.g. a commit SHA; empty means latest"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   actions: write
@@ -63,6 +68,10 @@ env:
   AM_REF: ${{ inputs.am_ref }}
   TOTEST: ${{ inputs.totest }}
   CHUNK_SIZE: ${{ inputs.chunk_size }}
+  # Requirement images, published by publish-req-images.yml. The tag defaults to latest;
+  # pass a commit SHA tag to get the images of one specific build.
+  REQ_IMAGES: ghcr.io/${{ github.repository_owner }}/amcheck-req
+  REQ_IMAGES_TAG: ${{ inputs.req_images_tag }}
   # List files (tested/excluded/appslist) are order-sensitive: comm --check-order
   # and sort must agree on byte order on every runner and every local machine.
   LC_ALL: C
@@ -185,13 +194,18 @@ jobs:
           echo "measure=$decision" >> "$GITHUB_OUTPUT"
           echo "### 📏 size and requirements: measure=$decision (mode '${MODE:-auto}', run $RUN_NUMBER)" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: "Build requirement images 🐳"
+      - name: "Pull requirement images 🐳"
         if: ${{ steps.decide.outputs.measure == 'true' }}
         run: |
-          docker build -q -t amcheck-req-base:local -f .github/scripts/measure/requirements-images/Dockerfile.base .github/scripts/measure/requirements-images
-          docker build -q -t amcheck-req-xvfb:local -f .github/scripts/measure/requirements-images/Dockerfile.xvfb .github/scripts/measure/requirements-images
-          docker build -q -t amcheck-req-gl:local -f .github/scripts/measure/requirements-images/Dockerfile.gl .github/scripts/measure/requirements-images
-          docker build -q -t amcheck-req-evidence:local -f .github/scripts/measure/requirements-images/Dockerfile.evidence .github/scripts/measure/requirements-images
+          # Published by publish-req-images.yml; pull instead of building. The local tags
+          # are the names the measure scripts use by default.
+          set -euo pipefail
+          tag="${REQ_IMAGES_TAG:-latest}"
+          for img in base xvfb gl evidence; do
+            lower=$(printf '%s' "$REQ_IMAGES" | tr '[:upper:]' '[:lower:]')
+            docker pull -q "$lower-$img:$tag"
+            docker tag "$lower-$img:$tag" "amcheck-req-$img:local"
+          done
 
       - name: "Check image package records 📦"
         if: ${{ steps.decide.outputs.measure == 'true' }}
@@ -415,13 +429,17 @@ jobs:
       - name: "Setup runner"
         uses: ./amcheck/.github/actions/setup-runner
 
-      - name: "Build requirement images 🐳"
+      - name: "Pull requirement images 🐳"
         if: ${{ needs.measure-gate.outputs.measure == 'true' }}
         run: |
-          docker build -q -t amcheck-req-base:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.base amcheck/.github/scripts/measure/requirements-images
-          docker build -q -t amcheck-req-xvfb:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.xvfb amcheck/.github/scripts/measure/requirements-images
-          docker build -q -t amcheck-req-gl:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.gl amcheck/.github/scripts/measure/requirements-images
-          docker build -q -t amcheck-req-evidence:local -f amcheck/.github/scripts/measure/requirements-images/Dockerfile.evidence amcheck/.github/scripts/measure/requirements-images
+          # Same images as the measure gate: one tag for the whole run.
+          set -euo pipefail
+          tag="${REQ_IMAGES_TAG:-latest}"
+          for img in base xvfb gl evidence; do
+            lower=$(printf '%s' "$REQ_IMAGES" | tr '[:upper:]' '[:lower:]')
+            docker pull -q "$lower-$img:$tag"
+            docker tag "$lower-$img:$tag" "amcheck-req-$img:local"
+          done
 
       - name: "Create directory"
         working-directory: programs/x86_64

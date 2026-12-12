@@ -40,6 +40,11 @@ on:
         required: true
         default: true
         type: boolean
+      req_images_tag:
+        description: "Tag of the requirement images (leave empty for latest)"
+        required: false
+        default: ""
+        type: string
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -62,4 +67,5 @@ jobs:
       how_many: ${{ inputs.how_many }}
       measure: ${{ (github.event_name == 'workflow_dispatch' && inputs.measure == false) && 'never' || 'always' }}
       open_pr: ${{ inputs.open_pr == true && 'true' || 'false' }}
+      req_images_tag: ${{ inputs.req_images_tag }}
     secrets: inherit
