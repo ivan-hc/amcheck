@@ -1,0 +1,83 @@
+name: "Publish requirement images"
+
+# Builds the four images the measurement jobs use (requirements-images/Dockerfile.*)
+# and pushes them to GitHub Container Registry, so a run can pull them instead of
+# rebuilding them every time. Manual only: an image is published when somebody
+# decides the Dockerfiles changed.
+#
+# Tags per image: the commit SHA (immutable, what a workflow should pin) and
+# "latest" (what the newest build is).
+#
+# The workflow needs packages: write. If the repository's GITHUB_TOKEN cannot
+# push, set a PAT with write:packages as the GHCR_TOKEN secret; it is used first.
+
+on:
+  workflow_dispatch:
+    inputs:
+      push_latest:
+        description: "Also tag the images latest"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+  packages: write
+
+env:
+  REGISTRY: ghcr.io
+  # lowercase: the registry refuses uppercase names
+  OWNER: ${{ github.repository_owner }}
+  IMAGE_PREFIX: amcheck-req
+
+jobs:
+  publish:
+    name: "build and push 🐳"
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - name: "Checkout"
+        uses: actions/checkout@v7
+
+      - name: "Log in to GHCR 🔑"
+        run: |
+          echo "${{ secrets.GHCR_TOKEN || github.token }}" | docker login "$REGISTRY" -u "${{ github.actor }}" --password-stdin
+
+      - name: "Build and push 📤"
+        working-directory: .github/scripts/measure/requirements-images
+        run: |
+          set -euo pipefail
+          owner=$(printf '%s' "$OWNER" | tr '[:upper:]' '[:lower:]')
+          sha="$GITHUB_SHA"
+          # gl and evidence build FROM base: keep every image under one local tag
+          # while building, then retag each for the registry.
+          docker build -t amcheck-req-base:local -f Dockerfile.base .
+          docker build -t amcheck-req-xvfb:local -f Dockerfile.xvfb .
+          docker build -t amcheck-req-gl:local -f Dockerfile.gl .
+          docker build -t amcheck-req-evidence:local -f Dockerfile.evidence .
+
+          for img in base xvfb gl evidence; do
+            remote="$REGISTRY/$owner/$IMAGE_PREFIX-$img"
+            docker tag "amcheck-req-$img:local" "$remote:$sha"
+            docker push "$remote:$sha"
+            if [ "${{ inputs.push_latest }}" = true ]; then
+              docker tag "amcheck-req-$img:local" "$remote:latest"
+              docker push "$remote:latest"
+            fi
+            echo "pushed $remote:$sha" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: "Record digests 📝"
+        # The digest is what a workflow should pin: a tag can be moved, a digest cannot.
+        run: |
+          {
+            echo "### Requirement images"
+            echo ""
+            echo "| image | digest |"
+            echo "| --- | --- |"
+            for img in base xvfb gl evidence; do
+              ref="$REGISTRY/$(printf '%s' "$OWNER" | tr '[:upper:]' '[:lower:]')/$IMAGE_PREFIX-$img:$GITHUB_SHA"
+              digest=$(docker buildx imagetools inspect "$ref" --format '{{json .Manifest}}' 2>/dev/null | jq -r '.digest // empty')
+              echo "| \`$IMAGE_PREFIX-$img\` | \`${digest:-unknown}\` |"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"

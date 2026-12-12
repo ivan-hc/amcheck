@@ -1,0 +1,13 @@
+# Software GL and software Vulkan for the probe. Built from the minimal base
+# plus Mesa and libfuse2 (for the mount mode). No GUI toolkits: an app that needs
+# GLib, GTK or anything else outside this set is reported as needs_libraries_from_host.
+# Used only by the probe, which tells whether an app launches and loads OpenGL or
+# Vulkan. The requirement check keeps using Dockerfile.base.
+FROM amcheck-req-base:local
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+      libgl1 libglx-mesa0 libgl1-mesa-dri libegl1 libegl-mesa0 libgles2 \
+      libvulkan1 mesa-vulkan-drivers libfuse2t64 \
+ && rm -rf /var/lib/apt/lists/*
+RUN dpkg-query -W -f='${Package}=${Version}\n' | sort > /etc/amcheck-packages.txt

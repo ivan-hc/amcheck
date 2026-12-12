@@ -1,0 +1,16 @@
+# Minimal base for the requirement check. Pinned by digest so a sweep starts from the same
+# image. Packages come from the live Debian archive, and the installed versions are recorded.
+# Ships the X client libraries that apps
+# link against, and deliberately NO Mesa, GL, EGL, Vulkan or GTK: a missing
+# loader for those is what the runtime check is meant to report.
+FROM debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+      libx11-6 libxcb1 libxext6 libxrender1 libxkbcommon0 libxkbcommon-x11-0 \
+      libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0 \
+      libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libxcb-cursor0 \
+      libdbus-1-3 libfontconfig1 libfreetype6 \
+      ca-certificates coreutils findutils gawk sed \
+ && rm -rf /var/lib/apt/lists/*
+RUN dpkg-query -W -f='${Package}=${Version}\n' | sort > /etc/amcheck-packages.txt

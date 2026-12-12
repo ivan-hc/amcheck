@@ -1,0 +1,4 @@
+# AMCHECK requirements skip list: one anchored name per line, ^name$, matched whole.
+# An app listed here keeps its SIZE check. Its REQUIRES line is not measured and not written,
+# so the value set by hand on the site stays. Lines starting with # are comments.
+# Checked by skip_list_check (scripts/measure/skip-list.sh): an unanchored line fails the run.

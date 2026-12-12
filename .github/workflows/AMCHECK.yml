@@ -3,11 +3,11 @@ name: "AMCHECK"
 on:
   repository_dispatch:
     types: [check]
-
-  # Fast path for changed apps: repository_dispatch (or manual dispatch) with
-  # what_test set to the changed app names tests only those apps; the hourly
-  # sweep covers the remainder. There is no push trigger in this repo because
-  # install scripts live in the AM repo, not here.
+  schedule:
+    - cron: '0 */6 * * *' 
+  # Dispatch only: there is no schedule. what_test set to app names tests only those
+  # apps; an empty what_test takes the first how_many apps of the pool (default 500).
+  # There is no push trigger in this repo because install scripts live in the AM repo.
   workflow_dispatch:
     inputs:
       reset_stats:
@@ -20,6 +20,11 @@ on:
         required: true
         default: false
         type: boolean
+      open_pr:
+        description: "Open a PR to the site with the new size and requirements fields (needs secrets PLA_APP_ID and PLA_APP_KEY)"
+        required: true
+        default: true
+        type: boolean
       what_test:
         description: "App names: (space between)"
         required: false
@@ -30,12 +35,11 @@ on:
         required: false
         default: ''
         type: integer
-
-  schedule:
-    - cron: '0 * * * *'
-    # Enable ONLY after a full TOTEST=500 run completes in under 25 minutes wall-clock
-    # (read from run duration in the Actions UI) AND owner accepts ~2x runner minutes:
-    # - cron: '*/30 * * * *'
+      measure:
+        description: "Size, kind and requirement check (true by default; false skips it)"
+        required: true
+        default: true
+        type: boolean
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -56,4 +60,6 @@ jobs:
       retest_excluded: ${{ inputs.retest_excluded == true && 'true' || 'false' }}
       what_test: ${{ inputs.what_test }}
       how_many: ${{ inputs.how_many }}
+      measure: ${{ (github.event_name == 'workflow_dispatch' && inputs.measure == false) && 'never' || 'always' }}
+      open_pr: ${{ inputs.open_pr == true && 'true' || 'false' }}
     secrets: inherit
