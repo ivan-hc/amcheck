@@ -840,7 +840,7 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 20
     env:
-      SITE_REPO: kazam0180/Portable-Linux-Apps.github.io
+      SITE_REPO: Portable-Linux-Apps/Portable-Linux-Apps.github.io
       PR_BRANCH: amcheck/size-requirements-${{ github.run_number }}-${{ github.run_attempt }}
     steps:
       - name: "Checkout AMCHECK"
@@ -854,7 +854,7 @@ jobs:
         with:
           app-id: ${{ secrets.PLA_APP_ID }}
           private-key: ${{ secrets.PLA_APP_KEY }}
-          owner: kazam0180
+          owner: Portable-Linux-Apps
           repositories: Portable-Linux-Apps.github.io
 
       - name: "Download aggregated results"
