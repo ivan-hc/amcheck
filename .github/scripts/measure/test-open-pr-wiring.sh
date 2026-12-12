@@ -33,15 +33,35 @@ mkdir -p "$work/wf" && cp "$dir"/*.yml "$work/wf/"
 sed -i '/open_pr: \${{ inputs.open_pr == true/d' "$work/wf/AMCHECK-manual-and-upload-icons.yml"
 read -r pc pp pd <<< "$(wiring "$work/wf")"
 if [ "$pp" -lt "$pc" ]; then echo "ok   planted (pass-through removed): caught ($pp of $pc pass it)"; else echo "FAIL planted: removal not caught"; fail=1; fi
+: "$pd"
 
+# The icons that open-pr adds to the site travel as icons-chunk-* artifacts: the chunk
+# uploads them, the open-pr job downloads them. Losing either half silently drops icons.
 core="$dir/_amcheck-core.yml"
+check "chunk uploads icons when open_pr is on" "yes" \
+  "$(grep -Eq 'inputs\.upload_icons \|\| inputs\.open_pr' "$core" && echo yes || echo no)"
+check "open-pr downloads icons-chunk-*" "yes" \
+  "$(grep -Eq 'pattern: icons-chunk-\*' "$core" && echo yes || echo no)"
+check "open-pr commits icons with apps" "yes" \
+  "$(grep -Eq 'git add -- apps icons' "$core" && echo yes || echo no)"
+# planted: the upload condition narrowed back to upload_icons must be caught
+cp "$core" "$work/core.yml"
+sed -i 's/inputs\.upload_icons || inputs\.open_pr == .true./inputs.upload_icons/' "$work/core.yml"
+if grep -Eq 'inputs\.upload_icons \|\| inputs\.open_pr' "$work/core.yml"; then echo "FAIL planted: upload condition change not caught"; fail=1
+else echo "ok   planted (icons upload narrowed): caught"; fi
 
-# The requirement images come from the registry now: the core pulls them and the
-# callers pass the digest pin through. A caller that drops it silently runs latest.
-check "core pulls the requirement images" "yes" \
-  "$(grep -Eq 'docker pull -q "[$]lower' "$core" && echo yes || echo no)"
+# The requirement images come from the registry now: both jobs that need them run
+# pull-requirement-images.sh, whose own test covers what it pulls and retags
+# (test-pull-requirement-images.sh). Here: the wiring only. Count invocations, not
+# mentions: the script name also appears in comments.
+calls() { grep -Ex ' *bash [^ ]*/pull-requirement-images\.sh' "$1" | grep -c .; }
+check "both measure jobs pull the requirement images" "2" "$(calls "$core")"
 check "core no longer builds the requirement images" "no" \
   "$(grep -Eq 'docker build .*amcheck-req' "$core" && echo yes || echo no)"
+# planted: one of the two pull calls removed must be caught
+cp "$core" "$work/core.yml"
+sed -i '/^ *bash amcheck\/.github\/scripts\/measure\/pull-requirement-images\.sh$/d' "$work/core.yml"
+if [ "$(calls "$work/core.yml")" -lt 2 ]; then echo "ok   planted (one pull call removed): caught"; else echo "FAIL planted: pull call removal not caught"; fail=1; fi
 pinning() {  # pinning <dir> -> number of callers passing req_images_tag
   local d=$1 f n=0
   for f in "$d"/*.yml; do

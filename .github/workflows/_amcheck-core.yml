@@ -70,7 +70,6 @@ env:
   CHUNK_SIZE: ${{ inputs.chunk_size }}
   # Requirement images, published by publish-req-images.yml. The tag defaults to latest;
   # pass a commit SHA tag to get the images of one specific build.
-  REQ_IMAGES: ghcr.io/${{ github.repository_owner }}/amcheck-req
   REQ_IMAGES_TAG: ${{ inputs.req_images_tag }}
   # List files (tested/excluded/appslist) are order-sensitive: comm --check-order
   # and sort must agree on byte order on every runner and every local machine.
@@ -181,6 +180,7 @@ jobs:
           bash .github/scripts/measure/test-skip-list.sh
           bash .github/scripts/measure/test-requirements-timed.sh
           bash .github/scripts/measure/test-open-pr-wiring.sh
+          bash .github/scripts/measure/test-pull-requirement-images.sh
           bash .github/scripts/measure/test-install-budget.sh
           bash .github/scripts/measure/test-kind.sh
 
@@ -199,13 +199,7 @@ jobs:
         run: |
           # Published by publish-req-images.yml; pull instead of building. The local tags
           # are the names the measure scripts use by default.
-          set -euo pipefail
-          tag="${REQ_IMAGES_TAG:-latest}"
-          for img in base xvfb gl evidence; do
-            lower=$(printf '%s' "$REQ_IMAGES" | tr '[:upper:]' '[:lower:]')
-            docker pull -q "$lower-$img:$tag"
-            docker tag "$lower-$img:$tag" "amcheck-req-$img:local"
-          done
+          bash .github/scripts/measure/pull-requirement-images.sh
 
       - name: "Check image package records 📦"
         if: ${{ steps.decide.outputs.measure == 'true' }}
@@ -433,13 +427,7 @@ jobs:
         if: ${{ needs.measure-gate.outputs.measure == 'true' }}
         run: |
           # Same images as the measure gate: one tag for the whole run.
-          set -euo pipefail
-          tag="${REQ_IMAGES_TAG:-latest}"
-          for img in base xvfb gl evidence; do
-            lower=$(printf '%s' "$REQ_IMAGES" | tr '[:upper:]' '[:lower:]')
-            docker pull -q "$lower-$img:$tag"
-            docker tag "$lower-$img:$tag" "amcheck-req-$img:local"
-          done
+          bash amcheck/.github/scripts/measure/pull-requirement-images.sh
 
       - name: "Create directory"
         working-directory: programs/x86_64
