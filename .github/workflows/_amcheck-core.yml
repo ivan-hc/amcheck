@@ -51,7 +51,7 @@ on:
       am_ref:
         description: "AM commit SHA checked out for every job, so all jobs see the same install scripts"
         required: false
-        default: "b3c18511c331bf7646dfaee860073897a070c60a"
+        default: "06542f9379372a142e6d9324b790fefae6e6b861"
         type: string
       req_images_tag:
         description: "Tag of the published requirement images (see publish-req-images.yml), e.g. a commit SHA; empty means latest"
