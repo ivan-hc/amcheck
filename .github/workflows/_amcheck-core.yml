@@ -1018,7 +1018,8 @@ jobs:
           # A failed app is an app result, not a broken sweep: report it, keep the run green.
           # Infrastructure failures still fail their own jobs.
           if [ -n "$fails$unknowns" ]; then
-            echo "::warning::apps need attention, see summary"
+            echo "::error::apps need attention, see summary"
+            exit 1
           fi
           echo "all apps passed ✅" >> "$GITHUB_STEP_SUMMARY"
 
