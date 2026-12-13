@@ -23,16 +23,20 @@ $M -size 64x64 xc:red "png:$site/icons/has-icon.png"
 
 # extracted icons, per app
 ic="$work/icons"
-mkdir -p "$ic/has-icon" "$ic/no-icon" "$ic/big" "$ic/small" "$ic/multi" "$ic/xpm" "$ic/svg" "$ic/junk"
+mkdir -p "$ic/has-icon" "$ic/no-icon" "$ic/big" "$ic/small" "$ic/multi" "$ic/xpm" "$ic/svg" "$ic/junk" "$ic/smallsvg"
 $M -size 32x32 xc:blue "png:$ic/has-icon/has-icon"               # site already has one: kept
 $M -size 300x150 xc:green "png:$ic/big/big"                      # too wide: shrunk to fit 128x128
-$M -size 48x48 xc:purple "png:$ic/small/small"                   # already small: not upscaled
-$M -size 16x16 xc:black "png:$ic/multi/multi"                    # tiny file named after the app...
-$M -size 200x100 xc:white "png:$ic/multi/extra.png"              # ...wins over a larger extra
-printf '/* XPM */\nstatic char *x[] = {\n"4 4 1 1",\n"a c #ff0000",\n"aaaa",\n"aaaa",\n"aaaa",\n"aaaa"};\n' > "$ic/xpm/xpm.xpm"  # non-png input
+$M -size 48x48 xc:purple "png:$ic/small/small"                   # smaller than 128x128: upscaled to fit
+$M -size 160x80 xc:black "png:$ic/multi/multi"                   # file named after the app...
+$M -size 300x300 xc:white "png:$ic/multi/extra.png"              # ...wins over a larger extra
+{ printf '/* XPM */\nstatic char *x[] = {\n"150 150 1 1",\n"a c #ff0000",\n'
+  row=$(printf 'a%.0s' $(seq 1 150))
+  for i in $(seq 1 149); do printf '"%s",\n' "$row"; done
+  printf '"%s"};\n' "$row"; } > "$ic/xpm/xpm.xpm"               # non-png input
 # an extensionless SVG that starts with an XML comment, like craft-port's icon:
 # content sniffing fails, so the script must name the format itself
 printf '<!-- SPDX-License-Identifier: GPL-3.0-or-later -->\n<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><rect x="8" y="8" width="112" height="112" fill="#3366cc"/></svg>\n' > "$ic/svg/svg"
+printf '<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" fill="#cc6633"/></svg>\n' > "$ic/smallsvg/smallsvg"  # small SVG: rendered at 128
 printf 'not an image\n' > "$ic/junk/junk"                        # unreadable as an image
 
 svg_expected="no"
@@ -43,10 +47,11 @@ MAGICK=$M bash "$here/collect-icons.sh" "$ic" "$site" "$out" > "$work/log.txt" 2
 check "exit 0 with one unreadable icon" "0" "$rc"
 check "existing site icon is not touched" "no" "$(test -f "$out/icons/has-icon.png" && echo yes || echo no)"
 check "oversized icon fits 128x128" "128x64" "$(dims "$out/icons/big.png")"
-check "small icon is not upscaled" "48x48" "$(dims "$out/icons/small.png")"
-check "file named after the app wins over a larger extra" "16x16" "$(dims "$out/icons/multi.png")"
-check "xpm input becomes a png" "4x4" "$(dims "$out/icons/xpm.png")"
+check "icon smaller than 128x128 is upscaled to fit" "128x128" "$(dims "$out/icons/small.png")"
+check "file named after the app wins over a larger extra" "128x64" "$(dims "$out/icons/multi.png")"
+check "xpm input becomes a png" "128x128" "$(dims "$out/icons/xpm.png")"
 check "svg input becomes a png (rsvg delegate)" "$svg_expected" "$(if [ -f "$out/icons/svg.png" ]; then dims "$out/icons/svg.png"; else echo no; fi)"
+check "small svg is rendered at 128x128" "$svg_expected" "$(if [ -f "$out/icons/smallsvg.png" ]; then dims "$out/icons/smallsvg.png"; else echo no; fi)"
 check "unreadable icon is skipped" "no" "$(test -f "$out/icons/junk.png" && echo yes || echo no)"
 check "manifest reports the skip" "yes" "$(grep -q '^junk skipped:' "$out/icons.txt" && echo yes || echo no)"
 check "no temporary files left" "" "$(find "$out/icons" -name '.*' | paste -sd' ' -)"

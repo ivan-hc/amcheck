@@ -12,7 +12,8 @@
 #   - the icon file named exactly after the app is preferred (the one the
 #     .desktop launcher references), else the largest image by pixel area
 #   - the result is a PNG that fits in 128x128 (site rule: 128x128 or smaller),
-#     aspect kept, never upscaled
+#     aspect kept; an icon smaller than the box is upscaled to fill it, and
+#     an SVG is rendered at 128 instead of being a bitmap upscale
 #   - an app without a usable icon is reported in the manifest, not failed
 # Exit 0 unless the arguments or the site checkout are wrong.
 set -uo pipefail
@@ -89,8 +90,17 @@ for dir in "$icons_root"/*/; do
     continue
   fi
   tmp="$out/icons/.$name.png.tmp"
-  # -resize 128x128> shrinks only, keeping aspect: the site wants 128x128 or smaller.
-  if ! "$MAGICK" "$(input_spec "$best")[0]" -resize '128x128>' -strip "PNG32:$tmp" 2>>"$out/icons.log"; then
+  # -resize 128x128 keeps aspect and fits the box either way: larger icons
+  # shrink, smaller ones upscale to touch the box. An SVG is rendered at
+  # density first, so a small SVG is drawn at 128, not bitmap-upscaled.
+  spec=$(input_spec "$best")
+  rc=0
+  if [ "${spec#svg:}" != "$spec" ] || head -c 4096 "$best" 2>/dev/null | grep -q '<svg'; then
+    "$MAGICK" -density 256 "$spec[0]" -resize '128x128' -strip "PNG32:$tmp" 2>>"$out/icons.log" || rc=$?
+  else
+    "$MAGICK" "$spec[0]" -resize '128x128' -strip "PNG32:$tmp" 2>>"$out/icons.log" || rc=$?
+  fi
+  if [ "$rc" -ne 0 ]; then
     echo "$app skipped: conversion failed ($(basename "$best"))" >> "$manifest"
     rm -f "$tmp"
     skipped=$((skipped + 1))
