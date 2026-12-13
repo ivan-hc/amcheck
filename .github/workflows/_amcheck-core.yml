@@ -167,6 +167,15 @@ jobs:
 
       - name: "Test gate 🧪"
         run: |
+          # icon conversion (collect-icons.sh) needs ImageMagick, and the SVG delegate
+          # (rsvg-convert, 13 apps install an SVG icon) is a separate package: check both.
+          missing=""
+          command -v magick >/dev/null || command -v convert >/dev/null || missing="imagemagick"
+          command -v rsvg-convert >/dev/null || missing="$missing librsvg2-bin"
+          if [ -n "$missing" ]; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends $missing
+          fi
           bash .github/scripts/test-measure-gate.sh
           bash .github/scripts/measure/test-measure.sh
           bash .github/scripts/test-select-apps.sh
@@ -181,6 +190,7 @@ jobs:
           bash .github/scripts/measure/test-requirements-timed.sh
           bash .github/scripts/measure/test-open-pr-wiring.sh
           bash .github/scripts/measure/test-pull-requirement-images.sh
+          bash .github/scripts/measure/test-collect-icons.sh
           bash .github/scripts/measure/test-install-budget.sh
           bash .github/scripts/measure/test-kind.sh
 
@@ -468,6 +478,10 @@ jobs:
           # skipped here gets no marker, so the aggregator leaves it unlisted and a later run tests it.
           chunk_start=$(date +%s)
           . "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-budget.sh"
+          # Icons are only needed when the PR flow runs: it adds the missing ones to the
+          # site, in the same PR as the size and requirements fields.
+          COLLECT_ICONS=false
+          if [ "${{ inputs.upload_icons }}" = true ] || [ "${{ inputs.open_pr }}" = true ]; then COLLECT_ICONS=true; fi
           for app in ${{ matrix.files }}; do
             if [ $(( $(date +%s) - chunk_start )) -gt "${CHUNK_BUDGET_S:-2400}" ]; then
               echo "chunk time budget reached: $app not started, will be retried" | tee -a "$GITHUB_STEP_SUMMARY"
@@ -562,9 +576,13 @@ jobs:
                 echo ""
                 ls /opt/"$LASTDIR" | tee -a results/log-"$app"
 
-                if test -f /opt/"$LASTDIR"/icons/*; then
-                  mkdir -p results/job-$CHUNK/icons
-                  cp -r /opt/"$LASTDIR"/icons/* results/job-$CHUNK/icons/
+                # Keep the icons per app (icons/<app>/...): the open-pr job turns them into
+                # site icons/<app>.png. Flat would mix apps whose icon files share a name.
+                # compgen, not test -f with a glob: two icon files make test -f fail with
+                # "too many arguments" and the icons would be dropped.
+                if [ "$COLLECT_ICONS" = true ] && compgen -G '/opt/'"$LASTDIR"'/icons/*' > /dev/null; then
+                  mkdir -p results/job-$CHUNK/icons/"$app"
+                  cp -rL /opt/"$LASTDIR"/icons/. results/job-$CHUNK/icons/"$app"/ || echo "icon copy failed for $app" | tee -a "$GITHUB_STEP_SUMMARY"
                 fi
 
                 printf "\n-------------------------------------------------------------\n\n"
@@ -633,17 +651,23 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: results-chunk-${{ matrix.chunk }}
-          path: programs/x86_64/results/job-${{ matrix.chunk }}
+          # icons/ is uploaded on its own below; carrying it here too would duplicate it
+          # into every results download (aggregation discards it anyway).
+          path: |
+            programs/x86_64/results/job-${{ matrix.chunk }}
+            !programs/x86_64/results/job-${{ matrix.chunk }}/icons
           if-no-files-found: error
           retention-days: 1
           compression-level: 0
 
       - name: "Upload icons ⬆️"
-        if: always() && inputs.upload_icons
+        # Same condition as COLLECT_ICONS in the chunk: nothing is uploaded when no icon was kept.
+        if: always() && (inputs.upload_icons || inputs.open_pr == 'true')
         uses: actions/upload-artifact@v7
         with:
           name: icons-chunk-${{ matrix.chunk }}
           path: programs/x86_64/results/job-${{ matrix.chunk }}/icons
+          if-no-files-found: ignore
           retention-days: 1
 
   update-results:
@@ -869,6 +893,16 @@ jobs:
           name: aggregated-results
           path: results
 
+      - name: "Download icons ⬇️"
+        # Only exists when the chunks kept icons (upload_icons or open_pr). Per-app
+        # directories (icons/<app>/...) merge without collisions across chunks.
+        # Zero matching artifacts is not a failure; a broken download must fail.
+        uses: actions/download-artifact@v8
+        with:
+          pattern: icons-chunk-*
+          path: icons
+          merge-multiple: true
+
       - name: "Checkout site main 📥"
         uses: actions/checkout@v7
         with:
@@ -880,20 +914,48 @@ jobs:
       - name: "Write fields to main 📝"
         run: bash amcheck/.github/scripts/measure/write-back.sh site results results/run-apps
 
+      - name: "Install ImageMagick 🖼️"
+        run: |
+          # ImageMagick and its SVG delegate are separate packages: check each.
+          missing=""
+          command -v magick >/dev/null || command -v convert >/dev/null || missing="imagemagick"
+          command -v rsvg-convert >/dev/null || missing="$missing librsvg2-bin"
+          if [ -n "$missing" ]; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends $missing
+          fi
+
+      - name: "Collect icons 🖼️"
+        # Apps the run measured whose icon the site does not have yet: converted to a
+        # PNG of 128x128 or less (aspect kept, never upscaled) into icons-out/icons.
+        run: |
+          set -o pipefail
+          if [ -d icons ]; then
+            bash amcheck/.github/scripts/measure/collect-icons.sh icons site icons-out | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "no icons were kept by the chunks"
+          fi
+
       - name: "Commit and push branch 🌿"
         id: push
         working-directory: site
         run: |
-          if git diff --quiet -- apps; then
-            echo "no field changed on main: no PR" | tee -a "$GITHUB_STEP_SUMMARY"
+          # fields and icons go to the same branch, so the PR carries both
+          if [ -d ../icons-out/icons ]; then
+            set -- ../icons-out/icons/*.png
+            if [ -e "$1" ]; then cp -n "$@" icons/; fi
+          fi
+          # git diff misses new icon files: they are untracked until added
+          if [ -z "$(git status --porcelain -- apps icons)" ]; then
+            echo "no field or icon changed on main: no PR" | tee -a "$GITHUB_STEP_SUMMARY"
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config --global user.name web-flow
           git config --global user.email "noreply@github.com"
           git checkout -b "$PR_BRANCH"
-          git add -- apps
-          git commit -m "Size and requirements fields from AMCHECK run $GITHUB_RUN_NUMBER"
+          git add -- apps icons
+          git commit -m "Size and requirements fields and icons from AMCHECK run $GITHUB_RUN_NUMBER"
           git push origin "$PR_BRANCH"
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
@@ -906,10 +968,13 @@ jobs:
           {
             echo "Size and requirements fields measured by AMCHECK run $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT)."
             echo "Only the SIZE and REQUIRES lines of the apps measured in that run are changed."
+            if [ -d ../icons-out/icons ] && [ -n "$(ls ../icons-out/icons/*.png 2>/dev/null)" ]; then
+              echo "Icons are added for the measured apps that had none on the site (128x128 or smaller)."
+            fi
             echo
           } > "$RUNNER_TEMP/pr-body.md"
           gh pr create --repo "$SITE_REPO" --base main --head "$PR_BRANCH" \
-            --title "Size and requirements fields (AMCHECK run $GITHUB_RUN_NUMBER)" \
+            --title "Size and requirements fields and icons (AMCHECK run $GITHUB_RUN_NUMBER)" \
             --body-file "$RUNNER_TEMP/pr-body.md" | tee -a "$GITHUB_STEP_SUMMARY"
 
   verdict:
