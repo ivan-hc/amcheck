@@ -4,10 +4,10 @@ agent-gc dload=83585528 install=- appimage=yes ai_file=agent-gc ai_bytes=8358552
 agent-mesh dload=127500356 install=- appimage=yes ai_file=agent-mesh.real ai_bytes=127500356 fuse2=yes kind=AppImage
 aieyes dload=196086264 install=- appimage=yes ai_file=aieyes ai_bytes=196086264 fuse2=no kind=AppImage
 albs dload=5036536 install=- appimage=yes ai_file=albs ai_bytes=5036536 fuse2=no kind=AppImage
-am-i-exposed dload=108005880 install=- appimage=yes ai_file=am-i-exposed ai_bytes=108005880 fuse2=no kind=AppImage
+am-i-exposed dload=108456440 install=- appimage=yes ai_file=am-i-exposed ai_bytes=108456440 fuse2=no kind=AppImage
 amuseic dload=67433685 install=- appimage=yes ai_file=amuseic ai_bytes=67433685 fuse2=no kind=AppImage
 antigravity-hub dload=42953208 install=- appimage=yes ai_file=antigravity-hub ai_bytes=42953208 fuse2=no kind=AppImage
-anything dload=29968888 install=- appimage=yes ai_file=anything ai_bytes=29968888 fuse2=no kind=AppImage
+anything dload=30091768 install=- appimage=yes ai_file=anything ai_bytes=30091768 fuse2=no kind=AppImage
 appemulon dload=24525304 install=- appimage=yes ai_file=appemulon ai_bytes=24525304 fuse2=no kind=AppImage
 aria-softphone dload=108100088 install=- appimage=yes ai_file=aria-softphone ai_bytes=108100088 fuse2=no kind=AppImage
 ausha dload=2681336 install=- appimage=yes ai_file=ausha ai_bytes=2681336 fuse2=no kind=AppImage
@@ -27,7 +27,7 @@ crbyok dload=106129912 install=- appimage=yes ai_file=crbyok ai_bytes=106129912 
 cuevivo dload=219499000 install=- appimage=yes ai_file=cuevivo ai_bytes=219499000 fuse2=no kind=AppImage
 dashhub dload=128625144 install=- appimage=yes ai_file=dashhub ai_bytes=128625144 fuse2=no kind=AppImage
 dataforge dload=103561720 install=- appimage=yes ai_file=dataforge ai_bytes=103561720 fuse2=no kind=AppImage
-daytona-recomp dload=13957624 install=- appimage=yes ai_file=daytona-recomp ai_bytes=13957624 fuse2=no kind=AppImage
+daytona-recomp dload=13949432 install=- appimage=yes ai_file=daytona-recomp ai_bytes=13949432 fuse2=no kind=AppImage
 diagramon dload=150964728 install=- appimage=yes ai_file=diagramon ai_bytes=150964728 fuse2=no kind=AppImage
 digitify dload=191318520 install=- appimage=yes ai_file=digitify ai_bytes=191318520 fuse2=no kind=AppImage
 dipper dload=299760120 install=- appimage=yes ai_file=dipper ai_bytes=299760120 fuse2=no kind=AppImage
@@ -58,7 +58,7 @@ jellykit-desktop dload=116074567 install=- appimage=yes ai_file=jellykit-desktop
 kaizerhud-studio dload=86526456 install=- appimage=yes ai_file=kaizerhud-studio ai_bytes=86526456 fuse2=no kind=AppImage
 kchess-v2 dload=151632376 install=- appimage=yes ai_file=kchess-v2 ai_bytes=151632376 fuse2=no kind=AppImage
 kinora dload=198064626 install=- appimage=yes ai_file=kinora.real ai_bytes=198064626 fuse2=yes kind=AppImage
-koona-pin dload=101444088 install=- appimage=yes ai_file=koona-pin ai_bytes=101444088 fuse2=no kind=AppImage
+koona-pin dload=101595640 install=- appimage=yes ai_file=koona-pin ai_bytes=101595640 fuse2=no kind=AppImage
 kore dload=358488568 install=- appimage=yes ai_file=kore ai_bytes=358488568 fuse2=no kind=AppImage
 laralinux dload=107969016 install=- appimage=yes ai_file=laralinux ai_bytes=107969016 fuse2=no kind=AppImage
 leanmark dload=2562552 install=- appimage=yes ai_file=leanmark ai_bytes=2562552 fuse2=no kind=AppImage
