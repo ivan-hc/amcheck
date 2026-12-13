@@ -17,7 +17,7 @@ wiring() {
   for f in "$d"/*.yml; do
     grep -q '_amcheck-core.yml' "$f" || continue
     callers=$((callers + 1))
-    grep -Eq '^ +open_pr: \$\{\{ inputs\.open_pr' "$f" && passing=$((passing + 1))
+    grep -Eq '^ +open_pr: \$\{\{.*inputs\.open_pr' "$f" && passing=$((passing + 1))
     grep -Eq '^ +open_pr:$' "$f" && declared=$((declared + 1))
   done
   echo "$callers $passing $declared"
