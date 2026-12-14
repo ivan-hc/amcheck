@@ -6,12 +6,12 @@ on:
       totest:
         description: "Apps per sweep"
         required: false
-        default: 500
+        default: 1000
         type: number
       chunk_size:
         description: "Apps per runner"
         required: false
-        default: 10
+        default: 20
         type: number
       upload_icons:
         description: "Upload per-chunk icon artifacts"
@@ -464,7 +464,7 @@ jobs:
             # sudo resets PATH for install scripts, so a PATH entry would not reach them.
             if bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-shim.sh" \
                 "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/download-shim.sh"; then
-              echo "measure: download shim installed over /usr/bin/wget and curl" | tee -a "$GITHUB_STEP_SUMMARY"
+              echo "measure: download shim installed over /usr/bin/wget and curl" # | tee -a "$GITHUB_STEP_SUMMARY"
             else
               # Without the shim, downloads are not counted, so a size would be wrong. Apps are still
               # installed and tested, but this chunk writes no sizes or requirements: they stay unsized

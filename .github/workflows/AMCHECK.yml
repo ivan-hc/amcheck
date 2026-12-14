@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: '0 */6 * * *' 
   # Dispatch only: there is no schedule. what_test set to app names tests only those
-  # apps; an empty what_test takes the first how_many apps of the pool (default 500).
+  # apps; an empty what_test takes the first how_many apps of the pool (default 750).
   # There is no push trigger in this repo because install scripts live in the AM repo.
   workflow_dispatch:
     inputs:
@@ -31,7 +31,7 @@ on:
         default: ""
         type: string
       how_many:
-        description: "Number of apps: (max 500)"
+        description: "Number of apps: (default 1000)"
         required: false
         default: ''
         type: integer
@@ -58,8 +58,8 @@ jobs:
   check:
     uses: ./.github/workflows/_amcheck-core.yml
     with:
-      totest: 500
-      chunk_size: 10
+      totest: 1000
+      chunk_size: 20
       upload_icons: false
       reset_stats: ${{ inputs.reset_stats == true && 'true' || 'false' }}
       retest_excluded: ${{ inputs.retest_excluded == true && 'true' || 'false' }}
