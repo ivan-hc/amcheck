@@ -3726,7 +3726,7 @@ gulpsuite dload=210278904 install=- appimage=yes ai_file=gulpsuite ai_bytes=2102
 gum dload=4963495 install=14414682 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
 gumdrop-studio dload=85555704 install=- appimage=yes ai_file=gumdrop-studio ai_bytes=85555704 fuse2=no kind=AppImage
 gurt dload=145020066 install=- appimage=yes ai_file=gurt.real ai_bytes=145020066 fuse2=yes kind=AppImage
-gurushots-auto-vote dload=115169398 install=- appimage=yes ai_file=gurushots-auto-vote.real ai_bytes=115169398 fuse2=yes kind=AppImage
+gurushots-auto-vote dload=114967850 install=- appimage=yes ai_file=gurushots-auto-vote.real ai_bytes=114967850 fuse2=yes kind=AppImage
 gutterberg dload=102406648 install=- appimage=yes ai_file=gutterberg ai_bytes=102406648 fuse2=no kind=AppImage
 guya dload=123444848 install=- appimage=yes ai_file=guya.real ai_bytes=123444848 fuse2=yes kind=AppImage
 gvim dload=48355832 install=- appimage=yes ai_file=gvim ai_bytes=48355832 fuse2=no kind=AppImage
