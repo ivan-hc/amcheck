@@ -38,29 +38,35 @@ _add_main() {
   printf '1\n'
 }
 
-# _wrapper_candidates <root> <app> <script>: paths a wrapper script names that
+# _wrapper_candidates <root> <app> <script> [abs]: paths a wrapper script names that
 # may be mains in the tree, one per line. The script's own directory is written
 # as $(dirname "$0"), $(dirname "$(readlink -f "$0")"), ${0%/*}, $HERE or ${HERE};
-# the tree root as $APP, ${APP}, $APPDIR, ${APPDIR} or /opt/<app>. Quotes are
-# ignored. Absolute paths stay as written and bare words become tree-relative.
+# the tree root as $APP, ${APP}, $APPDIR, ${APPDIR} or /opt/<app>. A literal
+# APP=<name> line in the script (AM's launchers in /usr/local/bin) makes
+# $APP that name instead, so /opt/$APP/$APP.x86_64 is /opt/<name>/<name>.x86_64.
+# Quotes are ignored. Absolute paths stay as written and bare words become
+# tree-relative. With "abs" (a script that lives outside the tree) only
+# absolute paths are produced: its directory and bare words say nothing about the tree.
 # Anything outside the tree is dropped by the caller.
 _wrapper_candidates() {
-  local root=$1 app=$2 target=$3 tdir c
+  local root=$1 app=$2 target=$3 mode=${4:-} tdir c name
   tdir=$(dirname "$target")
+  name=$(sed -nE 's/^[[:space:]]*APP=["'"'"']?([A-Za-z0-9._+-]+)["'"'"']?[[:space:]]*$/\1/p' "$target" 2>/dev/null | head -n 1)
   tr -d '\r' < "$target" 2>/dev/null | sed -E \
     -e 's/\$\(dirname[[:space:]]+"?\$\((readlink|realpath)[^)]*\)"?\)/@D@/g' \
     -e 's/\$\(dirname[[:space:]]+"?\$0"?\)/@D@/g' \
     -e 's/\$\{0%\/\*\}/@D@/g' \
     -e 's/\$\{?(HERE)\}?/@D@/g' \
-    -e 's/\$\{?(APPDIR|APP)\}?/@R@/g' \
+    -e 's/\$\{?APPDIR\}?/@R@/g' \
+    -e "s/\\\$\\{?APP\\}?/${name:-@R@}/g" \
     -e "s/[\"']//g" \
     | grep -aoE '[^[:space:]()|;&=]+' | while IFS= read -r c; do
     case "$c" in
-      @D@*) printf '%s\n' "$tdir${c#@D@}" ;;
+      @D@*) [ "$mode" = abs ] || printf '%s\n' "$tdir${c#@D@}" ;;
       @R@*) printf '%s\n' "$root${c#@R@}" ;;
       "/opt/$app" | "/opt/$app/"*) printf '%s\n' "$root${c#"/opt/$app"}" ;;
       /*) printf '%s\n' "$c" ;;
-      *) printf '%s\n' "$root/$c" ;;
+      *) [ "$mode" = abs ] || printf '%s\n' "$root/$c" ;;
     esac
   done
 }
@@ -78,7 +84,7 @@ _wrapper_candidates() {
 # scan: the caller on the host resolved the mains, the container just uses them.
 find_mains() {
   local tree=$1 app=$2 bindir=${AM_BIN_DIR:-/usr/local/bin}
-  local root seen="" link target f rel c p
+  local root seen="" link target f rel c p wrap
   root=$(_tree_root "$tree")
   [ -n "$root" ] || return 1
   if [ -n "${REQ_MAINS_REL:-}" ]; then
@@ -98,20 +104,28 @@ find_mains() {
       [ -L "$link" ] || [ -f "$link" ] || continue
       target=$(readlink -f "$link" 2>/dev/null || true)
       [ -n "$target" ] && [ -f "$target" ] || continue
-      _inside_tree "$root" "$target" || continue
-      { is_elf "$target" || is_appimage "$target" || is_ai_marker "$target" || [ "$(head -c 2 "$target" 2>/dev/null)" = "#!" ]; } || continue
-      if _add_main "$root" "$seen" "$target" >/dev/null; then
-        seen="${seen:+$seen$'\n'}$target"
-        printf '%s\n' "$target"
+      wrap=""
+      if _inside_tree "$root" "$target"; then
+        { is_elf "$target" || is_appimage "$target" || is_ai_marker "$target" || [ "$(head -c 2 "$target" 2>/dev/null)" = "#!" ]; } || continue
+        if _add_main "$root" "$seen" "$target" >/dev/null; then
+          seen="${seen:+$seen$'\n'}$target"
+          printf '%s\n' "$target"
+        fi
+        wrap=all
+      else
+        # a launcher script outside the tree (AM writes one into the bin dir for some apps):
+        # only the absolute in-tree paths it names are mains
+        is_elf "$target" && continue
+        [ "$(head -c 2 "$target" 2>/dev/null)" = "#!" ] || continue
+        wrap=abs
       fi
-      # wrapper scan only for non-ELF targets (a script); an ELF target needs none
+      # wrapper scan only for scripts; an ELF target needs none
       if ! is_elf "$target"; then
         while IFS= read -r c; do
           [ -n "$c" ] || continue
           case "$c" in
             "$root"/*) ;;
-            /*) continue ;;
-            *) c="$root/$c" ;;
+            *) continue ;;
           esac
           [ -f "$c" ] || continue
           { is_elf "$c" || is_appimage "$c" || is_ai_marker "$c"; } || continue
@@ -119,7 +133,7 @@ find_mains() {
             seen="${seen:+$seen$'\n'}$c"
             printf '%s\n' "$c"
           fi
-        done < <(_wrapper_candidates "$root" "$app" "$target")
+        done < <(_wrapper_candidates "$root" "$app" "$target" "${wrap/all/}")
       fi
     done
   fi

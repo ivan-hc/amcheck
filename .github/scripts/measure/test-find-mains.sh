@@ -89,6 +89,18 @@ else
   if [ -n "$got" ]; then echo "ok   planted: without _inside_tree the outside link is a main"; else echo "FAIL planted: the outside-link check cannot fail"; fail=1; fi
 fi
 
+# AM launcher outside the tree (openarena): a regular file in the bin dir, APP=<name>, exec /opt/$APP/$APP.x86_64
+mkdir -p "$work/tree-oa/openarena" "$work/bin6"
+cp /bin/true "$work/tree-oa/openarena/openarena.x86_64"; chmod +x "$work/tree-oa/openarena/openarena.x86_64"
+cp /bin/true "$work/tree-oa/openarena/oa_ded.x86_64"; chmod +x "$work/tree-oa/openarena/oa_ded.x86_64"
+printf '#!/bin/sh\nAPP=openarena\nexec /opt/$APP/$APP.x86_64\n' > "$work/bin6/openarena"; chmod +x "$work/bin6/openarena"
+check "launcher script outside the tree names the main through APP=" "openarena.x86_64" "$(AM_BIN_DIR="$work/bin6" find_mains "$work/tree-oa/openarena" openarena | sed "s|^$work/tree-oa/openarena/||")"
+# the same launcher does not claim another app's tree
+mkdir -p "$work/tree-oa/other"; cp /bin/true "$work/tree-oa/other/openarena.x86_64"
+check "launcher script of one app is not a main of another tree" "" "$(AM_BIN_DIR="$work/bin6" find_mains "$work/tree-oa/other" other | paste -sd' ' -)"
+printf '#!/bin/sh\nexec /usr/bin/env true readme\n' > "$work/bin6/stranger"; chmod +x "$work/bin6/stranger"; : > "$work/tree-oa/openarena/readme"
+check "a bare word in an outside script does not match a tree file" "openarena.x86_64" "$(AM_BIN_DIR="$work/bin6" find_mains "$work/tree-oa/openarena" openarena | sed "s|^$work/tree-oa/openarena/||")"
+
 # nested wrapper-dir shape (claims-$APP/$APP but binary one level down): link resolves anyway
 mkdir -p "$work/tree-nested/nested"
 cp /bin/true "$work/tree-nested/nested/binary"; chmod +x "$work/tree-nested/nested/binary"
