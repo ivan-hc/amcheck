@@ -12,5 +12,9 @@ Used by "AM": The package manager for AppImage packages and other portable apps 
 
 The install scripts being tested live in the AM repo, not here. AMCHECK runs start on a schedule (every 6 hours, `AMCHECK.yml` only), by manual dispatch, or via `repository_dispatch` (type `check`), for example from AM:
 
-![trigger](https://github.com/user-attachments/assets/3a66f3be-ce4b-4bce-bb51-78e25c8add80)
+<img width="312" height="256" alt="All workflows" src="https://github.com/user-attachments/assets/5bedbfc8-a63a-4101-9fb7-fc29820b52db" />
+<img width="319" height="210" alt="publish-req-images.yml" src="https://github.com/user-attachments/assets/acf6e16c-bd30-4f5b-937a-5c9856c1ff8c" />
+<br>
+<img width="322" height="744" alt="AMCHECK.yml" src="https://github.com/user-attachments/assets/48729a7c-0af2-4968-9d58-9372a6225f05" />
+<img width="321" height="743" alt="AMCHECK-manual-and-upload-icons.yml" src="https://github.com/user-attachments/assets/36513015-8bf2-4c1c-8ba8-49b7af4072e4" />
 
