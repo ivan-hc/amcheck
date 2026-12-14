@@ -3,7 +3,7 @@
 # Ships the X client libraries that apps
 # link against, and deliberately NO Mesa, GL, EGL, Vulkan or GTK: a missing
 # loader for those is what the runtime check is meant to report.
-FROM debian:stable@sha256:a32b8984739287d78c4783b0825bdaaad187d157b16a98e0c0c5e5f2675d81fa
+FROM debian:trixie-20261123@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
