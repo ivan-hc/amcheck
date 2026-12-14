@@ -10474,6 +10474,7 @@ word-sys-pdf-editor dload=158153208 install=- appimage=yes ai_file=word-sys-pdf-
 wordcraft dload=161819128 install=- appimage=yes ai_file=wordcraft ai_bytes=161819128 fuse2=no kind=AppImage
 work-review dload=93514232 install=- appimage=yes ai_file=work-review ai_bytes=93514232 fuse2=no kind=AppImage
 workbuddy-shift dload=100432376 install=- appimage=yes ai_file=workbuddy-shift ai_bytes=100432376 fuse2=no kind=AppImage
+workbuddy-switch dload=101358072 install=- appimage=yes ai_file=trae-workbuddy-switch ai_bytes=101358072 fuse2=no kind=AppImage
 workbuddy-switch2api dload=90028536 install=- appimage=yes ai_file=workbuddy-switch2api ai_bytes=90028536 fuse2=no kind=AppImage
 workdesktop dload=60176888 install=- appimage=yes ai_file=workdesktop ai_bytes=60176888 fuse2=no kind=AppImage
 workflowy dload=187930770 install=- appimage=yes ai_file=workflowy ai_bytes=187930770 fuse2=no kind=AppImage
