@@ -9,6 +9,10 @@
 # A Vulkan library mapping needs libvulkan.so.1 and libvulkan_lvp (lavapipe loads at instance creation).
 # The launch stderr goes to stderr (first lines) as evidence.
 set -uo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+# shellcheck source=lib-main.sh
+. "$here/lib-main.sh"
+app_args_load
 if [ "$#" -ne 2 ]; then
   echo "usage: launch-once.sh <root> <seconds>" >&2
   exit 2
@@ -17,7 +21,7 @@ root=$1 secs=$2
 [ -x "$root/AppRun" ] || { echo "launch-once: no executable $root/AppRun" >&2; exit 1; }
 
 err=$(mktemp)
-APPDIR="$root" "$root/AppRun" >/dev/null 2>"$err" </dev/null &
+APPDIR="$root" "$root/AppRun" ${APP_ARGS[@]+"${APP_ARGS[@]}"} >/dev/null 2>"$err" </dev/null &
 top=$!
 
 # every process whose ancestor chain reaches the top process

@@ -14,6 +14,7 @@ if [ "$#" -ne 3 ]; then
   exit 2
 fi
 tree=$1 app=$2 secs=$3
+app_args_load
 mains=$(find_mains "$tree" "$app") || mains=""
 [ -n "$mains" ] || { echo "requires-runtime: no main file for $app" >&2; exit 1; }
 outall=$(mktemp)
@@ -21,7 +22,7 @@ while IFS= read -r main; do
   [ -n "$main" ] || continue
   case "$main" in /*) ;; *) main="$tree/$main" ;; esac
   err=$(mktemp)
-  timeout -k 5 "$secs" "$main" >/dev/null 2>"$err" </dev/null
+  timeout -k 5 "$secs" "$main" ${APP_ARGS[@]+"${APP_ARGS[@]}"} >/dev/null 2>"$err" </dev/null
   rc=$?
   cat "$err" >&2
   {

@@ -15,6 +15,7 @@ set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 # shellcheck source=lib-main.sh
 . "$here/lib-main.sh"
+user_flags=$(run_user_flags)
 
 if [ "$#" -ne 5 ]; then
   echo "usage: requires-run.sh <opt-root> <install-dir> <app> <gui yes|no> <out-dir>" >&2
@@ -111,7 +112,7 @@ else
     if [ "$gui" = yes ]; then
       # a fresh X server for every launch: a second client on a shared server behaves differently
       start_xvfb || { echo "requires-run: Xvfb did not start for run $run" >&2; exit 1; }
-      docker run --rm --network none $appimage_flags -e "REQ_MAINS_REL=$mains_rel" \
+      docker run --rm --network none $user_flags $appimage_flags -e "REQ_MAINS_REL=$mains_rel" -e "REQ_APP_ARGS=$(app_args_text "$app")" \
         -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
         $appimage_env \
         -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \

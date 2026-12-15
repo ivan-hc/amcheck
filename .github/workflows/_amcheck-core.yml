@@ -49,9 +49,9 @@ on:
         default: "auto"
         type: string
       am_ref:
-        description: "AM commit SHA checked out for every job, so all jobs see the same install scripts"
+        description: "AM commit SHA checked out for every job. Empty (the default) means the latest commit of AM's default branch, resolved once per run by the am-ref job, so all jobs and matrix chunks see the same install scripts"
         required: false
-        default: "06542f9379372a142e6d9324b790fefae6e6b861"
+        default: ""
         type: string
       req_images_tag:
         description: "Tag of the published requirement images (see publish-req-images.yml), e.g. a commit SHA; empty means latest"
@@ -65,7 +65,6 @@ permissions:
 
 env:
   REPO: ivan-hc/AM
-  AM_REF: ${{ inputs.am_ref }}
   TOTEST: ${{ inputs.totest }}
   CHUNK_SIZE: ${{ inputs.chunk_size }}
   # Requirement images, published by publish-req-images.yml. The tag defaults to latest;
@@ -76,8 +75,33 @@ env:
   LC_ALL: C
 
 jobs:
+  am-ref:
+    name: "AM commit 📌"
+    runs-on: ubuntu-26.04
+    outputs:
+      sha: ${{ steps.resolve.outputs.sha }}
+    steps:
+      - name: "Resolve the AM commit"
+        id: resolve
+        env:
+          REQUESTED: ${{ inputs.am_ref }}
+        run: |
+          # One resolution per run: every job takes the SHA from this job's output, so a push to AM
+          # during the run cannot give two matrix chunks different install scripts.
+          sha=$REQUESTED
+          if [ -z "$sha" ]; then
+            sha=$(git ls-remote "https://github.com/$REPO" HEAD | cut -f1)
+          fi
+          if ! printf '%s' "$sha" | grep -Eq '^[0-9a-f]{40}$'; then
+            echo "::error::AM commit is not a 40-character SHA: [$sha] (am_ref input: [$REQUESTED])"
+            exit 1
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "### 📌 AM commit: [\`${sha:0:8}\`](https://github.com/$REPO/commit/$sha)" >> "$GITHUB_STEP_SUMMARY"
+
   show-stats:
     name: "stats 📝"
+    needs: am-ref
     runs-on: ubuntu-26.04
     outputs:
       all: ${{ steps.count.outputs.all }}
@@ -89,7 +113,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: ${{ env.REPO }}
-          ref: ${{ env.AM_REF }}
+          ref: ${{ needs.am-ref.outputs.sha }}
 
       - name: "Count programs 📊"
         if: inputs.reset_stats != 'true'
@@ -180,6 +204,7 @@ jobs:
           bash .github/scripts/measure/test-measure.sh
           bash .github/scripts/test-select-apps.sh
           bash .github/scripts/test-aggregate-results.sh
+          bash .github/scripts/test-am-ref.sh
           bash .github/scripts/measure/test-fields.sh
           bash .github/scripts/measure/test-fuse-check.sh
           bash .github/scripts/measure/test-pack-app-fields.sh
@@ -194,6 +219,8 @@ jobs:
           bash .github/scripts/measure/test-install-budget.sh
           bash .github/scripts/measure/test-kind.sh
           bash .github/scripts/measure/test-find-mains.sh
+          bash .github/scripts/measure/test-app-args.sh
+          bash .github/scripts/measure/test-run-user.sh
           bash .github/scripts/measure/test-probe-inside.sh
           bash .github/scripts/measure/test-xvfb-per-launch.sh
 
@@ -341,7 +368,7 @@ jobs:
 
   static-checks:
     name: "static 🔍"
-    needs: generate-matrix
+    needs: [am-ref, generate-matrix]
     if: ${{ needs.generate-matrix.outputs.skip != 'true' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 15
@@ -350,7 +377,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: ${{ env.REPO }}
-          ref: ${{ env.AM_REF }}
+          ref: ${{ needs.am-ref.outputs.sha }}
 
       - name: "Checkout AMCHECK"
         uses: actions/checkout@v7
@@ -403,7 +430,7 @@ jobs:
 
   run-actions:
     name: "🔨"
-    needs: [generate-matrix, static-checks, measure-gate]
+    needs: [am-ref, generate-matrix, static-checks, measure-gate]
     runs-on: ubuntu-26.04
     # 120 = the 40-minute start budget below + one app's worst case: the install (23 min, one budget
     # for all its attempts) then the requirement check (20 min). Run 47837015774 hit 75 minutes.
@@ -420,7 +447,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: ${{ env.REPO }}
-          ref: ${{ env.AM_REF }}
+          ref: ${{ needs.am-ref.outputs.sha }}
 
       - name: "Checkout AMCHECK"
         uses: actions/checkout@v7
@@ -815,15 +842,12 @@ jobs:
 
   app-fields:
     name: "app fields 🧾"
-    needs: [measure-gate, update-results]
+    needs: [am-ref, measure-gate, update-results]
     # always(): a failed upstream job (run-actions, when one chunk fails) would
     # otherwise skip this job, because GitHub skips a job below any failed job in its chain.
     if: ${{ always() && needs.measure-gate.outputs.measure == 'true' && needs.update-results.result == 'success' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 30
-    env:
-      # Site repo commit the fields are computed against: Portable-Linux-Apps/Portable-Linux-Apps.github.io main at c016987d (2026-12-03)
-      SITE_REF: c016987dd9bcb9d33534bdbeed13246ed962b9ff
     steps:
       - name: "Checkout AMCHECK"
         uses: actions/checkout@v7
@@ -837,10 +861,11 @@ jobs:
           path: results
 
       - name: "Checkout site"
+        # the site's default branch. One job, one checkout, so no two jobs can see different
+        # site versions (the AM commit is resolved once, by the am-ref job, because matrix jobs must agree on the install scripts)
         uses: actions/checkout@v7
         with:
           repository: Portable-Linux-Apps/Portable-Linux-Apps.github.io
-          ref: ${{ env.SITE_REF }}
           path: site
           persist-credentials: false
 
@@ -850,7 +875,7 @@ jobs:
 
       - name: "Pack fields 📦"
         env:
-          AM_SHA: ${{ env.AM_REF }}
+          AM_SHA: ${{ needs.am-ref.outputs.sha }}
         run: |
           RUNNER_IMAGE="${ImageOS:-unknown}-${ImageVersion:-unknown}" \
             bash amcheck/.github/scripts/measure/pack-app-fields.sh site results out

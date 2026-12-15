@@ -18,6 +18,7 @@ set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 # shellcheck source=lib-main.sh
 . "$here/lib-main.sh"
+user_flags=$(run_user_flags)
 
 if [ "$#" -ne 4 ]; then
   echo "usage: probe-run.sh <opt-root> <install-dir> <app> <out-dir>" >&2
@@ -92,7 +93,7 @@ for api in opengl vulkan; do
   for run in 1 2; do
     txt="$out/probe-log-$api-run$run-$app.txt"
     start_xvfb || { echo "probe-run: Xvfb did not start for $api run $run" >&2; exit 1; }
-    docker run --rm --network none -e "REQ_MAINS_REL=$mains_rel" \
+    docker run --rm --network none $user_flags -e "REQ_MAINS_REL=$mains_rel" -e "REQ_APP_ARGS=$(app_args_text "$app")" \
       -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
       $appimage_env $appimage_flags ${icd:+-e VK_ICD_FILENAMES=$icd} \
       -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \
