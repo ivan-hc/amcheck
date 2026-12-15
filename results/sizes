@@ -6727,6 +6727,7 @@ openwaggle dload=173771096 install=- appimage=yes ai_file=openwaggle.real ai_byt
 openwar3 dload=144876383 install=- appimage=yes ai_file=openwar3.real ai_bytes=144876383 fuse2=yes kind=AppImage
 openwhispr dload=562694957 install=- appimage=yes ai_file=openwhispr.real ai_bytes=562694957 fuse2=yes kind=AppImage
 openwren dload=93252088 install=- appimage=yes ai_file=openwren ai_bytes=93252088 fuse2=no kind=AppImage
+openxcom3d dload=13908472 install=- appimage=yes ai_file=openxcom3d ai_bytes=13908472 fuse2=no kind=AppImage
 openxjv dload=459142336 install=- appimage=yes ai_file=openxjv.real ai_bytes=459142336 fuse2=yes kind=AppImage
 openxray dload=31500628 install=- appimage=yes ai_file=openxray ai_bytes=31500628 fuse2=no kind=AppImage
 openxtalk-beyond dload=811555320 install=- appimage=yes ai_file=openxtalk-beyond ai_bytes=811555320 fuse2=no kind=AppImage
@@ -9742,6 +9743,16 @@ tradicted-journal dload=125658490 install=- appimage=yes ai_file=tradicted-journ
 trae-workbuddy-switch dload=101374456 install=- appimage=yes ai_file=trae-workbuddy-switch ai_bytes=101374456 fuse2=no kind=AppImage
 trailinspector dload=87984632 install=- appimage=yes ai_file=trailinspector ai_bytes=87984632 fuse2=no kind=AppImage
 trajectory dload=81213944 install=- appimage=yes ai_file=trajectory ai_bytes=81213944 fuse2=no kind=AppImage
+transcribeaiui dload=222300528 install=- appimage=yes ai_file=transcribeaiui.real ai_bytes=222300528 fuse2=yes kind=AppImage
+transcriptionsuite dload=131604372 install=- appimage=yes ai_file=transcriptionsuite.real ai_bytes=131604372 fuse2=yes kind=AppImage
+transcritorio dload=893568192 install=- appimage=yes ai_file=transcritorio.real ai_bytes=893568192 fuse2=yes kind=AppImage
+transel dload=20724216 install=- appimage=yes ai_file=transel ai_bytes=20724216 fuse2=no kind=AppImage
+transfernow dload=118569706 install=- appimage=yes ai_file=transfernow.real ai_bytes=118569706 fuse2=yes kind=AppImage
+transformer dload=2059600 install=2063956 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+transgentic dload=117603508 install=- appimage=yes ai_file=transgentic.real ai_bytes=117603508 fuse2=yes kind=AppImage
+transit dload=20625912 install=- appimage=yes ai_file=transit ai_bytes=20625912 fuse2=no kind=AppImage
+transkit-desktop dload=116503744 install=- appimage=yes ai_file=transkit-desktop.real ai_bytes=116503744 fuse2=yes kind=AppImage
+translation dload=289043549 install=- appimage=yes ai_file=translation ai_bytes=289043549 fuse2=no kind=AppImage
 translation-overlay dload=315812184 install=- appimage=yes ai_file=translation-overlay.real ai_bytes=315812184 fuse2=yes kind=AppImage
 translatium dload=104123046 install=- appimage=yes ai_file=translatium.real ai_bytes=104123046 fuse2=yes kind=AppImage
 translator dload=87042552 install=- appimage=yes ai_file=translator ai_bytes=87042552 fuse2=no kind=AppImage
