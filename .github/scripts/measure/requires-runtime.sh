@@ -14,16 +14,23 @@ if [ "$#" -ne 3 ]; then
   exit 2
 fi
 tree=$1 app=$2 secs=$3
-main=$(find_main "$tree" "$app") || { echo "requires-runtime: no main file for $app" >&2; exit 1; }
-err=$(mktemp)
-timeout -k 5 "$secs" "$main" >/dev/null 2>"$err" </dev/null
-rc=$?
-cat "$err" >&2
-{
-  # ld.so while starting the program: "error while loading shared libraries: X: ..."
-  sed -n 's/.*error while loading shared libraries: \([^:]*\):.*/\1/p' "$err"
-  # dlopen() failures in the program: "X: cannot open shared object file"
-  sed -n 's/^\(lib[^:[:space:]]*\): cannot open shared object file.*/\1/p' "$err"
-} | sort -u
-echo "requires-runtime: exit $rc" >&2
-rm -f "$err"
+app_args_load
+mains=$(find_mains "$tree" "$app") || mains=""
+[ -n "$mains" ] || { echo "requires-runtime: no main file for $app" >&2; exit 1; }
+outall=$(mktemp)
+while IFS= read -r main; do
+  [ -n "$main" ] || continue
+  case "$main" in /*) ;; *) main="$tree/$main" ;; esac
+  err=$(mktemp)
+  timeout -k 5 "$secs" "$main" ${APP_ARGS[@]+"${APP_ARGS[@]}"} >/dev/null 2>"$err" </dev/null
+  rc=$?
+  cat "$err" >&2
+  {
+    sed -n 's/.*error while loading shared libraries: \([^:]*\):.*/\1/p' "$err"
+    sed -n 's/^\(lib[^:[:space:]]*\): cannot open shared object file.*/\1/p' "$err"
+  } >> "$outall"
+  echo "requires-runtime: $main exit $rc" >&2
+  rm -f "$err"
+done <<< "$mains"
+sort -u "$outall"
+rm -f "$outall"

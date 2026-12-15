@@ -129,12 +129,12 @@ _evidence_field() {  # _evidence_field <key> <evidence-line> -> value, or "-" wh
   printf '%s\n' "-"
 }
 
-assume_from_evidence() {  # assume_from_evidence <probe-line> <evidence-line>
+assume_from_evidence() {  # assume_from_evidence <probe-line> <evidence-lines>
   # Prints the probe line first, then one "assumed <api>=yes: <library>" line per change.
+  # The evidence may hold several lines (one per main); BUNDLED is their union.
   local probe=$1 ev=$2 bundled api re verdict name kv key out="" reasons=""
-  bundled=$(_evidence_field BUNDLED "$ev")
+  bundled=$(printf '%s\n' "$ev" | while IFS= read -r _l; do _evidence_field BUNDLED "$_l"; done | tr ',' '\n' | sed '/^$/d; /^-$/d' | sort -u)
   [ "$bundled" = "-" ] && bundled=""
-  bundled=$(printf '%s\n' "$bundled" | tr ',' '\n' | sed '/^$/d')
   for api in opengl vulkan; do
     case "$api" in opengl) re=$OPENGL_LIB_RE ;; vulkan) re=$VULKAN_LIB_RE ;; esac
     verdict=$(_field_value "$api" "$probe") || continue

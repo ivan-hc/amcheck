@@ -837,10 +837,10 @@ bbg dload=124596278 install=- appimage=yes ai_file=bbg.real ai_bytes=124596278 f
 bbport dload=286078235 install=5063 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
 bbt dload=5882482 install=5066 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
 bcashjr-wallet dload=31320568 install=5071 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
-bcd-sys dload=15718904 install=5076 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+bcd-sys dload=15718904 install=- appimage=yes ai_file=bcd-sys ai_bytes=15718904 fuse2=no kind=AppImage
 bchat-desktop dload=186924258 install=- appimage=yes ai_file=bchat-desktop.real ai_bytes=186924258 fuse2=yes kind=AppImage
 bcm-convertor dload=131119391 install=- appimage=yes ai_file=bcm-convertor.real ai_bytes=131119391 fuse2=yes kind=AppImage
-bd2modmanager dload=141896184 install=5093 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+bd2modmanager dload=141896184 install=- appimage=yes ai_file=bd2modmanager ai_bytes=141896184 fuse2=no kind=AppImage
 bdash dload=161710918 install=- appimage=yes ai_file=bdash.real ai_bytes=161710918 fuse2=yes kind=AppImage
 bdl dload=96606712 install=- appimage=yes ai_file=bdl ai_bytes=96606712 fuse2=no kind=AppImage
 beach-recomp dload=25881080 install=- appimage=yes ai_file=beach-recomp ai_bytes=25881080 fuse2=no kind=AppImage

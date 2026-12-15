@@ -122,6 +122,7 @@ based opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-
 basiliskii opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 baudrun opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-
 bauh opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
+bcd-sys opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 bedrockboot opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 bench-cli opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 benchup opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
@@ -155,7 +156,7 @@ boilr opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 bookmark-dlp opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 bootable opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
 bootstrap-love2d-project opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
-bottles opengl=no vulkan=no opengl_missing=- vulkan_missing=-
+bottles opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 braincup opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
 brave-origin opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 bread opengl=no vulkan=no opengl_missing=- vulkan_missing=-
