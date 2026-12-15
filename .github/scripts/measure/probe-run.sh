@@ -33,8 +33,9 @@ mkdir -p "$out" || exit 1
 # single mode: the single launch of an AppImage already wrote the probe. A non-AppImage
 # (archive install) has no single launch, so it takes the extract path, as single-run.sh does.
 if [ "${REQ_APPIMAGE_MODE:-single}" = single ]; then
-  main=$(find_main "$tree" "$app") || { echo "probe-run: no main file for $app" >&2; exit 1; }
-  if is_appimage "$main"; then
+  if ! find_appimage "$tree" "$app" >/dev/null; then
+    if find_main "$tree" "$app" >/dev/null; then :; else echo "probe-run: no main file for $app" >&2; exit 1; fi
+  else
     echo "probe-run: single mode, the probe for $app was written by requires-run.sh" >&2
     exit 0
   fi
@@ -51,6 +52,15 @@ case "$mode" in
   mount) appimage_flags="-e REQ_APPIMAGE_MODE=mount --device /dev/fuse --cap-add SYS_ADMIN --security-opt apparmor=unconfined"; appimage_env="" ;;
   *) echo "REQ_APPIMAGE_MODE must be extract or mount" >&2; exit 2 ;;
 esac
+
+# Resolve mains on the host; inside the container there are no /usr/local/bin
+# links for this app, so pass tree-relative paths (the in-container probe reads them).
+treeroot=$(cd "$tree" && pwd -P)
+mains_rel=""
+while IFS= read -r m; do
+  [ -n "$m" ] || continue
+  mains_rel="${mains_rel:+$mains_rel$'\n'}${m#"$treeroot"/}"
+done <<< "$(find_mains "$tree" "$app" 2>/dev/null || true)"
 
 work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/probe.XXXXXX") || exit 1
 xdir="$work/x11"
@@ -82,7 +92,7 @@ for api in opengl vulkan; do
   for run in 1 2; do
     txt="$out/probe-log-$api-run$run-$app.txt"
     start_xvfb || { echo "probe-run: Xvfb did not start for $api run $run" >&2; exit 1; }
-    docker run --rm --network none \
+    docker run --rm --network none -e "REQ_MAINS_REL=$mains_rel" \
       -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
       $appimage_env $appimage_flags ${icd:+-e VK_ICD_FILENAMES=$icd} \
       -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \

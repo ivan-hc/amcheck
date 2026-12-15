@@ -193,6 +193,9 @@ jobs:
           bash .github/scripts/measure/test-collect-icons.sh
           bash .github/scripts/measure/test-install-budget.sh
           bash .github/scripts/measure/test-kind.sh
+          bash .github/scripts/measure/test-find-mains.sh
+          bash .github/scripts/measure/test-probe-inside.sh
+          bash .github/scripts/measure/test-xvfb-per-launch.sh
 
       - name: "Decide 📏"
         id: decide

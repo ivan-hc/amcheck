@@ -40,6 +40,8 @@ cp "$site_src/zk" "$site/apps/bad-dload"
 # fx-skip: listed in the skip list, with a hand-set REQUIRES that must survive write-back
 cp "$site_src/zk" "$site/apps/fx-skip"
 sed -i '/^# SITES:/a # REQUIRES: Hand set' "$site/apps/fx-skip"
+# fx-gl: several kinds in the record ("+" between kinds, "_" inside one)
+sed -i 's/^\(fx-gl .*\)$/\1 kind=Static_Binary+Portable_Bundle/' "$res/sizes"
 printf 'bad-dload dload=abc install=- appimage=no ai_file=- ai_bytes=-\n' >> "$res/sizes"
 printf 'bad-dload libz.so.1\n' >> "$res/requires-raw"
 for f in 007-nightfire-remastered zk fx-gl bad-dload fx-skip; do cp "$site/apps/$f" "$work/before-$f"; done
@@ -56,6 +58,9 @@ check "007: SIZE and REQUIRES from the real run" "$want_007" "$(fields "$site/ap
 
 # 1b. KIND from the record is written before SIZE, with its spaces restored (007 is an AppImage here)
 check "007: KIND written before SIZE" "# KIND: AppImage" "$(grep -E '^# KIND: ' "$site/apps/007-nightfire-remastered")"
+
+# 1c. several kinds: joined with ", ", spaces restored
+check "fx-gl: several kinds written as a list" "# KIND: Static Binary, Portable Bundle" "$(grep -E '^# KIND: ' "$site/apps/fx-gl")"
 
 # 2. archive app, measured and nothing needed: SIZE with install, no REQUIRES line
 check "zk: SIZE with install, no REQUIRES line" "# SIZE: 11082007 19434125" "$(fields "$site/apps/zk")"

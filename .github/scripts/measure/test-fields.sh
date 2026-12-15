@@ -64,6 +64,16 @@ check "wrong family: a shipped libvulkan does not set opengl" \
   "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
 assumed vulkan=yes: libvulkan.so.1 is named by the static evidence and shipped" \
   "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' "$ev_named")"
+ev_two='x MAIN=bin/a NEEDED=libc.so.6 DLOPEN=- BUNDLED=-
+x MAIN=bin/b NEEDED=libc.so.6 DLOPEN=libvulkan.so.1 BUNDLED=libvulkan.so.1'
+check "several evidence lines: BUNDLED is their union, a dash line adds nothing" \
+  "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
+assumed vulkan=yes: libvulkan.so.1 is named by the static evidence and shipped" \
+  "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' "$ev_two")"
+check "several evidence lines, all dashes: unchanged" \
+  "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" \
+  "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' 'x MAIN=bin/a NEEDED=- DLOPEN=- BUNDLED=-
+x MAIN=bin/b NEEDED=- DLOPEN=- BUNDLED=-')"
 check "probe already yes: unchanged, no reason" \
   "opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-" \
   "$(assume_from_evidence 'opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-' "$ev_named")"

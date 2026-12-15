@@ -16,8 +16,8 @@
 #            while the AppImage sits beside it as <app>.real.
 #   ai_bytes byte size of ai_file
 #   fuse2    yes when the AppImage needs FUSE2 (fuse-check.sh, AM's rule); no otherwise
-#   kind     the app's kind (kind.sh), with spaces written as underscores: the record is
-#            space-separated. write-back.sh turns the underscores back into spaces.
+#   kind     the app's kind(s) (kind.sh): underscores inside a kind, "+" between kinds
+#            ("Static_Binary+Binary"). write-back.sh decodes both.
 set -euo pipefail
 # shellcheck source=kind.sh
 . "$(cd "$(dirname "$0")" && pwd)/kind.sh"
@@ -66,7 +66,7 @@ else
   install_field=$install
 fi
 
-kind=$(app_kind "$appdir" "$app" | tr ' ' '_')
+kind=$(app_kind "$appdir" "$app" | sed 's/, /+/g; s/ /_/g')
 printf '%s dload=%s install=%s appimage=%s ai_file=%s ai_bytes=%s fuse2=%s kind=%s\n' \
   "$app" "$dload" "$install_field" "$appimage" "$ai_file" "$ai_bytes" "$fuse2" "$kind" > "$out"
 cat "$out"

@@ -13,6 +13,8 @@
 #      REQ_SECS   seconds the GUI app runs (default 30)
 set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
+# shellcheck source=lib-main.sh
+. "$here/lib-main.sh"
 
 if [ "$#" -ne 5 ]; then
   echo "usage: requires-run.sh <opt-root> <install-dir> <app> <gui yes|no> <out-dir>" >&2
@@ -27,6 +29,14 @@ base=${REQ_BASE:-$([ "${REQ_APPIMAGE_MODE:-single}" = mount ] && echo amcheck-re
 xvfb_img=${REQ_XVFB:-amcheck-req-xvfb:local}
 secs=${REQ_SECS:-30}
 mkdir -p "$out" || exit 1
+# Resolve the mains on the host (the /usr/local/bin links live there); in the
+# container the tree appears as /app, so pass paths relative to the tree.
+treeroot=$(cd "$tree" && pwd -P)
+mains_rel=""
+while IFS= read -r m; do
+  [ -n "$m" ] || continue
+  mains_rel="${mains_rel:+$mains_rel$'\n'}${m#"$treeroot"/}"
+done <<< "$(find_mains "$tree" "$app" 2>/dev/null || true)"
 # How AppImages run inside containers. single (default): one extraction and one launch (single-run.sh).
 # extract: the AppImage is extracted
 # or run with APPIMAGE_EXTRACT_AND_RUN=1, no FUSE. mount: the container gets FUSE
@@ -75,7 +85,7 @@ start_xvfb() {
 for run in 1 2; do
   runwork="$work/run$run"
   mkdir -p "$runwork/extract"
-  docker run --rm --network none $appimage_flags \
+  docker run --rm --network none $appimage_flags -e "REQ_MAINS_REL=$mains_rel" \
     -v "$tree":/app:ro -v "$runwork/extract":/work -v "$here":/scripts:ro \
     "$base" bash /scripts/requires-static.sh /app "$app" /work \
     > "$runwork/static.txt" 2> "$runwork/static.err" || {
@@ -101,7 +111,7 @@ else
     if [ "$gui" = yes ]; then
       # a fresh X server for every launch: a second client on a shared server behaves differently
       start_xvfb || { echo "requires-run: Xvfb did not start for run $run" >&2; exit 1; }
-      docker run --rm --network none $appimage_flags \
+      docker run --rm --network none $appimage_flags -e "REQ_MAINS_REL=$mains_rel" \
         -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
         $appimage_env \
         -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \

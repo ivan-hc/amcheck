@@ -25,8 +25,8 @@ tree="$root/$dir"
 case "$gui" in yes | no) ;; *) echo "single-run: gui must be yes or no" >&2; exit 2 ;; esac
 mkdir -p "$out" || exit 1
 
-main=$(find_main "$tree" "$app") || { echo "single-run: no main file for $app" >&2; exit 1; }
-if ! is_appimage "$main"; then
+main=$(find_appimage "$tree" "$app") || main=""
+if [ -z "$main" ]; then
   echo "single-run: $app is not an AppImage, using the extract path" >&2
   exec env REQ_APPIMAGE_MODE=extract bash "$here/requires-run.sh" "$root" "$dir" "$app" "$gui" "$out"
 fi
