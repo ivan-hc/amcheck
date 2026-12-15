@@ -32,6 +32,7 @@ if [ "$#" -ne 4 ]; then
   exit 2
 fi
 tree=$1 app=$2 secs=$3 api=$4
+app_args_load
 case "$api" in opengl | vulkan) ;; *) echo "probe-inside: api must be opengl or vulkan" >&2; exit 2 ;; esac
 mains=$(find_mains "$tree" "$app") || mains=""
 [ -n "$mains" ] || { echo "probe-inside: no main file for $app" >&2; exit 1; }
@@ -110,9 +111,9 @@ run_window() {
     i=$((slot + n)); n=$((n + 1))
     if [ "$isolate" = yes ]; then
       mkdir -p "$workdir/home-$i"
-      HOME="$workdir/home-$i" "$m" >/dev/null 2>"$workdir/stderr-$i" </dev/null &
+      HOME="$workdir/home-$i" "$m" ${APP_ARGS[@]+"${APP_ARGS[@]}"} >/dev/null 2>"$workdir/stderr-$i" </dev/null &
     else
-      "$m" >/dev/null 2>"$workdir/stderr-$i" </dev/null &
+      "$m" ${APP_ARGS[@]+"${APP_ARGS[@]}"} >/dev/null 2>"$workdir/stderr-$i" </dev/null &
     fi
     pids_of="$pids_of $i:$!"
   done

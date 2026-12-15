@@ -14,6 +14,7 @@ set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 # shellcheck source=lib-main.sh
 . "$here/lib-main.sh"
+user_flags=$(run_user_flags)
 
 if [ "$#" -ne 5 ]; then
   echo "usage: single-run.sh <opt-root> <install-dir> <app> <gui yes|no> <out-dir>" >&2
@@ -77,7 +78,7 @@ else
         echo "single-run: could not start Xvfb sidecar" >&2; exit 1; }
     for _ in $(seq 1 30); do [ -S "$xdir/X99" ] && break; sleep 1; done
     [ -S "$xdir/X99" ] || { echo "single-run: Xvfb socket never appeared" >&2; exit 1; }
-    docker run --rm --network none \
+    docker run --rm --network none $user_flags -e "REQ_APP_ARGS=$(app_args_text "$app")" \
       -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
       -e VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/lvp_icd.json \
       -v "$x":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \

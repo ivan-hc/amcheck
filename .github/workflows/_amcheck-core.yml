@@ -194,6 +194,8 @@ jobs:
           bash .github/scripts/measure/test-install-budget.sh
           bash .github/scripts/measure/test-kind.sh
           bash .github/scripts/measure/test-find-mains.sh
+          bash .github/scripts/measure/test-app-args.sh
+          bash .github/scripts/measure/test-run-user.sh
           bash .github/scripts/measure/test-probe-inside.sh
           bash .github/scripts/measure/test-xvfb-per-launch.sh
 
@@ -821,9 +823,6 @@ jobs:
     if: ${{ always() && needs.measure-gate.outputs.measure == 'true' && needs.update-results.result == 'success' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 30
-    env:
-      # Site repo commit the fields are computed against: Portable-Linux-Apps/Portable-Linux-Apps.github.io main at c016987d (2026-12-03)
-      SITE_REF: c016987dd9bcb9d33534bdbeed13246ed962b9ff
     steps:
       - name: "Checkout AMCHECK"
         uses: actions/checkout@v7
@@ -837,10 +836,11 @@ jobs:
           path: results
 
       - name: "Checkout site"
+        # the site's default branch. One job, one checkout, so no two jobs can see different
+        # site versions (AM_REF is pinned because matrix jobs must agree on the install scripts)
         uses: actions/checkout@v7
         with:
           repository: Portable-Linux-Apps/Portable-Linux-Apps.github.io
-          ref: ${{ env.SITE_REF }}
           path: site
           persist-credentials: false
 
