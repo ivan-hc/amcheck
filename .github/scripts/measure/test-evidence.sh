@@ -8,14 +8,13 @@ trap 'rm -rf "$work"' EXIT
 fail=0
 check() { if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1: want [$2] got [$3]"; fail=1; fi; }
 
+test_apps_dir="$(cd "$here/../../.." && pwd)/test-apps"
+. "$test_apps_dir/lib.sh"
+ensure_test_apps "$work/test-apps"
+
 mkdir -p "$work/t/shared/bin" "$work/t/shared/lib"
-cat > "$work/m.c" <<'C'
-#include <zlib.h>
-#include <stdio.h>
-static const char *names[] = { "renderer_opengl2.so", "libGL.so.1" };
-int main(int argc, char **argv) { printf("%d %s\n", (int)compressBound(10), names[argc % 2]); return 0; }
-C
-gcc -o "$work/t/shared/bin/fixapp" "$work/m.c" -lz 2>/dev/null || { echo "gcc with zlib failed (install zlib1g-dev)"; exit 1; }
+cp "$TEST_APPS_BIN/evidence-app" "$work/t/shared/bin/fixapp" 2>/dev/null
+[ -x "$work/t/shared/bin/fixapp" ] || { echo "FAIL fixture: evidence-app could not be built (gcc with zlib failed, install zlib1g-dev)"; exit 1; }
 : > "$work/t/shared/lib/libGL.so.1"        # named in the strings: bundled, listed
 : > "$work/t/shared/lib/libz.so.1"         # NEEDED: bundled, listed
 : > "$work/t/shared/lib/libunnamed.so.9"   # named nowhere: left out

@@ -200,6 +200,15 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y --no-install-recommends $missing
           fi
+          # Test-app fixtures are built once here and shared with later steps
+          # (including 'Test requirement check') via GITHUB_ENV.
+          export TEST_APPS_BIN="$RUNNER_TEMP/test-apps-bin"
+          echo "TEST_APPS_BIN=$RUNNER_TEMP/test-apps-bin" >> "$GITHUB_ENV"
+          if [ ! -x "$RUNNER_TEMP/test-apps-bin/gl" ]; then
+            build_start=$SECONDS
+            bash test-apps/build.sh "$RUNNER_TEMP/test-apps-bin"
+            echo "test-apps fixtures built in $((SECONDS-build_start))s"
+          fi
           bash .github/scripts/test-measure-gate.sh
           bash .github/scripts/measure/test-measure.sh
           bash .github/scripts/test-select-apps.sh

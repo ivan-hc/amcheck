@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Tests for kind.sh: the KIND of an installed app. Fixtures are built here (ELF headers patched,
-# binaries compiled with gcc). A fixture that cannot be built fails the run.
+# Tests for kind.sh: the KIND of an installed app. Fixtures come from test-apps (ELF headers patched
+# here). A fixture that cannot be built fails the run.
 # Exit 0 only when every case matches.
 set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
@@ -10,7 +10,11 @@ trap 'rm -rf "$work"' EXIT
 mkdir -p "$work/emptybin"; export AM_BIN_DIR="$work/emptybin"
 fail=0
 check() { if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1: want [$2] got [$3]"; fail=1; fi; }
-need() { if [ "$2" -ne 0 ]; then echo "FAIL fixture: $1 could not be built"; fail=1; return 1; fi; return 0; }
+need() { if [ -z "${TEST_APPS_BIN:-}" ] || [ ! -e "$TEST_APPS_BIN/$1" ]; then echo "FAIL fixture: $1 could not be built"; fail=1; return 1; fi; return 0; }
+test_apps_dir="$(cd "$here/../../.." && pwd)/test-apps"
+. "$test_apps_dir/lib.sh"
+ensure_test_apps "$work/test-apps"
+for fixture in clean clean-static libshipped.so use-shipped use-shipped-norpath; do need "$fixture"; done
 
 # ELF header copied from a real binary, bytes 8-9 replaced with the given marker
 elf_with_marker() {  # elf_with_marker <file> <marker>
@@ -55,33 +59,30 @@ check "other: a plain file with no marker" "other" "$(app_kind "$t/oth-app" oth-
 # 6. ELF split by DT_NEEDED: static, portable bundle (library shipped), binary (library not shipped)
 if command -v gcc >/dev/null 2>&1; then
   t=$work/elf; mkdir -p "$t/static-app" "$t/bundle-app/lib" "$t/host-app" "$work/elfbin"
-  printf 'int main(void){return 0;}\n' > "$work/m.c"
-  gcc -static -o "$t/static-app/static-app" "$work/m.c" >/dev/null 2>&1; need "static binary (gcc -static)" $?
-  printf 'int shipped_fn(void){return 7;}\n' > "$work/l.c"
-  gcc -shared -fPIC -Wl,-soname,libshipped.so -o "$t/bundle-app/lib/libshipped.so" "$work/l.c" >/dev/null 2>&1; need "shared library" $?
-  # main calls the library: with --as-needed (the Ubuntu default) an unused library is not NEEDED
-  printf 'int shipped_fn(void);\nint main(void){return shipped_fn() == 7 ? 0 : 1;}\n' > "$work/use.c"
-  gcc -o "$t/bundle-app/bundle-app" "$work/use.c" -L"$t/bundle-app/lib" -lshipped -Wl,-rpath,'$ORIGIN/lib' >/dev/null 2>&1; need "bundle binary" $?
-  gcc -o "$t/host-app/host-app" "$work/use.c" -L"$t/bundle-app/lib" -lshipped >/dev/null 2>&1; need "host binary" $?
+  cp "$TEST_APPS_BIN/clean-static" "$t/static-app/static-app"
+  cp "$TEST_APPS_BIN/libshipped.so" "$t/bundle-app/lib/libshipped.so"
+  # use-shipped is built with -Wl,-rpath,'$ORIGIN/lib', so the lib/ subdir layout still resolves
+  cp "$TEST_APPS_BIN/use-shipped" "$t/bundle-app/bundle-app"
+  cp "$TEST_APPS_BIN/use-shipped-norpath" "$t/host-app/host-app"
   # the host binary links the library, but this tree does not ship it
   check "Static Binary: no DT_NEEDED" "Static Binary" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/static-app" static-app)"
   check "Portable Bundle: dynamic binary, the tree ships its library" "Portable Bundle" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/bundle-app" bundle-app)"
   check "Binary: dynamic, the tree ships no library (needs the host)" "Binary" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/host-app" host-app)"
 else
-  echo "FAIL fixture: gcc is not installed"; fail=1
+  echo "FAIL fixture: test-apps could not be built (gcc is not installed)"; fail=1
 fi
 
 # Portable Bundle without a library named by the main file: the launcher needs only libc, and the
 # tree ships its own shared library (firefox: libxul.so is loaded at run time, not in NEEDED)
 t=$work/ffl; mkdir -p "$t/ff-app/lib"
-gcc -shared -fPIC -o "$t/ff-app/lib/libxul.so" "$work/l.c" >/dev/null 2>&1; need "libxul-like library" $?
-gcc -o "$t/ff-app/ff-app" "$work/m.c" >/dev/null 2>&1; need "launcher (libc only)" $?
+cp "$TEST_APPS_BIN/libshipped.so" "$t/ff-app/lib/libxul.so"
+cp "$TEST_APPS_BIN/clean" "$t/ff-app/ff-app"
 check "Portable Bundle: launcher names only libc, the tree ships a library" "Portable Bundle" "$(app_kind "$t/ff-app" ff-app)"
 
 # 7-Zip shape: AM links /usr/local/bin/<app> to the dynamic binary; the static one is a sibling
 t=$work/z; mkdir -p "$t/z-app" "$work/amlinks"
-gcc -o "$t/z-app/7zz" "$work/m.c" -static-libgcc >/dev/null 2>&1; need "7zz-like dynamic binary" $?
-gcc -static -o "$t/z-app/7zzs" "$work/m.c" >/dev/null 2>&1; need "7zzs-like static binary" $?
+cp "$TEST_APPS_BIN/clean" "$t/z-app/7zz"
+cp "$TEST_APPS_BIN/clean-static" "$t/z-app/7zzs"
 ln -sf "$t/z-app/7zz" "$work/amlinks/z-app"
 check "launcher link decides the main file: the dynamic 7zz, not the static sibling" "Binary" "$(AM_BIN_DIR=$work/amlinks app_kind "$t/z-app" z-app)"
 
@@ -91,8 +92,8 @@ ln -sf "$t/z-app/7zzs" "$work/amlinks/z-app-static"
 check "static + dynamic mains: both kinds listed" "Static Binary, Binary" "$(AM_BIN_DIR=$work/amlinks app_kind "$t/z-app" z-app)"
 # same kind twice collapses to one
 t=$work/dup; mkdir -p "$t/dup-app" "$work/amlinks2"
-gcc -o "$t/dup-app/a" "$work/m.c" -static-libgcc >/dev/null 2>&1; need "dup binary a" $?
-gcc -o "$t/dup-app/b" "$work/m.c" -static-libgcc >/dev/null 2>&1; need "dup binary b" $?
+cp "$TEST_APPS_BIN/clean" "$t/dup-app/a"
+cp "$TEST_APPS_BIN/clean" "$t/dup-app/b"
 ln -sf "$t/dup-app/a" "$work/amlinks2/dup-app"; ln -sf "$t/dup-app/b" "$work/amlinks2/dup-extra"
 check "two binaries of one kind: listed once" "Binary" "$(AM_BIN_DIR=$work/amlinks2 app_kind "$t/dup-app" dup-app)"
 
