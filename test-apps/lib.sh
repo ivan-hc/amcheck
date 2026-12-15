@@ -1,6 +1,8 @@
-# Source this to get ensure_test_apps: reuse $TEST_APPS_BIN if populated, else build into a fallback dir.
+# shellcheck shell=bash
+# Source this to get ensure_test_apps: reuse $TEST_APPS_BIN if complete, else build into a fallback dir.
 ensure_test_apps() {  # ensure_test_apps <fallback-dir>
-  if [ -n "${TEST_APPS_BIN:-}" ] && [ -x "${TEST_APPS_BIN:-}/gl" ] && [ -x "${TEST_APPS_BIN:-}/clean" ]; then
+  # reused only when complete: build.sh and pull.sh write .complete last, after every required fixture
+  if [ -n "${TEST_APPS_BIN:-}" ] && [ -f "${TEST_APPS_BIN:-}/.complete" ]; then
     TEST_APPS_SHARED=1
     export TEST_APPS_BIN TEST_APPS_SHARED
     return 0

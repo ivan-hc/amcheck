@@ -38,7 +38,6 @@ open(sys.argv[2], "w").write(s.replace(old, 'echo "$b"'))
 PY
 if [ "$(bash "$work/mut.sh" "$work/t" fixapp | grep -c libunnamed)" -gt 0 ]; then echo "ok   planted: bundle-all variant is caught"; else echo "FAIL planted variant was not caught"; fail=1; fi
 
-[ "$fail" -eq 0 ] && echo "all evidence tests passed"
 # several mains: one line each, in the order of a sorted path list; a non-ELF link target is skipped
 mkdir -p "$work/m/bin" "$work/lnk"
 cp "$work/t/shared/bin/fixapp" "$work/m/bin/alpha"; cp "$work/t/shared/bin/fixapp" "$work/m/bin/beta"
@@ -49,4 +48,5 @@ check "one evidence line per ELF main" "multi MAIN=bin/alpha|multi MAIN=bin/beta
 reqm=$(REQ_MAINS_REL=$'bin/beta\nbin/beta\nbin/script\nbin/none' AM_BIN_DIR="$work/none" bash "$script" "$work/m" multi)
 check "REQ_MAINS_REL: listed ELF once, non-ELF and missing skipped" "multi MAIN=bin/beta" "$(echo "$reqm" | sed 's/ NEEDED.*//')"
 
+[ "$fail" -eq 0 ] && echo "all evidence tests passed"
 exit "$fail"

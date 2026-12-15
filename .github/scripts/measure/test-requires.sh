@@ -31,7 +31,7 @@ check "name rule: libfoo.so.1 and libfoo.so.10 stay distinct" "foo1 foo10" "$(ba
 # 2. fixtures: a dlopen of a missing GL library, a link to a missing library, a clean program
 fx="$work/opt"
 mkdir -p "$fx/fx-dlopen" "$fx/fx-link" "$fx/fx-clean"
-cp "$TEST_APPS_BIN/gl" "$fx/fx-dlopen/fx-dlopen"
+cp "$TEST_APPS_BIN/dlgl" "$fx/fx-dlopen/fx-dlopen"
 cp "$TEST_APPS_BIN/linkmain" "$fx/fx-link/fx-link"   # linked against soname libfoo.so.3, deliberately NOT copied into the tree: the link must fail at run time, as a missing library does
 cp "$TEST_APPS_BIN/clean" "$fx/fx-clean/fx-clean"
 

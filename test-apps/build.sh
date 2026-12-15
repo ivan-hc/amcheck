@@ -12,6 +12,7 @@ src="$here/src"
 cc=${CC:-gcc}
 
 mkdir -p "$out" || exit 1
+rm -f "$out/.complete"
 
 # Shared libraries first: linkmain and use-shipped* link against them here.
 # Tests copy only the binaries into fixture trees; libfoo.so.3 is not shipped there.
@@ -34,6 +35,7 @@ launch none              "$cc" -o "$out/none" "$src/none.c"
 launch exits             "$cc" -o "$out/exits" "$src/exits.c"
 launch glerr             "$cc" -o "$out/glerr" "$src/glerr.c"
 launch missing           "$cc" -o "$out/missing" "$src/missing.c" -ldl
+launch dlgl              "$cc" -o "$out/dlgl" "$src/dlgl.c" -ldl
 launch clean             "$cc" -o "$out/clean" "$src/clean.c"
 launch clean-static      "$cc" -static -o "$out/clean-static" "$src/clean.c"
 launch linkmain          "$cc" -o "$out/linkmain" "$src/linkmain.c" -L"$out" -l:libfoo.so.3
@@ -53,4 +55,6 @@ for i in "${!pids[@]}"; do
     fi
   fi
 done
-exit "$fail"
+[ "$fail" -eq 0 ] || exit 1
+# last: a directory without this marker is a partial build and is never reused (lib.sh)
+: > "$out/.complete"

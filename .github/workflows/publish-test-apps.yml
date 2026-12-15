@@ -1,0 +1,93 @@
+name: "Publish test apps"
+
+# Compiles the fixture programs of test-apps/ and pushes them to GitHub Container Registry as an
+# image holding only the binaries, so the gate pulls them (test-apps/pull.sh) instead of
+# compiling them on every run.
+#
+# The tag is the content hash of the sources (test-apps/hash.sh): an unchanged tree is already
+# published and is skipped; a changed fixture gets a new tag, and until it is published the gate
+# builds locally and says so. "latest" follows the newest build.
+#
+# Runs when test-apps/ changes on main, or by hand. It needs packages: write. If the repository's
+# GITHUB_TOKEN cannot push, set a PAT with write:packages as the GHCR_TOKEN secret; it is used
+# first. The package must be public for the gate to pull it without a login.
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish even when this content hash is already published"
+        required: true
+        default: false
+        type: boolean
+  push:
+    branches: [main]
+    paths:
+      - "test-apps/**"
+      - ".github/workflows/publish-test-apps.yml"
+
+permissions:
+  contents: read
+  packages: write
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE: amcheck-test-apps
+
+jobs:
+  publish:
+    name: "build and push 🐳"
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    steps:
+      - name: "Checkout"
+        uses: actions/checkout@v7
+
+      - name: "Compute the tag 🏷️"
+        id: tag
+        run: |
+          tag=$(bash test-apps/hash.sh)
+          owner=$(printf '%s' "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "ref=$REGISTRY/$owner/$IMAGE" >> "$GITHUB_OUTPUT"
+
+      - name: "Log in to GHCR 🔑"
+        run: |
+          echo "${{ secrets.GHCR_TOKEN || github.token }}" | docker login "$REGISTRY" -u "${{ github.actor }}" --password-stdin
+
+      - name: "Already published? 🔎"
+        id: exists
+        run: |
+          if docker manifest inspect "${{ steps.tag.outputs.ref }}:${{ steps.tag.outputs.tag }}" >/dev/null 2>&1; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+            echo "${{ steps.tag.outputs.ref }}:${{ steps.tag.outputs.tag }} is already published" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: "Build the fixtures 🔧"
+        if: steps.exists.outputs.exists != 'true' || inputs.force == true
+        run: |
+          set -euo pipefail
+          # evidence-app links libz; the published image must hold it, so a missing header fails here
+          dpkg -s zlib1g-dev >/dev/null 2>&1 || { sudo apt-get update; sudo apt-get install -y --no-install-recommends zlib1g-dev; }
+          bash test-apps/build.sh "$RUNNER_TEMP/test-apps-bin"
+          test -x "$RUNNER_TEMP/test-apps-bin/evidence-app"
+          cp test-apps/Dockerfile "$RUNNER_TEMP/test-apps-bin/Dockerfile"
+
+      - name: "Push 📤"
+        if: steps.exists.outputs.exists != 'true' || inputs.force == true
+        run: |
+          set -euo pipefail
+          ref="${{ steps.tag.outputs.ref }}"
+          tag="${{ steps.tag.outputs.tag }}"
+          docker build -t "$ref:$tag" "$RUNNER_TEMP/test-apps-bin"
+          docker tag "$ref:$tag" "$ref:latest"
+          docker push "$ref:$tag"
+          docker push "$ref:latest"
+          digest=$(docker buildx imagetools inspect "$ref:$tag" --format '{{json .Manifest}}' 2>/dev/null | jq -r '.digest // empty')
+          {
+            echo "### Test apps"
+            echo ""
+            echo "pushed \`$ref:$tag\` (digest \`${digest:-unknown}\`), also \`latest\`"
+          } >> "$GITHUB_STEP_SUMMARY"

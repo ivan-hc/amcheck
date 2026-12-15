@@ -57,20 +57,16 @@ t=$work/oth; mkdir -p "$t/oth-app"; printf 'plain data\n' > "$t/oth-app/oth-app"
 check "other: a plain file with no marker" "other" "$(app_kind "$t/oth-app" oth-app)"
 
 # 6. ELF split by DT_NEEDED: static, portable bundle (library shipped), binary (library not shipped)
-if command -v gcc >/dev/null 2>&1; then
-  t=$work/elf; mkdir -p "$t/static-app" "$t/bundle-app/lib" "$t/host-app" "$work/elfbin"
-  cp "$TEST_APPS_BIN/clean-static" "$t/static-app/static-app"
-  cp "$TEST_APPS_BIN/libshipped.so" "$t/bundle-app/lib/libshipped.so"
-  # use-shipped is built with -Wl,-rpath,'$ORIGIN/lib', so the lib/ subdir layout still resolves
-  cp "$TEST_APPS_BIN/use-shipped" "$t/bundle-app/bundle-app"
-  cp "$TEST_APPS_BIN/use-shipped-norpath" "$t/host-app/host-app"
-  # the host binary links the library, but this tree does not ship it
-  check "Static Binary: no DT_NEEDED" "Static Binary" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/static-app" static-app)"
-  check "Portable Bundle: dynamic binary, the tree ships its library" "Portable Bundle" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/bundle-app" bundle-app)"
-  check "Binary: dynamic, the tree ships no library (needs the host)" "Binary" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/host-app" host-app)"
-else
-  echo "FAIL fixture: test-apps could not be built (gcc is not installed)"; fail=1
-fi
+t=$work/elf; mkdir -p "$t/static-app" "$t/bundle-app/lib" "$t/host-app" "$work/elfbin"
+cp "$TEST_APPS_BIN/clean-static" "$t/static-app/static-app"
+cp "$TEST_APPS_BIN/libshipped.so" "$t/bundle-app/lib/libshipped.so"
+# use-shipped is built with -Wl,-rpath,'$ORIGIN/lib', so the lib/ subdir layout still resolves
+cp "$TEST_APPS_BIN/use-shipped" "$t/bundle-app/bundle-app"
+cp "$TEST_APPS_BIN/use-shipped-norpath" "$t/host-app/host-app"
+# the host binary links the library, but this tree does not ship it
+check "Static Binary: no DT_NEEDED" "Static Binary" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/static-app" static-app)"
+check "Portable Bundle: dynamic binary, the tree ships its library" "Portable Bundle" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/bundle-app" bundle-app)"
+check "Binary: dynamic, the tree ships no library (needs the host)" "Binary" "$(AM_BIN_DIR=$work/elfbin app_kind "$t/host-app" host-app)"
 
 # Portable Bundle without a library named by the main file: the launcher needs only libc, and the
 # tree ships its own shared library (firefox: libxul.so is loaded at run time, not in NEEDED)
