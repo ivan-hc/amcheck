@@ -414,7 +414,7 @@ jobs:
               SITE=$(eval echo "$(grep -i '^SITE=' "$app" | head -1 | sed 's/SITE=//g')")
               echo "SITE=\"$SITE\"" >> "$out"
             fi
-            if echo "$app" | grep -Eqf /tmp/blocklist; then
+            if grep -q "^$app$" /tmp/blocklist; then
               echo "$app: blocklisted, install skipped" >> "$out"
               echo "$app" >> "$GITHUB_WORKSPACE/static/skip-$app"
             fi
