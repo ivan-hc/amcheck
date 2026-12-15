@@ -30,6 +30,11 @@ permissions:
   contents: read
   packages: write
 
+# one publisher at a time: a push and a manual run for the same hash would race for the package
+concurrency:
+  group: publish-test-apps
+  cancel-in-progress: false
+
 env:
   REGISTRY: ghcr.io
   IMAGE: amcheck-test-apps
