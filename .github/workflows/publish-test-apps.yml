@@ -86,10 +86,20 @@ jobs:
           set -euo pipefail
           ref="${{ steps.tag.outputs.ref }}"
           tag="${{ steps.tag.outputs.tag }}"
-          docker build -t "$ref:$tag" "$RUNNER_TEMP/test-apps-bin"
+          # the source label links the package to this repository, so GITHUB_TOKEN may push to it
+          docker build --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" -t "$ref:$tag" "$RUNNER_TEMP/test-apps-bin"
           docker tag "$ref:$tag" "$ref:latest"
-          docker push "$ref:$tag"
-          docker push "$ref:latest"
+          # a new package is refused with "denied" until the registry has linked it to the
+          # repository: retry a few times with a pause
+          for image in "$ref:$tag" "$ref:latest"; do
+            ok=false
+            for attempt in 1 2 3 4 5 6; do
+              if docker push "$image"; then ok=true; break; fi
+              echo "push of $image failed (attempt $attempt), retrying in 30s"
+              sleep 30
+            done
+            $ok || exit 1
+          done
           digest=$(docker buildx imagetools inspect "$ref:$tag" --format '{{json .Manifest}}' 2>/dev/null | jq -r '.digest // empty')
           {
             echo "### Test apps"

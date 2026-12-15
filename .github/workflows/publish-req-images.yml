@@ -49,20 +49,33 @@ jobs:
           set -euo pipefail
           owner=$(printf '%s' "$OWNER" | tr '[:upper:]' '[:lower:]')
           sha="$GITHUB_SHA"
+          # links each package to this repository: the registry then accepts pushes with GITHUB_TOKEN
+          label="--label org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY"
+          # The first push of a new package is refused with "denied" until the registry has linked
+          # it to the repository (observed in run after run: one more package accepted each time).
+          # Retry a few times with a pause before giving up.
+          push_retry() {
+            for attempt in 1 2 3 4 5 6; do
+              docker push "$1" && return 0
+              echo "push of $1 failed (attempt $attempt), retrying in 30s"
+              sleep 30
+            done
+            return 1
+          }
           # gl and evidence build FROM base: keep every image under one local tag
           # while building, then retag each for the registry.
-          docker build -t amcheck-req-base:local -f Dockerfile.base .
-          docker build -t amcheck-req-xvfb:local -f Dockerfile.xvfb .
-          docker build -t amcheck-req-gl:local -f Dockerfile.gl .
-          docker build -t amcheck-req-evidence:local -f Dockerfile.evidence .
+          docker build $label -t amcheck-req-base:local -f Dockerfile.base .
+          docker build $label -t amcheck-req-xvfb:local -f Dockerfile.xvfb .
+          docker build $label -t amcheck-req-gl:local -f Dockerfile.gl .
+          docker build $label -t amcheck-req-evidence:local -f Dockerfile.evidence .
 
           for img in base xvfb gl evidence; do
             remote="$REGISTRY/$owner/$IMAGE_PREFIX-$img"
             docker tag "amcheck-req-$img:local" "$remote:$sha"
-            docker push "$remote:$sha"
+            push_retry "$remote:$sha"
             if [ "${{ inputs.push_latest }}" = true ]; then
               docker tag "amcheck-req-$img:local" "$remote:latest"
-              docker push "$remote:latest"
+              push_retry "$remote:latest"
             fi
             echo "pushed $remote:$sha" | tee -a "$GITHUB_STEP_SUMMARY"
           done
