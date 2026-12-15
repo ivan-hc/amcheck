@@ -1,9 +1,9 @@
 # AMCHECK install blocklist: one extended regex per line, matched with grep -E -f
 # against app names. A match means "do not install; record as excluded".
 # Lines starting with # are comments.
-#SAMPLE
-mudlet|openxcom|trans|vhc-viewer-wayland|vhc-viewer-x11|xnviewmp
-#SAMPLE
-#^(SAMPLE|SAMPLE)$
-#SAMPLE
-#SAMPLE
+mudlet
+openxcom
+trans
+vhc-viewer-wayland
+vhc-viewer-x11
+xnviewmp
