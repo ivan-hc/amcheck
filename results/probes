@@ -121,6 +121,7 @@ based opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-
 basiliskii opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 baudrun opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-
 bauh opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
+bcd-sys opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 bedrockboot opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 bench-cli opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 benchup opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
