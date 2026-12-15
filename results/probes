@@ -1931,6 +1931,7 @@ zelda-totk-port opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 zelda64-recompiled opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 zelda64recomp opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 zeldawwhdrecomp opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
+zenity-gtk3 opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 zeppbridge opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libfribidi.so.0 vulkan_missing=libfribidi.so.0
 zerotier-qt opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 zeuss-lens opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-

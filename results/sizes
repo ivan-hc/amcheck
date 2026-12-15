@@ -9278,6 +9278,7 @@ swifty-notes-gtk dload=83335672 install=- appimage=yes ai_file=swifty-notes-gtk 
 swiftynotes dload=63627627 install=- appimage=yes ai_file=swiftynotes ai_bytes=63627627 fuse2=no kind=AppImage
 swimmer dload=94954688 install=- appimage=yes ai_file=swimmer.real ai_bytes=94954688 fuse2=yes kind=AppImage
 swish dload=3936013 install=10923993 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+swissfer dload=3936013 install=10920025 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 swissknife-for-ms-graph dload=83474936 install=- appimage=yes ai_file=swissknife-for-ms-graph ai_bytes=83474936 fuse2=no kind=AppImage
 switch dload=411087353 install=- appimage=yes ai_file=switch.real ai_bytes=411087353 fuse2=yes kind=AppImage
 switch-frame-tap dload=2963960 install=- appimage=yes ai_file=switch-frame-tap ai_bytes=2963960 fuse2=no kind=AppImage
@@ -10718,6 +10719,9 @@ xrevive dload=145145632 install=- appimage=yes ai_file=xrevive ai_bytes=14514563
 xshell dload=81955320 install=- appimage=yes ai_file=xshell ai_bytes=81955320 fuse2=no kind=AppImage
 xsnow dload=22694059 install=- appimage=yes ai_file=xsnow ai_bytes=22694059 fuse2=no kind=AppImage
 xstl dload=120216791 install=- appimage=yes ai_file=xstl.real ai_bytes=120216791 fuse2=yes kind=AppImage
+xstreamingdesktop dload=135885074 install=- appimage=yes ai_file=xstreamingdesktop.real ai_bytes=135885074 fuse2=yes kind=AppImage
+xtermium dload=103827960 install=- appimage=yes ai_file=xtermium ai_bytes=103827960 fuse2=no kind=AppImage
+xtomarkdown dload=184571072 install=- appimage=yes ai_file=xtomarkdown.real ai_bytes=184571072 fuse2=yes kind=AppImage
 xtool dload=67795448 install=- appimage=yes ai_file=xtool ai_bytes=67795448 fuse2=no kind=AppImage
 xtplayer dload=63932920 install=- appimage=yes ai_file=xtplayer ai_bytes=63932920 fuse2=no kind=AppImage
 xtralab dload=241674744 install=- appimage=yes ai_file=xtralab ai_bytes=241674744 fuse2=no kind=AppImage
@@ -10895,6 +10899,15 @@ zelda64-recompiled dload=47528872 install=- appimage=yes ai_file=zelda64-recompi
 zelda64recomp dload=47528872 install=- appimage=yes ai_file=zelda64recomp ai_bytes=47528872 fuse2=no kind=AppImage
 zeldawwhdrecomp dload=375040504 install=- appimage=yes ai_file=zeldawwhdrecomp ai_bytes=375040504 fuse2=no kind=AppImage
 zellij dload=36154675 install=81940534 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+zen-app-manager dload=81930744 install=- appimage=yes ai_file=zen-app-manager ai_bytes=81930744 fuse2=no kind=AppImage
+zen-browser dload=151701632 install=- appimage=yes ai_file=zen-browser ai_bytes=151701632 fuse2=no kind=AppImage
+zen-gate dload=14412280 install=- appimage=yes ai_file=zen-gate ai_bytes=14412280 fuse2=no kind=AppImage
+zen-profile dload=78813688 install=- appimage=yes ai_file=zen-profile ai_bytes=78813688 fuse2=no kind=AppImage
+zenity-gtk3 dload=17391978 install=- appimage=yes ai_file=zenity-gtk3 ai_bytes=17391978 fuse2=no kind=AppImage
+zenkit dload=115465085 install=- appimage=yes ai_file=zenkit.real ai_bytes=115465085 fuse2=yes kind=AppImage
+zennotes dload=344970086 install=- appimage=yes ai_file=zennotes.real ai_bytes=344970086 fuse2=yes kind=AppImage
+zeno dload=313101433 install=- appimage=yes ai_file=zeno.real ai_bytes=313101433 fuse2=yes kind=AppImage
+zenoffice dload=284266334 install=- appimage=yes ai_file=zenoffice.real ai_bytes=284266334 fuse2=yes kind=AppImage
 zenpod dload=154192376 install=- appimage=yes ai_file=zenpod ai_bytes=154192376 fuse2=no kind=AppImage
 zenroomstudio dload=51801574 install=- appimage=yes ai_file=zenroomstudio.real ai_bytes=51801574 fuse2=yes kind=AppImage
 zentradeck dload=9218552 install=- appimage=yes ai_file=zentradeck ai_bytes=9218552 fuse2=no kind=AppImage
