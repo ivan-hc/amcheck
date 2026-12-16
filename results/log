@@ -66707,11 +66707,11 @@ APP="bloks-agent"
 APPIMAGE='yes'
 GITHUB='yes'
 SITE="hamedgitty/bloks"
-DURATION=48
+DURATION=52
 -----------------------------------------------------------------
 APP="strata-localai"
 APPIMAGE='yes'
 GITHUB='yes'
 SITE="Niko1221/Strata"
-DURATION=36
+DURATION=39
 -----------------------------------------------------------------
