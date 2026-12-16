@@ -103,6 +103,19 @@ sed -i "s/&& !inputs.upload_icons &&/\&\&/" "$work/core.yml"
 if grep -Fq '!inputs.upload_icons' "$work/core.yml"; then echo "FAIL planted: dropped guard not caught"; fail=1
 else echo "ok   planted (upload_icons guard removed): caught"; fi
 
+# The history depth for an appended PR is a string: `cond && 0 || 1` yields 1 (0 is falsy), which
+# made the checkout shallow and the merge of main fail with "unrelated histories".
+check "fetch-depth for an existing head is the string '0'" "yes" \
+  "$(grep -Fq "fetch-depth: \${{ steps.find-pr.outputs.mode == 'existing' && '0' || '1' }}" "$core" && echo yes || echo no)"
+check "no fetch-depth expression uses a bare number as the && value" "0" \
+  "$(grep -E "fetch-depth: .*&& [0-9]+ \|\|" "$core" | wc -l | tr -d ' ')"
+check "the merge step unshallows a shallow clone" "yes" \
+  "$(grep -Fq 'git fetch --unshallow origin' "$core" && echo yes || echo no)"
+cp "$core" "$work/core.yml"
+sed -i "s/&& '0' ||/\&\& 0 ||/" "$work/core.yml"
+if [ "$(grep -E "fetch-depth: .*&& [0-9]+ \|\|" "$work/core.yml" | wc -l | tr -d ' ')" = 0 ]; then echo "FAIL planted: bare 0 not caught"; fail=1
+else echo "ok   planted (bare 0 in fetch-depth): caught"; fi
+
 # The requirement images come from the registry now: both jobs that need them run
 # pull-requirement-images.sh, whose own test covers what it pulls and retags
 # (test-pull-requirement-images.sh). Here: the wiring only. Count invocations, not
