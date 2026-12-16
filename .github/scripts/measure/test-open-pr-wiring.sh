@@ -50,6 +50,49 @@ sed -i 's/inputs\.upload_icons || inputs\.open_pr == .true./inputs.upload_icons/
 if grep -Eq 'inputs\.upload_icons \|\| inputs\.open_pr' "$work/core.yml"; then echo "FAIL planted: upload condition change not caught"; fail=1
 else echo "ok   planted (icons upload narrowed): caught"; fi
 
+# Appending to an existing PR instead of opening a new one every run: the job
+# looks the PR up (find-open-pr.sh), checks out its head branch, pushes the new
+# commit back onto it and only creates a PR on the no-existing-PR path. Losing
+# any of these silently restores one-PR-per-run. (find-open-pr.sh itself is
+# covered functionally by test-find-open-pr.sh.)
+check "open-pr looks up an existing PR" "yes" \
+  "$(grep -Fq 'bash amcheck/.github/scripts/measure/find-open-pr.sh' "$core" && echo yes || echo no)"
+check "site checkout follows the lookup (PR head, else main)" "yes" \
+  "$(grep -Fq "steps.find-pr.outputs.mode == 'existing' && steps.find-pr.outputs.head || 'main'" "$core" && echo yes || echo no)"
+check "push goes to HEAD:<target> (existing head or new branch)" "yes" \
+  "$(grep -Fq 'git push origin "HEAD:$target"' "$core" && echo yes || echo no)"
+check "PR creation is skipped when appending" "yes" \
+  "$(grep -Fq "steps.push.outputs.changed == 'true' && steps.find-pr.outputs.mode != 'existing'" "$core" && echo yes || echo no)"
+check "appends are serialized across concurrent runs" "yes" \
+  "$(grep -Fq 'group: amcheck-open-pr-push' "$core" && echo yes || echo no)"
+# planted: the lookup call removed must be caught (the header comment naming
+# the script is not enough on its own)
+cp "$core" "$work/core.yml"
+sed -i '/bash amcheck\/.github\/scripts\/measure\/find-open-pr\.sh/d' "$work/core.yml"
+if grep -Fq 'bash amcheck/.github/scripts/measure/find-open-pr.sh' "$work/core.yml"; then echo "FAIL planted: lookup removal not caught"; fail=1
+else echo "ok   planted (lookup removed): caught"; fi
+# planted: the checkout ref pinned back to main must be caught
+cp "$core" "$work/core.yml"
+sed -i "s|ref:.*steps.find-pr.outputs.mode.*|ref: main|" "$work/core.yml"
+if grep -Eq "^ +ref:.*steps.find-pr.outputs.mode == 'existing'" "$work/core.yml"; then echo "FAIL planted: checkout ref change not caught"; fail=1
+else echo "ok   planted (checkout pinned to main): caught"; fi
+
+# Hardening of the append path
+check "the push step re-checks the PR is still open" "yes" \
+  "$(grep -Fq 'gh pr view "$PR_NUMBER" --repo "$SITE_REPO" --json state' "$core" && echo yes || echo no)"
+check "the head name reaches the push step through env, not interpolated" "yes" \
+  "$(grep -Fq 'PR_HEAD: ${{ steps.find-pr.outputs.head }}' "$core" && echo yes || echo no)"
+check "no step script interpolates the head or number outputs" "0" \
+  "$(grep -E '^[[:space:]]+[^#[:space:]].*\$\{\{ steps\.find-pr\.outputs\.(head|number) \}\}' "$core" | grep -vE 'PR_HEAD:|PR_NUMBER:|ref:' | wc -l | tr -d ' ')"
+check "main is merged into an existing head before the fields are written" "yes" \
+  "$(grep -Fq 'git merge --no-edit origin/main' "$core" && echo yes || echo no)"
+check "an append leaves a comment on the PR" "yes" \
+  "$(grep -Fq 'gh pr comment "$PR_NUMBER"' "$core" && echo yes || echo no)"
+cp "$core" "$work/core.yml"
+sed -i '/--json state/d' "$work/core.yml"
+if grep -Fq -- '--json state' "$work/core.yml"; then echo "FAIL planted: state check removal not caught"; fail=1
+else echo "ok   planted (state re-check removed): caught"; fi
+
 # The requirement images come from the registry now: both jobs that need them run
 # pull-requirement-images.sh, whose own test covers what it pulls and retags
 # (test-pull-requirement-images.sh). Here: the wiring only. Count invocations, not
