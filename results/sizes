@@ -1014,6 +1014,7 @@ blockstream-green dload=213563896 install=- appimage=yes ai_file=blockstream-gre
 blog2epub dload=40117440 install=- appimage=yes ai_file=blog2epub.real ai_bytes=40117440 fuse2=yes kind=AppImage
 blogly dload=151720016 install=- appimage=yes ai_file=blogly.real ai_bytes=151720016 fuse2=yes kind=AppImage
 bloks dload=92124070 install=- appimage=yes ai_file=bloks.real ai_bytes=92124070 fuse2=yes kind=AppImage
+bloks-agent dload=134276748 install=- appimage=yes ai_file=bloks-agent.real ai_bytes=134276748 fuse2=yes kind=AppImage
 bloodborne-android-rebuild-tool dload=28674552 install=- appimage=yes ai_file=bloodborne-android-rebuild-tool ai_bytes=28674552 fuse2=no kind=AppImage
 bloomee dload=30476726 install=78750369 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
 bloomrpc dload=107572924 install=- appimage=yes ai_file=bloomrpc.real ai_bytes=107572924 fuse2=yes kind=AppImage
@@ -9128,6 +9129,7 @@ stow dload=99101176 install=- appimage=yes ai_file=stow ai_bytes=99101176 fuse2=
 strahlender-xnu dload=73742840 install=- appimage=yes ai_file=strahlender-xnu ai_bytes=73742840 fuse2=no kind=AppImage
 strans dload=32632552 install=- appimage=yes ai_file=strans.real ai_bytes=32632552 fuse2=yes kind=AppImage
 strata dload=33742888 install=- appimage=yes ai_file=strata.real ai_bytes=33742888 fuse2=yes kind=AppImage
+strata-localai dload=294496760 install=- appimage=yes ai_file=strata-localai ai_bytes=294496760 fuse2=no kind=AppImage
 strata-manager dload=101648888 install=- appimage=yes ai_file=strata-manager ai_bytes=101648888 fuse2=no kind=AppImage
 stratas dload=126199848 install=- appimage=yes ai_file=stratas.real ai_bytes=126199848 fuse2=yes kind=AppImage
 stratosortstack dload=611274820 install=- appimage=yes ai_file=stratosortstack.real ai_bytes=611274820 fuse2=yes kind=AppImage

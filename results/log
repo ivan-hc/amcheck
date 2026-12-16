@@ -66703,3 +66703,15 @@ GITHUB='no'
 SITE="https://www.xnview.com"
 DURATION=0
 -----------------------------------------------------------------
+APP="bloks-agent"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="hamedgitty/bloks"
+DURATION=48
+-----------------------------------------------------------------
+APP="strata-localai"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="Niko1221/Strata"
+DURATION=36
+-----------------------------------------------------------------
