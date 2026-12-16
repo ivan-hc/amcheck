@@ -35,8 +35,19 @@ app_args_load() {
   return 0
 }
 
+# The is_* helpers read a file's first bytes, and every one of them refuses a path that is not a
+# regular file: reading /dev/stdout, a FIFO or a terminal blocks until the job is cancelled
+# (trans, a shell script with awk code that prints to "/dev/stdout", hung a chunk for 15 minutes).
+# is_script <file>: a regular file starting with "#!". Compared as hex: a file that starts with
+# NUL bytes (a damaged download) gives a shell warning when its first bytes are read as text.
+is_script() {
+  [ -f "$1" ] || return 1
+  [ "$(head -c 2 "$1" 2>/dev/null | od -An -tx1 | tr -d ' \n')" = 2321 ]
+}
+
 # is_appimage <file>: ELF magic at 0 and "AI\x02" (type 2) at 8
 is_appimage() {
+  [ -f "$1" ] || return 1
   local elf ai
   elf=$(head -c 4 "$1" 2>/dev/null | od -An -tx1 | tr -d ' \n')
   ai=$(dd if="$1" bs=1 skip=8 count=3 2>/dev/null | od -An -tx1 | tr -d ' \n')
@@ -47,6 +58,7 @@ is_appimage() {
 # KIND follows AM's rule: any AppImage type counts. is_appimage stays the
 # type-2-only rule the extraction paths use.
 is_ai_marker() {
+  [ -f "$1" ] || return 1
   local elf ai
   elf=$(head -c 4 "$1" 2>/dev/null | od -An -tx1 | tr -d ' \n')
   ai=$(dd if="$1" bs=1 skip=8 count=2 2>/dev/null | od -An -tx1 | tr -d ' \n')
@@ -125,7 +137,7 @@ find_mains() {
     while IFS= read -r rel; do
       [ -n "$rel" ] || continue
       p="$root/$rel"
-      { [ -f "$p" ] && { is_elf "$p" || is_appimage "$p" || is_ai_marker "$p" || [ "$(head -c 2 "$p" 2>/dev/null)" = "#!" ]; }; } || continue
+      { [ -f "$p" ] && { is_elf "$p" || is_appimage "$p" || is_ai_marker "$p" || is_script "$p"; }; } || continue
       if _add_main "$root" "$seen" "$p" >/dev/null; then
         seen="${seen:+$seen$'\n'}$p"
         printf '%s\n' "$p"
@@ -140,7 +152,7 @@ find_mains() {
       [ -n "$target" ] && [ -f "$target" ] || continue
       wrap=""
       if _inside_tree "$root" "$target"; then
-        { is_elf "$target" || is_appimage "$target" || is_ai_marker "$target" || [ "$(head -c 2 "$target" 2>/dev/null)" = "#!" ]; } || continue
+        { is_elf "$target" || is_appimage "$target" || is_ai_marker "$target" || is_script "$target"; } || continue
         if _add_main "$root" "$seen" "$target" >/dev/null; then
           seen="${seen:+$seen$'\n'}$target"
           printf '%s\n' "$target"
@@ -150,7 +162,7 @@ find_mains() {
         # a launcher script outside the tree (AM writes one into the bin dir for some apps):
         # only the absolute in-tree paths it names are mains
         is_elf "$target" && continue
-        [ "$(head -c 2 "$target" 2>/dev/null)" = "#!" ] || continue
+        is_script "$target" || continue
         wrap=abs
       fi
       # wrapper scan only for scripts; an ELF target needs none
@@ -178,7 +190,7 @@ find_mains() {
       return 0
     fi
   done < <(find "$root" -mindepth 1 -maxdepth 1 -type f 2>/dev/null | sort)
-  if [ -f "$root/$app" ] && { is_elf "$root/$app" || is_ai_marker "$root/$app" || [ "$(head -c 2 "$root/$app" 2>/dev/null)" = "#!" ]; }; then
+  if [ -f "$root/$app" ] && { is_elf "$root/$app" || is_ai_marker "$root/$app" || is_script "$root/$app"; }; then
     printf '%s\n' "$root/$app"
     return 0
   fi
@@ -215,5 +227,6 @@ find_main() {
 
 # is_elf <file>
 is_elf() {
+  [ -f "$1" ] || return 1
   [ "$(head -c 4 "$1" 2>/dev/null | od -An -tx1 | tr -d ' \n')" = 7f454c46 ]
 }
