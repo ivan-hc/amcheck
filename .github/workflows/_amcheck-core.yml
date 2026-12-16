@@ -1100,6 +1100,28 @@ jobs:
             --title "Size and requirements fields and icons (AMCHECK run $GITHUB_RUN_NUMBER)" \
             --body-file "$RUNNER_TEMP/pr-body.md" | tee -a "$GITHUB_STEP_SUMMARY"
 
+  drop-icons:
+    name: "drop icon artifacts 🧹"
+    # With upload_icons=false the per-chunk icons exist only to carry the icons to the open-pr job
+    # (open_pr=true makes the chunks keep them). Once that job is over nobody needs them, so they
+    # are deleted instead of waiting out their retention. With upload_icons=true they stay.
+    needs: [run-actions, open-pr]
+    if: ${{ always() && !inputs.upload_icons && inputs.open_pr == 'true' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - name: "Delete icons-chunk artifacts"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ids=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.name | startswith("icons-chunk-")) | .id')
+          n=0
+          for id in $ids; do
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$id" && n=$((n + 1))
+          done
+          echo "deleted $n icons-chunk artifact(s)" | tee -a "$GITHUB_STEP_SUMMARY"
+
   verdict:
     name: "verdict 📋"
     needs: [generate-matrix, run-actions, update-results]
