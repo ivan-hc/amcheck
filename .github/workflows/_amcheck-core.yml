@@ -214,32 +214,35 @@ jobs:
             bash test-apps/build.sh "$TEST_APPS_BIN"
             echo "test-apps fixtures built in $((SECONDS-build_start))s" | tee -a "$GITHUB_STEP_SUMMARY"
           fi
-          bash .github/scripts/test-measure-gate.sh
-          bash .github/scripts/measure/test-measure.sh
-          bash .github/scripts/test-select-apps.sh
-          bash .github/scripts/test-aggregate-results.sh
-          bash .github/scripts/test-am-ref.sh
-          bash .github/scripts/measure/test-fields.sh
-          bash .github/scripts/measure/test-fuse-check.sh
-          bash .github/scripts/measure/test-pack-app-fields.sh
-          bash .github/scripts/measure/test-write-back.sh
-          bash .github/scripts/measure/test-write-app-fields.sh
-          bash .github/scripts/measure/test-extract-readable.sh
-          bash .github/scripts/measure/test-skip-list.sh
-          bash .github/scripts/measure/test-requirements-timed.sh
-          bash .github/scripts/measure/test-open-pr-wiring.sh
-          bash .github/scripts/measure/test-find-open-pr.sh
-          bash .github/scripts/measure/test-pull-requirement-images.sh
-          bash .github/scripts/measure/test-collect-icons.sh
-          bash .github/scripts/measure/test-install-budget.sh
-          bash .github/scripts/measure/test-kind.sh
-          bash .github/scripts/measure/test-no-hang.sh
-          bash .github/scripts/measure/test-find-mains.sh
-          bash .github/scripts/measure/test-test-apps.sh
-          bash .github/scripts/measure/test-app-args.sh
-          bash .github/scripts/measure/test-run-user.sh
-          bash .github/scripts/measure/test-probe-inside.sh
-          bash .github/scripts/measure/test-xvfb-per-launch.sh
+          # independent tests run side by side (run-tests.sh): the step takes as long as the slowest
+          bash .github/scripts/run-tests.sh \
+            .github/scripts/test-measure-gate.sh \
+            .github/scripts/measure/test-measure.sh \
+            .github/scripts/test-select-apps.sh \
+            .github/scripts/test-aggregate-results.sh \
+            .github/scripts/test-am-ref.sh \
+            .github/scripts/measure/test-fields.sh \
+            .github/scripts/measure/test-fuse-check.sh \
+            .github/scripts/measure/test-pack-app-fields.sh \
+            .github/scripts/measure/test-write-back.sh \
+            .github/scripts/measure/test-write-app-fields.sh \
+            .github/scripts/measure/test-extract-readable.sh \
+            .github/scripts/measure/test-skip-list.sh \
+            .github/scripts/measure/test-requirements-timed.sh \
+            .github/scripts/measure/test-open-pr-wiring.sh \
+            .github/scripts/measure/test-find-open-pr.sh \
+            .github/scripts/measure/test-pull-requirement-images.sh \
+            .github/scripts/measure/test-collect-icons.sh \
+            .github/scripts/measure/test-install-budget.sh \
+            .github/scripts/measure/test-kind.sh \
+            .github/scripts/measure/test-no-hang.sh \
+            .github/scripts/measure/test-find-mains.sh \
+            .github/scripts/measure/test-test-apps.sh \
+            .github/scripts/measure/test-app-args.sh \
+            .github/scripts/measure/test-run-user.sh \
+            .github/scripts/measure/test-probe-inside.sh \
+            .github/scripts/measure/test-xvfb-per-launch.sh \
+            .github/scripts/test-run-tests.sh
 
       - name: "Decide 📏"
         id: decide
@@ -274,12 +277,12 @@ jobs:
       - name: "Test requirement check 🧪"
         if: ${{ steps.decide.outputs.measure == 'true' }}
         run: |
-          bash .github/scripts/measure/test-requires.sh
-          bash .github/scripts/measure/test-probe.sh
-          bash .github/scripts/measure/test-single.sh
-          bash .github/scripts/measure/test-static-tree.sh
-          bash .github/scripts/measure/test-evidence.sh
-          bash .github/scripts/measure/test-xvfb-per-launch.sh
+          bash .github/scripts/run-tests.sh \
+            .github/scripts/measure/test-requires.sh \
+            .github/scripts/measure/test-probe.sh \
+            .github/scripts/measure/test-single.sh \
+            .github/scripts/measure/test-static-tree.sh \
+            .github/scripts/measure/test-evidence.sh
 
   generate-matrix:
     name: "matrix 🌀"

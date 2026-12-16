@@ -28,12 +28,16 @@ run() {  # run <app> -> "opengl=<v> vulkan=<v>"
   PROBE_SECS=2 bash "$here/probe-run.sh" "$fx" "fx-$1" "fx-$1" "$work/out-$1" >/dev/null 2>&1
   cat "$work/out-$1/probe-fx-$1" 2>/dev/null
 }
-check "GL fixture loads libGL: opengl yes, no vulkan" "opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(run gl)"
-check "Vulkan fixture creates an instance: vulkan yes, no opengl" "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-" "$(run vk)"
-check "program with no GL or Vulkan: both no" "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run none)"
-check "loader stops on a missing library: needs_libraries_from_host" "opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libnosuchthing.so.9 vulkan_missing=libnosuchthing.so.9" "$(run missing)"
-check "program exits with no loader error and no init error: both no" "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run exits)"
-check "GL init error printed, exit 3: opengl yes (the app tried GL)" "opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(run glerr)"
+# every fixture is probed at the same time: probe-run.sh gives each call its own Xvfb container
+for n in gl vk none missing exits glerr; do run "$n" > "$work/res-$n" & done
+wait
+res() { cat "$work/res-$1"; }
+check "GL fixture loads libGL: opengl yes, no vulkan" "opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(res gl)"
+check "Vulkan fixture creates an instance: vulkan yes, no opengl" "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-" "$(res vk)"
+check "program with no GL or Vulkan: both no" "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(res none)"
+check "loader stops on a missing library: needs_libraries_from_host" "opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libnosuchthing.so.9 vulkan_missing=libnosuchthing.so.9" "$(res missing)"
+check "program exits with no loader error and no init error: both no" "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(res exits)"
+check "GL init error printed, exit 3: opengl yes (the app tried GL)" "opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(res glerr)"
 
 [ "$fail" -eq 0 ] && echo "all probe tests passed"
 exit "$fail"

@@ -36,13 +36,15 @@ cp "$TEST_APPS_BIN/linkmain" "$fx/fx-link/fx-link"   # linked against soname lib
 cp "$TEST_APPS_BIN/clean" "$fx/fx-clean/fx-clean"
 
 out="$work/out"
-REQ_SECS=2 bash "$here/requires-run.sh" "$fx" fx-dlopen fx-dlopen yes "$out" >/dev/null 2>&1
+# the three apps are independent: check them at the same time
+REQ_SECS=2 bash "$here/requires-run.sh" "$fx" fx-dlopen fx-dlopen yes "$out" >/dev/null 2>&1 &
+bash "$here/requires-run.sh" "$fx" fx-link fx-link no "$out" >/dev/null 2>&1 &
+bash "$here/requires-run.sh" "$fx" fx-clean fx-clean no "$out" >/dev/null 2>&1 &
+wait
 check "dlopen of missing libGL is reported at runtime" "GL1" "$(cat "$out/requires-fx-dlopen" 2>/dev/null)"
-bash "$here/requires-run.sh" "$fx" fx-link fx-link no "$out" >/dev/null 2>&1
 check "link to missing libfoo.so.3 is reported statically" "foo3" "$(cat "$out/requires-fx-link" 2>/dev/null)"
 check "ldd missing library: runtime check skipped (marker written)" "yes" "$(test -e "$out/static-missing-fx-link" && echo yes || echo no)"
 check "dlopen fixture: ldd clean, runtime check ran (no marker)" "no" "$(test -e "$out/static-missing-fx-dlopen" && echo yes || echo no)"
-bash "$here/requires-run.sh" "$fx" fx-clean fx-clean no "$out" >/dev/null 2>&1
 check "clean program has no requirements" "" "$(cat "$out/requires-fx-clean" 2>/dev/null)"
 
 # The two-run control (intersection) is not exercised here: fixtures are
