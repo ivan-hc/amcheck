@@ -988,7 +988,8 @@ jobs:
           repository: ${{ env.SITE_REPO }}
           ref: ${{ steps.find-pr.outputs.mode == 'existing' && steps.find-pr.outputs.head || 'main' }}
           # appending needs history to merge main into the head
-          fetch-depth: ${{ steps.find-pr.outputs.mode == 'existing' && 0 || 1 }}
+          # a string: the number 0 is falsy in an expression, so `cond && 0 || 1` is always 1
+          fetch-depth: ${{ steps.find-pr.outputs.mode == 'existing' && '0' || '1' }}
           path: site
           token: ${{ steps.app-token.outputs.token }}
 
@@ -1000,6 +1001,8 @@ jobs:
         run: |
           git config --global user.name web-flow
           git config --global user.email "noreply@github.com"
+          # belt and braces: merging needs the whole history, a shallow clone gives "unrelated histories"
+          if [ "$(git rev-parse --is-shallow-repository)" = true ]; then git fetch --unshallow origin; fi
           git fetch origin main
           if ! git merge-base --is-ancestor origin/main HEAD; then
             git merge --no-edit origin/main
