@@ -93,6 +93,16 @@ sed -i '/--json state/d' "$work/core.yml"
 if grep -Fq -- '--json state' "$work/core.yml"; then echo "FAIL planted: state check removal not caught"; fail=1
 else echo "ok   planted (state re-check removed): caught"; fi
 
+# icons kept only to feed open-pr are deleted afterwards unless upload_icons asked for them
+check "icon artifacts are dropped after open-pr when upload_icons is false" "yes" \
+  "$(grep -Fq "if: \${{ always() && !inputs.upload_icons && inputs.open_pr == 'true' }}" "$core" && echo yes || echo no)"
+check "the drop job waits for open-pr" "yes" \
+  "$(grep -Fq 'needs: [run-actions, open-pr]' "$core" && echo yes || echo no)"
+cp "$core" "$work/core.yml"
+sed -i "s/&& !inputs.upload_icons &&/\&\&/" "$work/core.yml"
+if grep -Fq '!inputs.upload_icons' "$work/core.yml"; then echo "FAIL planted: dropped guard not caught"; fail=1
+else echo "ok   planted (upload_icons guard removed): caught"; fi
+
 # The requirement images come from the registry now: both jobs that need them run
 # pull-requirement-images.sh, whose own test covers what it pulls and retags
 # (test-pull-requirement-images.sh). Here: the wiring only. Count invocations, not
