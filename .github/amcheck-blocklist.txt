@@ -1,9 +1,26 @@
 # AMCHECK install blocklist: one extended regex per line, matched with grep -E -f
 # against app names. A match means "do not install; record as excluded".
 # Lines starting with # are comments.
+coreaction
+corearchiver
+corefm
+coregarage
+corehunt
+coreimage
+coreinfo
+corekeyboard
+corepad
+corepaint
+corepins
+corerenamer
+coreshot
+corestats
+corestuff
+coreterminal
+coretime
+coreuniverse
 mudlet
 openxcom
-trans
 vhc-viewer-wayland
 vhc-viewer-x11
 xnviewmp
