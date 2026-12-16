@@ -200,6 +200,20 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y --no-install-recommends $missing
           fi
+          # Test-app fixtures: pulled from the image publish-test-apps.yml pushed for this content hash
+          # of test-apps/, shared with later steps (including 'Test requirement check') via
+          # GITHUB_ENV. No image for the hash (a fixture changed and is not published yet, or the
+          # package is private): build them here, and say so.
+          export TEST_APPS_BIN="$RUNNER_TEMP/test-apps-bin"
+          echo "TEST_APPS_BIN=$RUNNER_TEMP/test-apps-bin" >> "$GITHUB_ENV"
+          if bash test-apps/pull.sh "$TEST_APPS_BIN"; then
+            echo "test-apps: pulled the published fixtures" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::test-apps image for hash $(bash test-apps/hash.sh) is not available: building the fixtures here"
+            build_start=$SECONDS
+            bash test-apps/build.sh "$TEST_APPS_BIN"
+            echo "test-apps fixtures built in $((SECONDS-build_start))s" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
           bash .github/scripts/test-measure-gate.sh
           bash .github/scripts/measure/test-measure.sh
           bash .github/scripts/test-select-apps.sh
@@ -220,6 +234,7 @@ jobs:
           bash .github/scripts/measure/test-kind.sh
           bash .github/scripts/measure/test-no-hang.sh
           bash .github/scripts/measure/test-find-mains.sh
+          bash .github/scripts/measure/test-test-apps.sh
           bash .github/scripts/measure/test-app-args.sh
           bash .github/scripts/measure/test-run-user.sh
           bash .github/scripts/measure/test-probe-inside.sh
