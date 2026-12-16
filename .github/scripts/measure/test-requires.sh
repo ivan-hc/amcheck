@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Tests for the requirement check. Needs gcc and docker. Builds its own
-# fixtures, so it runs the same way on a dev machine and on the runner.
+# Tests for the requirement check. Needs docker. Fixtures are built by
+# test-apps (test-apps/build.sh, test-apps/lib.sh) and copied from
+# $TEST_APPS_BIN, so it runs the same way on a dev machine and on the runner.
 # The base and Xvfb images must already exist (see the requirements step);
 # defaults are the local tags.
 # Exit 0 only when every case matches.
@@ -13,6 +14,9 @@ cleanup() {
   rm -rf "$work" 2>/dev/null || true
 }
 trap cleanup EXIT
+test_apps_dir="$(cd "$here/../../.." && pwd)/test-apps"
+source "$test_apps_dir/lib.sh"
+ensure_test_apps "$work/test-apps"
 fail=0
 check() {  # check <name> <want> <got>
   if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1: want [$2] got [$3]"; fail=1; fi
@@ -26,33 +30,21 @@ check "name rule: libfoo.so.1 and libfoo.so.10 stay distinct" "foo1 foo10" "$(ba
 
 # 2. fixtures: a dlopen of a missing GL library, a link to a missing library, a clean program
 fx="$work/opt"
-mkdir -p "$fx/fx-dlopen" "$fx/fx-link" "$fx/fx-clean" "$work/stub"
-cat > "$work/dlopen.c" <<'C'
-#include <dlfcn.h>
-#include <stdio.h>
-int main(void) {
-  void *h = dlopen("libGL.so.1", RTLD_NOW);
-  if (!h) { fprintf(stderr, "%s\n", dlerror()); return 1; }
-  return 0;
-}
-C
-printf 'int foo_stub(void){return 0;}\n' > "$work/stub/foo.c"
-printf 'int main(void){return 0;}\n' > "$work/clean.c"
-printf 'extern int foo_stub(void);\nint main(void){return foo_stub();}\n' > "$work/link.c"
-gcc -shared -Wl,-soname,libfoo.so.3 -o "$work/stub/libfoo.so.3" "$work/stub/foo.c" || { echo "gcc failed"; exit 1; }
-gcc -o "$fx/fx-dlopen/fx-dlopen" "$work/dlopen.c" -ldl || exit 1
-gcc -o "$fx/fx-link/fx-link" "$work/link.c" -L "$work/stub" -l:libfoo.so.3 || exit 1
-gcc -o "$fx/fx-clean/fx-clean" "$work/clean.c" || exit 1
-rm -f "$work/stub/libfoo.so.3"   # the link must fail at run time, as a missing library does
+mkdir -p "$fx/fx-dlopen" "$fx/fx-link" "$fx/fx-clean"
+cp "$TEST_APPS_BIN/dlgl" "$fx/fx-dlopen/fx-dlopen"
+cp "$TEST_APPS_BIN/linkmain" "$fx/fx-link/fx-link"   # linked against soname libfoo.so.3, deliberately NOT copied into the tree: the link must fail at run time, as a missing library does
+cp "$TEST_APPS_BIN/clean" "$fx/fx-clean/fx-clean"
 
 out="$work/out"
-REQ_SECS=5 bash "$here/requires-run.sh" "$fx" fx-dlopen fx-dlopen yes "$out" >/dev/null 2>&1
+# the three apps are independent: check them at the same time
+REQ_SECS=2 bash "$here/requires-run.sh" "$fx" fx-dlopen fx-dlopen yes "$out" >/dev/null 2>&1 &
+bash "$here/requires-run.sh" "$fx" fx-link fx-link no "$out" >/dev/null 2>&1 &
+bash "$here/requires-run.sh" "$fx" fx-clean fx-clean no "$out" >/dev/null 2>&1 &
+wait
 check "dlopen of missing libGL is reported at runtime" "GL1" "$(cat "$out/requires-fx-dlopen" 2>/dev/null)"
-bash "$here/requires-run.sh" "$fx" fx-link fx-link no "$out" >/dev/null 2>&1
 check "link to missing libfoo.so.3 is reported statically" "foo3" "$(cat "$out/requires-fx-link" 2>/dev/null)"
 check "ldd missing library: runtime check skipped (marker written)" "yes" "$(test -e "$out/static-missing-fx-link" && echo yes || echo no)"
 check "dlopen fixture: ldd clean, runtime check ran (no marker)" "no" "$(test -e "$out/static-missing-fx-dlopen" && echo yes || echo no)"
-bash "$here/requires-run.sh" "$fx" fx-clean fx-clean no "$out" >/dev/null 2>&1
 check "clean program has no requirements" "" "$(cat "$out/requires-fx-clean" 2>/dev/null)"
 
 # The two-run control (intersection) is not exercised here: fixtures are

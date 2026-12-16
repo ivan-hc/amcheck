@@ -59,12 +59,12 @@ _kind_one() {  # _kind_one <tree> <main>: the kind of one main file
     if [ -n "$shipped" ]; then echo "Portable Bundle"; else echo "Binary"; fi
     return 0
   fi
-  if [ "$(head -c 2 "$main" 2>/dev/null)" = "#!" ]; then echo "Script"; return 0; fi
+  if is_script "$main"; then echo "Script"; return 0; fi
   echo "other"
 }
 
 app_kind() {  # app_kind <tree> <app>
-  local tree=$1 app=$2 main k seen="" out="" mains="" cand=""
+  local tree=$1 app=$2 main k seen="" out="" mains="" cand="" troot=""
   mains=$(app_mains "$tree" "$app")
   if [ -z "$mains" ]; then
     if [ -f "$tree/remove" ] && grep -q 'usr/local/lib' "$tree/remove" 2>/dev/null; then
@@ -77,11 +77,14 @@ app_kind() {  # app_kind <tree> <app>
   while IFS= read -r main; do
     [ -n "$main" ] || continue
     if is_ai_marker "$main"; then echo "AppImage"; return 0; fi
-    if [ "$(head -c 2 "$main" 2>/dev/null)" = "#!" ]; then
+    if is_script "$main"; then
+      troot=$(_tree_root "$tree")
       while IFS= read -r cand; do
         [ -n "$cand" ] || continue
+        # only files of the tree: a script names /dev/stdout, /proc/..., /usr/bin/... as well
+        _inside_tree "$troot" "$cand" || continue
         is_ai_marker "$cand" && { echo "AppImage"; return 0; }
-      done < <(_wrapper_candidates "$(cd "$tree" 2>/dev/null && pwd -P)" "$app" "$main")
+      done < <(_wrapper_candidates "$troot" "$app" "$main")
     fi
   done <<< "$mains"
   while IFS= read -r main; do
