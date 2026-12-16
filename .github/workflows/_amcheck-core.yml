@@ -24,7 +24,7 @@ on:
         default: 'false'
         type: string
       open_pr:
-        description: "Open a PR to the site with the fields (needs PLA_APP_ID, PLA_APP_KEY)"
+        description: "Open a PR to the site with the fields, or append to the oldest still-open AMCHECK PR (needs PLA_APP_ID, PLA_APP_KEY)"
         required: false
         default: 'false'
         type: string
@@ -214,6 +214,7 @@ jobs:
           bash .github/scripts/measure/test-skip-list.sh
           bash .github/scripts/measure/test-requirements-timed.sh
           bash .github/scripts/measure/test-open-pr-wiring.sh
+          bash .github/scripts/measure/test-find-open-pr.sh
           bash .github/scripts/measure/test-pull-requirement-images.sh
           bash .github/scripts/measure/test-collect-icons.sh
           bash .github/scripts/measure/test-install-budget.sh
@@ -892,8 +893,17 @@ jobs:
   open-pr:
     name: "open PR 🔀"
     needs: [measure-gate, app-fields]
-    # Opt-in: only with open_pr=true. One PR per run, from the current site main, with the
-    # SIZE and REQUIRES lines this run wrote. Nothing is pushed unless the fields changed.
+    # Opt-in: only with open_pr=true. Appends this run's commit to the oldest
+    # still-open AMCHECK PR when one is usable (see find-open-pr.sh); otherwise
+    # opens a new PR from the current site main. Nothing is pushed unless the
+    # fields or icons changed against that checkout.
+    # One run at a time: a run that starts after its predecessor finished looks the PR up
+    # after that push and stacks on the new head. GitHub keeps only one waiting run per group
+    # (a third, newer one replaces the waiting one), so with three runs at once one is dropped;
+    # AMCHECK runs are spaced further apart than that.
+    concurrency:
+      group: amcheck-open-pr-push
+      cancel-in-progress: false
     if: ${{ always() && inputs.open_pr == 'true' && needs.measure-gate.outputs.measure == 'true' && needs.app-fields.result == 'success' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 20
@@ -915,6 +925,26 @@ jobs:
           owner: Portable-Linux-Apps
           repositories: Portable-Linux-Apps.github.io
 
+      - name: "Find existing PR 🔀"
+        id: find-pr
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          # find-open-pr.sh validates the head name; it is still passed on only through outputs
+          # that later steps read from env:, never interpolated into a script
+          found=$(bash amcheck/.github/scripts/measure/find-open-pr.sh)
+          if [ -n "$found" ]; then
+            number=$(printf '%s' "$found" | cut -f1)
+            head=$(printf '%s' "$found" | cut -f2-)
+            echo "mode=existing" >> "$GITHUB_OUTPUT"
+            echo "number=$number" >> "$GITHUB_OUTPUT"
+            echo "head=$head" >> "$GITHUB_OUTPUT"
+            echo "Appending this run's commit to existing PR #$number ($head): https://github.com/$SITE_REPO/pull/$number" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "mode=new" >> "$GITHUB_OUTPUT"
+            echo "No usable open AMCHECK PR: this run opens a new one from main." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: "Download aggregated results"
         uses: actions/download-artifact@v8
         with:
@@ -931,15 +961,32 @@ jobs:
           path: icons
           merge-multiple: true
 
-      - name: "Checkout site main 📥"
+      - name: "Checkout site 📥"
+        # The existing PR's head branch when appending to it, else main.
         uses: actions/checkout@v7
         with:
           repository: ${{ env.SITE_REPO }}
-          ref: main
+          ref: ${{ steps.find-pr.outputs.mode == 'existing' && steps.find-pr.outputs.head || 'main' }}
+          # appending needs history to merge main into the head
+          fetch-depth: ${{ steps.find-pr.outputs.mode == 'existing' && 0 || 1 }}
           path: site
           token: ${{ steps.app-token.outputs.token }}
 
-      - name: "Write fields to main 📝"
+      - name: "Bring the PR head up to main 🔄"
+        # The fields are computed against the checkout. A head behind main would be written from
+        # an older tree, so merge main into it first (find-open-pr.sh skips PRs that conflict).
+        if: ${{ steps.find-pr.outputs.mode == 'existing' }}
+        working-directory: site
+        run: |
+          git config --global user.name web-flow
+          git config --global user.email "noreply@github.com"
+          git fetch origin main
+          if ! git merge-base --is-ancestor origin/main HEAD; then
+            git merge --no-edit origin/main
+            echo "merged main into the PR head" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: "Write fields to site 📝"
         run: bash amcheck/.github/scripts/measure/write-back.sh site results results/run-apps
 
       - name: "Install ImageMagick 🖼️"
@@ -967,6 +1014,11 @@ jobs:
       - name: "Commit and push branch 🌿"
         id: push
         working-directory: site
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          MODE: ${{ steps.find-pr.outputs.mode }}
+          PR_NUMBER: ${{ steps.find-pr.outputs.number }}
+          PR_HEAD: ${{ steps.find-pr.outputs.head }}
         run: |
           # fields and icons go to the same branch, so the PR carries both
           if [ -d ../icons-out/icons ]; then
@@ -975,20 +1027,43 @@ jobs:
           fi
           # git diff misses new icon files: they are untracked until added
           if [ -z "$(git status --porcelain -- apps icons)" ]; then
-            echo "no field or icon changed on main: no PR" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "no field or icon changed: nothing pushed" | tee -a "$GITHUB_STEP_SUMMARY"
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config --global user.name web-flow
           git config --global user.email "noreply@github.com"
-          git checkout -b "$PR_BRANCH"
+          # Appending to an existing PR: HEAD is its branch tip (checked out above), so the commit
+          # goes straight back onto that branch. New PR: branch from main as before. A plain push
+          # never forces, so a head that moved under us rejects the push instead of being clobbered.
+          if [ "$MODE" = existing ]; then
+            # the PR may have been merged or closed since the lookup: a push to its branch would
+            # then be lost without a trace
+            state=$(gh pr view "$PR_NUMBER" --repo "$SITE_REPO" --json state --jq .state)
+            if [ "$state" != OPEN ]; then
+              echo "::error::PR #$PR_NUMBER is $state, not open: not pushing. Re-run the job; it will open a new PR."
+              exit 1
+            fi
+            target=$PR_HEAD
+            msg="Size and requirements fields and icons from AMCHECK run $GITHUB_RUN_NUMBER (appended to PR #$PR_NUMBER)"
+          else
+            git checkout -b "$PR_BRANCH"
+            target=$PR_BRANCH
+            msg="Size and requirements fields and icons from AMCHECK run $GITHUB_RUN_NUMBER"
+          fi
           git add -- apps icons
-          git commit -m "Size and requirements fields and icons from AMCHECK run $GITHUB_RUN_NUMBER"
-          git push origin "$PR_BRANCH"
+          git commit -m "$msg"
+          git push origin "HEAD:$target"
           echo "changed=true" >> "$GITHUB_OUTPUT"
+          if [ "$MODE" = existing ]; then
+            gh pr comment "$PR_NUMBER" --repo "$SITE_REPO" \
+              --body "AMCHECK run $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT) appended a commit with its size, requirements and icon changes. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || echo "could not comment on PR #$PR_NUMBER (the push succeeded)"
+          fi
 
       - name: "Open PR 🔀"
-        if: ${{ steps.push.outputs.changed == 'true' }}
+        # Only on the fallback path: an appended commit already updates the
+        # existing PR, there is nothing to open.
+        if: ${{ steps.push.outputs.changed == 'true' && steps.find-pr.outputs.mode != 'existing' }}
         working-directory: site
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}

@@ -34,7 +34,7 @@ on:
         default: true
         type: boolean
       open_pr:
-        description: "Open a PR to the site with the new size and requirements fields (needs secrets PLA_APP_ID and PLA_APP_KEY)"
+        description: "Open a PR to the site with the new size and requirements fields, or append to the oldest still-open AMCHECK PR (needs secrets PLA_APP_ID and PLA_APP_KEY)"
         required: true
         default: false
         type: boolean
