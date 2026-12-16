@@ -43,18 +43,22 @@ run() {  # run <fixture> -> the two result lines, joined
     -v "$work/fx-$1":/app:ro -v "$xdir":/tmp/.X11-unix -v "$launch":/scripts/launch-once.sh:ro \
     "$gl_img" bash /scripts/launch-once.sh /app 2 2>/dev/null | paste -sd'|' -
 }
+# every fixture runs at the same time (they are independent containers on one Xvfb)
+for n in gl vk none exits glerr missing; do run "$n" > "$work/res-$n" & done
+wait
+res() { cat "$work/res-$1"; }
 check "GL fixture: opengl yes, vulkan no" \
-  "launched=yes loader_error=no missing=-|opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(run gl)"
+  "launched=yes loader_error=no missing=-|opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(res gl)"
 check "Vulkan fixture: vulkan yes, opengl no" \
-  "launched=yes loader_error=no missing=-|opengl=no vulkan=yes opengl_missing=- vulkan_missing=-" "$(run vk)"
+  "launched=yes loader_error=no missing=-|opengl=no vulkan=yes opengl_missing=- vulkan_missing=-" "$(res vk)"
 check "no GL, no Vulkan: both no" \
-  "launched=yes loader_error=no missing=-|opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run none)"
+  "launched=yes loader_error=no missing=-|opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(res none)"
 check "exits 3, no loader error, no init error: both no" \
-  "launched=no loader_error=no missing=-|opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run exits)"
+  "launched=no loader_error=no missing=-|opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(res exits)"
 check "GL init error printed, exit 3: opengl yes" \
-  "launched=no loader_error=no missing=-|opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(run glerr)"
+  "launched=no loader_error=no missing=-|opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(res glerr)"
 check "missing dlopen library: needs_libraries_from_host with its name" \
-  "launched=no loader_error=yes missing=libnosuchthing.so.9|opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libnosuchthing.so.9 vulkan_missing=libnosuchthing.so.9" "$(run missing)"
+  "launched=no loader_error=yes missing=libnosuchthing.so.9|opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libnosuchthing.so.9 vulkan_missing=libnosuchthing.so.9" "$(res missing)"
 
 [ "$fail" -eq 0 ] && echo "all single-launch tests passed"
 exit "$fail"
