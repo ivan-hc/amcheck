@@ -2775,6 +2775,7 @@ enzim-coder dload=65053888 install=- appimage=yes ai_file=enzim-coder.real ai_by
 eog dload=51079672 install=- appimage=yes ai_file=eog ai_bytes=51079672 fuse2=no kind=AppImage
 eosvc dload=93080884 install=- appimage=yes ai_file=eosvc.real ai_bytes=93080884 fuse2=yes kind=AppImage
 eov dload=32053752 install=- appimage=yes ai_file=eov ai_bytes=32053752 fuse2=no kind=AppImage
+epic-games-launcher dload=173537784 install=- appimage=yes ai_file=epic-games-launcher ai_bytes=173537784 fuse2=no kind=AppImage
 epistulamail dload=94108152 install=- appimage=yes ai_file=epistulamail ai_bytes=94108152 fuse2=no kind=AppImage
 eplee dload=86266661 install=- appimage=yes ai_file=eplee.real ai_bytes=86266661 fuse2=yes kind=AppImage
 epson-reset dload=68000248 install=- appimage=yes ai_file=epson-reset ai_bytes=68000248 fuse2=no kind=AppImage
@@ -3020,6 +3021,7 @@ fieldcraft dload=228223480 install=- appimage=yes ai_file=fieldcraft ai_bytes=22
 fifo dload=100700014 install=- appimage=yes ai_file=fifo.real ai_bytes=100700014 fuse2=yes kind=AppImage
 figcraft dload=132712952 install=- appimage=yes ai_file=figcraft ai_bytes=132712952 fuse2=no kind=AppImage
 figma-linux dload=109019273 install=- appimage=yes ai_file=figma-linux.real ai_bytes=109019273 fuse2=yes kind=AppImage
+figma-linux-next dload=130644217 install=- appimage=yes ai_file=figma-linux-next.real ai_bytes=130644217 fuse2=yes kind=AppImage
 figmaboy dload=87013880 install=- appimage=yes ai_file=figmaboy ai_bytes=87013880 fuse2=no kind=AppImage
 filament-calibration-wizard dload=80792056 install=- appimage=yes ai_file=filament-calibration-wizard ai_bytes=80792056 fuse2=no kind=AppImage
 filament-db dload=297762959 install=- appimage=yes ai_file=filament-db.real ai_bytes=297762959 fuse2=yes kind=AppImage
