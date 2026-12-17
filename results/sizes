@@ -10935,6 +10935,10 @@ yotaka dload=132385197 install=- appimage=yes ai_file=yotaka.real ai_bytes=13238
 youcoded dload=307471070 install=- appimage=yes ai_file=youcoded.real ai_bytes=307471070 fuse2=yes kind=AppImage
 youflac dload=6608064 install=- appimage=yes ai_file=youflac.real ai_bytes=6608064 fuse2=yes kind=AppImage
 youplaytx dload=32016888 install=- appimage=yes ai_file=youplaytx ai_bytes=32016888 fuse2=no kind=AppImage
+youputdesk dload=119794338 install=- appimage=yes ai_file=youputdesk ai_bytes=119794338 fuse2=no kind=AppImage
+your-szu-life dload=123525624 install=- appimage=yes ai_file=your-szu-life ai_bytes=123525624 fuse2=no kind=AppImage
+yourlyrics dload=182041123 install=- appimage=yes ai_file=yourlyrics.real ai_bytes=182041123 fuse2=yes kind=AppImage
+youta dload=89856504 install=- appimage=yes ai_file=youta ai_bytes=89856504 fuse2=no kind=AppImage
 youtube-cast-receiver dload=120499491 install=- appimage=yes ai_file=youtube-cast-receiver ai_bytes=120499491 fuse2=no kind=AppImage
 youtube-desktop dload=126794232 install=- appimage=yes ai_file=youtube-desktop ai_bytes=126794232 fuse2=no kind=AppImage
 youtube-dl-pro dload=368011768 install=- appimage=yes ai_file=youtube-dl-pro ai_bytes=368011768 fuse2=no kind=AppImage
