@@ -67114,3 +67114,9 @@ GITHUB='yes'
 SITE="PiterWeb/LibreRemotePlay"
 DURATION=51
 -----------------------------------------------------------------
+APP="matrix-duo"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="matrix-hardline/matrix-duo"
+DURATION=1876
+-----------------------------------------------------------------
