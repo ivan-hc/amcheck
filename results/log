@@ -67120,3 +67120,9 @@ GITHUB='yes'
 SITE="matrix-hardline/matrix-duo"
 DURATION=1876
 -----------------------------------------------------------------
+APP="matrix-duo"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="matrix-hardline/matrix-duo"
+DURATION=1916
+-----------------------------------------------------------------
