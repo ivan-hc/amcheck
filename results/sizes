@@ -4913,7 +4913,7 @@ libreoffice dload=279165432 install=- appimage=yes ai_file=libreoffice ai_bytes=
 librepaint dload=668029720 install=- appimage=yes ai_file=librepaint ai_bytes=668029720 fuse2=no kind=AppImage
 librepcb dload=87816696 install=- appimage=yes ai_file=librepcb ai_bytes=87816696 fuse2=no kind=AppImage
 librepdf dload=157163185 install=- appimage=yes ai_file=librepdf.real ai_bytes=157163185 fuse2=yes kind=AppImage
-libreremoteplay dload=104446456 install=- appimage=yes ai_file=libreremoteplay ai_bytes=104446456 fuse2=no kind=AppImage
+libreremoteplay dload=33732842 install=33740769 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
 librescore dload=39716032 install=- appimage=yes ai_file=librescore.real ai_bytes=39716032 fuse2=yes kind=AppImage
 libresplit dload=31135669 install=- appimage=yes ai_file=libresplit ai_bytes=31135669 fuse2=no kind=AppImage
 libresprite dload=46017863 install=- appimage=yes ai_file=libresprite.real ai_bytes=46572736 fuse2=yes kind=AppImage
