@@ -1086,7 +1086,7 @@ jobs:
         run: |
           gh pr create --repo "$WM_LIST_REPO" --base main --head "$WM_PR_BRANCH" \
             --title "StartupWMClass census (AMCHECK run $GITHUB_RUN_NUMBER)" \
-            --body "One 'app : class' per line in $WM_LIST_FILE. A class prefixed with '*' is automated, from AMCHECK run $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT), and may be overwritten. A class without '*' is user-authored and was left untouched."
+            --body "One 'app : class' per line in $WM_LIST_FILE. A class prefixed with `*` is automated, from AMCHECK run $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT), and may be overwritten. A class without `*` is user-authored and was left untouched."
 
       - name: "Sync skipped"
         if: ${{ steps.wm-token.outcome != 'success' }}
