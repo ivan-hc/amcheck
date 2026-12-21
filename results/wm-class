@@ -1,0 +1,354 @@
+matrix-duo source=binary desktop=- class=matrix-duo
+torosu defined=torosu desktop=torosu-AM.desktop
+torrentdeck defined=TorrentDeck desktop=torrentdeck.desktop
+torrentplayer defined=TorrentPlayer desktop=torrentplayer-AM.desktop
+xconnect defined=xconnect desktop=xconnect.desktop
+xcx-recomp source=binary desktop=xcx-recomp-AM.desktop class=xcx-recomp
+xde defined=Expo XDE desktop=xde.desktop
+xdelta source=binary desktop=xdelta.desktop class=xdelta
+xdelta3-cross-gui source=binary desktop=xdelta3-cross-gui-AM.desktop class=xdelta3-cross-gui
+xdesign defined=xDesign desktop=xdesign.desktop
+xdg-ninja source=binary desktop=- class=xdg-ninja
+xed defined=xed.anylinux desktop=xed-AM.desktop
+xelfviewer source=binary desktop=xelfviewer.desktop class=xelfviewer
+xemu source=binary desktop=xemu.desktop class=xemu
+xenia-canary defined=xenia-canary-bin desktop=xenia-canary-AM.desktop
+xenia-dashboard defined=Xenia-Dashboard desktop=xenia-dashboard.desktop
+xenia-edge defined=xenia_edge desktop=xenia-edge-AM.desktop
+xenoblade-recomp-launcher source=binary desktop=xenoblade-recomp-launcher-AM.desktop class=xenoblade-recomp-launcher
+xenon defined=xenon-native desktop=xenon-AM.desktop
+xenonlive-launcher source=binary desktop=xenonlive-launcher-AM.desktop class=xenonlive-launcher
+xenosaga-trilogy source=binary desktop=xenosaga-trilogy-AM.desktop class=xenosaga-trilogy
+xensql source=binary desktop=xensql-AM.desktop class=xensql
+xeo-forge defined=Xeo Forge desktop=xeo-forge.desktop
+xerahs defined=xerahs desktop=xerahs.desktop
+xerenge source=binary desktop=xerenge-AM.desktop class=xerenge
+xeyes defined=XEyes desktop=xeyes-AM.desktop
+xfast-manager defined=xfastmanager desktop=xfast-manager-AM.desktop
+xfb source=binary desktop=xfb-AM.desktop class=xfb
+xg2-decomp source=binary desktop=xg2-decomp-AM.desktop class=xg2-decomp
+xgetter defined=xgetter-app-v2 desktop=xgetter-AM.desktop
+xi-model-viewer defined=xi-model-viewer desktop=xi-model-viewer-AM.desktop
+xi-on-anything defined=ffxi-launcher desktop=xi-on-anything-AM.desktop
+xilinota defined=Xilinota desktop=@xilinotaapp-desktop.desktop
+xiphos defined=xiphos desktop=xiphos-AM.desktop
+xisostudio source=binary desktop=xisostudio-AM.desktop class=xisostudio
+xivly defined=xivly desktop=Xivly.desktop
+xivthecalamity defined=xivthecalamity desktop=xivthecalamity-AM.desktop
+xjaus defined=io.github.xjaus.xjaus desktop=io.github.xjaus.xjaus.desktop
+xknx-editor defined=XKNX-Editor desktop=xknx-editor.desktop
+xl-converter defined=xl-converter desktop=xl-converter.desktop
+xl-view defined=io.github.andrinbr.xl-view desktop=xl-view-AM.desktop
+xlights source=binary desktop=xlights-AM.desktop class=xlights
+xm8 source=binary desktop=xm8-AM.desktop class=xm8
+xmachoviewer source=binary desktop=xmachoviewer.desktop class=xmachoviewer
+xmedcon source=binary desktop=xmedcon-AM.desktop class=xmedcon
+xmem-launcher defined=xmem-launcher desktop=xmem-launcher.desktop
+xmen2 source=binary desktop=xmen2-AM.desktop class=xmen2
+xmlexplorer defined=xmlexplorer desktop=xmlexplorer-AM.desktop
+xmoto source=binary desktop=xmoto-AM.desktop class=xmoto
+xnconvert source=binary desktop=xnconvert.desktop class=xnconvert
+xodus-nexus defined=org.xodusgaming.nexus desktop=org.xodusgaming.nexus.desktop
+xonsh source=binary desktop=xonsh-AM.desktop class=xonsh
+xopcodecalc source=binary desktop=xopcodecalc-AM.desktop class=xopcodecalc
+xora-code defined=Xora Code desktop=xora-code.desktop
+xoreos defined=xoreos desktop=xoreos-AM.desktop
+xournal++ defined=com.github.xournalpp.xournalpp desktop=com.github.xournalpp.xournalpp.desktop
+xournal++nightly defined=com.github.xournalpp.xournalpp desktop=com.github.xournalpp.xournalpp.desktop
+xournalpp defined=com.github.xournalpp.xournalpp desktop=xournalpp-AM.desktop
+xp-minesweeper-classic source=binary desktop=xp-minesweeper-classic-AM.desktop class=xp-minesweeper-classic
+xpando defined=xpando-app desktop=xpando.desktop
+xpano defined=Xpano desktop=xpano-AM.desktop
+xpeccy-plus source=binary desktop=xpeccy-plus-AM.desktop class=xpeccy-plus
+xpeviewer source=binary desktop=xpeviewer.desktop class=xpeviewer
+xpipe defined=XPipe desktop=xpipe.desktop
+xpipe-ptb defined=XPipe PTB desktop=xpipe-ptb.desktop
+xplane-737ng-maintenance-toolkit defined=XPlane737NGMaintenanceToolkit desktop=XPlane737NGMaintenanceToolkit.desktop
+xplist source=binary desktop=xplist-AM.desktop class=xplist
+xplorer defined=xplorer desktop=xplorer-AM.desktop
+xray defined=dev.xrayinspector.app desktop=dev.xrayinspector.app.desktop
+xreader defined=xreader desktop=xreader-AM.desktop
+xresconv-gui defined=xresconv-gui desktop=xresconv-gui-AM.desktop
+xrevive defined=xrevive desktop=xrevive-AM.desktop
+xshell defined=xshell desktop=xshell-AM.desktop
+xsnow defined=Xsnow desktop=xsnow-AM.desktop
+xstl defined=Xstl desktop=xstl.desktop
+xstreamingdesktop defined=XStreaming desktop=xstreaming.desktop
+xtermium defined=xtermium desktop=xtermium-AM.desktop
+xtomarkdown source=binary desktop=- class=xtomarkdown
+xtool source=binary desktop=xtool.desktop class=xtool
+xtplayer source=binary desktop=xtplayer-AM.desktop class=xtplayer
+xtralab source=binary desktop=xtralab-AM.desktop class=xtralab
+xtuber source=binary desktop=xtuber-AM.desktop class=xtuber
+xuan defined=me.silverl.xuan desktop=me.silverl.xuan.desktop
+xxh source=binary desktop=xxh-AM.desktop class=xxh
+xyce source=binary desktop=xyce-AM.desktop class=xyce
+xyra defined=dev.zed.Zed desktop=xyra.desktop
+yaak defined=yaak-app-client desktop=yaak-AM.desktop
+yachiyo defined=Yachiyo desktop=@yachiyodesktop.desktop
+yadqt source=binary desktop=- class=yadqt
+yaf source=binary desktop=- class=yaf
+yagua-image-processor source=binary desktop=yagua-image-processor-AM.desktop class=yagua-image-processor
+yahac source=reverse-dns desktop=io.github.dseichter.yahac.desktop class=io.github.dseichter.yahac
+yaka defined=Yaka desktop=yaka.desktop
+yakc defined=yakc desktop=yakc-AM.desktop
+yakit defined=Yakit desktop=yakit.desktop
+yakit-legacy defined=Yakit desktop=yakit.desktop
+yakucraft defined=yakucraft desktop=yakucraft-AM.desktop
+yakuda-connect defined=yakuda-connect desktop=yakuda-connect.desktop
+yakuza-dead-souls-recomp source=binary desktop=yakuza-dead-souls-recomp-AM.desktop class=yakuza-dead-souls-recomp
+yakuza-kenzan-recomp source=binary desktop=yakuza-kenzan-recomp-AM.desktop class=yakuza-kenzan-recomp
+yall-mp defined=yall-mp desktop=yall-mp.desktop
+yam defined=YAM desktop=yam.desktop
+yamagi-quake-ii source=binary desktop=yamagi-quake-ii-AM.desktop class=yamagi-quake-ii
+yamata-launcher source=binary desktop=yamata-launcher-AM.desktop class=yamata-launcher
+yames defined=yames desktop=yames-AM.desktop
+yamusic source=binary desktop=YaMusic.desktop class=yamusic
+yamusic-md3 defined=yamusic desktop=yamusic.desktop
+yamusic-rs defined=yamusic-rs desktop=yamusic-rs-AM.desktop
+yana defined=Yana desktop=yana.desktop
+yandex-browser defined=yandex-browser desktop=yandex-browser-AM.desktop
+yandex-browser-beta defined=yandex-browser-beta desktop=yandex-browser-beta-AM.desktop
+yandex-browser-corporate defined=yandex-browser desktop=yandex-browser-corporate-AM.desktop
+yandex-music defined=Яндекс Музыка desktop=yandexmusic.desktop
+yangdownloader defined=YangDownloader desktop=yangdownloader.desktop
+yangpa defined=yangpa-desktop desktop=YANGPA.desktop
+yanhekt-autoslides defined=AutoSlides desktop=autoslides.desktop
+yank defined=yank desktop=yank-AM.desktop
+yank-note defined=Yank Note desktop=yank-note.desktop
+yap source=binary desktop=yap-AM.desktop class=yap
+yap-fc defined=yap-fc desktop=yap-fc-AM.desktop
+yapfast defined=io.github.yapfast.Yapfast desktop=yapfast-AM.desktop
+yappynotes defined=YappyNotes desktop=YappyNotes.desktop
+yaqmc defined=org.yaqmc desktop=org.yaqmc.desktop
+yarc defined=YARC desktop=yarc.desktop
+yardarm defined=Yardarm desktop=yardarm.desktop
+yardsort defined=yardsort desktop=yardsort-AM.desktop
+yawf source=binary desktop=- class=yawf
+yawn defined=Y.A.W.N desktop=com.yawn.daw.desktop
+yaya defined=Yaya desktop=yaya-AM.desktop
+yayc source=binary desktop=yayc.desktop class=yayc
+yayeet source=binary desktop=yayeet-AM.desktop class=yayeet
+yazi source=binary desktop=- class=yazi
+yellowfruit defined=YellowFruit desktop=yellowfruit.desktop
+yeraznotes defined=yeraz desktop=yeraznotes-AM.desktop
+yesplaymusic defined=YesPlayMusic desktop=yesplaymusic.desktop
+yet-another-open-file-converter source=binary desktop=yet-another-open-file-converter-AM.desktop class=yet-another-open-file-converter
+yetanotherbusapp source=binary desktop=yetanotherbusapp-AM.desktop class=yetanotherbusapp
+yetanothersshclient defined=yassh-client desktop=yetanothersshclient-AM.desktop
+yeteasemusic defined=io.github.gloridust.YetEaseMusic desktop=io.github.gloridust.YetEaseMusic.desktop
+yfitops source=binary desktop=yfitops.desktop class=yfitops
+yggtray source=binary desktop=yggtray.desktop class=yggtray
+yh-launcher defined=YH Launcher desktop=yh-launcher.desktop
+yhtua defined=yhtua desktop=yhtua-AM.desktop
+yleaf defined=yleaf-dashboard desktop=yleaf-AM.desktop
+ym-desktop defined=Youtube Music Desktop desktop=ymd-core.desktop
+ymir defined=ymir-sdl3 desktop=ymir-AM.desktop
+ynodesktop defined=YNOdesktop desktop=ynodesktop.desktop
+ynot source=binary desktop=ynot.desktop class=ynot
+ynotbit source=binary desktop=ynotbit-AM.desktop class=ynotbit
+yoda defined=Yoda desktop=yoda.desktop
+yogurt defined=yogurt desktop=yogurt.desktop
+yoink defined=Yoink desktop=yoink.desktop
+yoke-calendar defined=Yoke Calendar desktop=yoke-calendar.desktop
+yolo-label source=binary desktop=yolo-label-AM.desktop class=yolo-label
+yolo-label-tool source=binary desktop=yolo-label-tool-AM.desktop class=yolo-label-tool
+yoloannotator source=binary desktop=yoloannotator-AM.desktop class=yoloannotator
+yolx source=binary desktop=yolx.desktop class=yolx
+yomine defined=yomine-tauri desktop=yomine-AM.desktop
+yoofree defined=yoofree desktop=yoofree.desktop
+yoru-comic defined=org.kurodev.yoru desktop=yoru.desktop
+yotaka defined=yotaka desktop=yotaka.desktop
+youcoded defined=YouCoded desktop=youcoded.desktop
+youflac source=binary desktop=youflac.desktop class=youflac
+youplaytx source=binary desktop=youplaytx.desktop class=youplaytx
+youputdesk defined=YouputDesk desktop=youputdesk.desktop
+your-szu-life defined=your-szu-life desktop=泥深.desktop
+yourlyrics defined=yourLyrics desktop=yourlyrics.desktop
+youta defined=youta-gui desktop=youta-AM.desktop
+youtube-cast-receiver defined=youtube-cast-receiver desktop=youtube-cast-receiver.desktop
+youtube-desktop source=binary desktop=youtube-desktop-AM.desktop class=youtube-desktop
+youtube-dl-pro defined=com.warlordsoftwares.media-downloader desktop=com.warlordsoftwares.media-downloader.desktop
+youtube-download source=binary desktop=youtube-download-AM.desktop class=youtube-download
+youtube-downloader defined=Youtube Downloader desktop=youtube-downloader.desktop
+youtube-music-player defined=AurPlayer desktop=aurplayer.desktop
+youtube-tui source=binary desktop=- class=youtube-tui
+youtubeanddownloader defined=youtube appimage desktop=youtube.desktop
+youtubesearchfilter source=binary desktop=youtubesearchfilter-AM.desktop class=youtubesearchfilter
+youwee defined=youwee desktop=youwee-AM.desktop
+yoyo source=binary desktop=yoyo-AM.desktop class=yoyo
+yp-launcher source=binary desktop=yp-launcher-AM.desktop class=yp-launcher
+yptun source=binary desktop=yptun-AM.desktop class=yptun
+ysbrowser defined=ysbrowser-linux desktop=ysbrowser.desktop
+yt-dlandcut defined=com.electron.yt-dlandcut desktop=com.electron.yt-dlandcut.desktop
+yt-dlg source=binary desktop=yt-dlg-AM.desktop class=yt-dlg
+yt-dlp source=binary desktop=- class=yt-dlp
+yt-dlp-gui defined=yt-dlp-gui desktop=yt-dlp-gui-AM.desktop
+yt-forge defined=YT-Forge desktop=yt-forge.desktop
+yt-go defined=YT-GO desktop=YT-GO.desktop
+ytarchive source=binary desktop=- class=ytarchive
+ytaudiobar defined=ytaudiobar desktop=ytaudiobar-AM.desktop
+ytdl defined=ytdl desktop=ytdl-AM.desktop
+ytdlp-ui defined=ytdlp-ui desktop=ytdlp-ui-AM.desktop
+ytdlpd source=binary desktop=ytdlpd.desktop class=ytdlpd
+ytdownloader defined=YTDownloader desktop=ytdownloader.desktop
+ytermusic source=binary desktop=- class=ytermusic
+ytm-rs defined=ytm-rs desktop=ytm-rs.desktop
+ytmdesktop defined=YouTube Music Desktop App desktop=youtube-music-desktop-app.desktop
+ytmdesktop2 defined=net.venipa.ytmdesktop desktop=net.venipa.ytmdesktop.desktop
+ytmusic-desktop defined=ytmusic desktop=ytmusic.desktop
+yts-streaming defined=yts-streaming desktop=yts-streaming.desktop
+ytsage defined=YTSage desktop=ytsage.desktop
+ytubic defined=ytubic desktop=ytubic-AM.desktop
+yubikey-manager source=binary desktop=yubikey-manager-AM.desktop class=yubikey-manager
+yue2-studio defined=YuE2-Studio desktop=yue2-studio-AM.desktop
+yukari defined=top.simonshiki.yukari desktop=top.simonshiki.yukari.desktop
+yukihub defined=com.yukihub.desktop desktop=com.yukihub.desktop.desktop
+yumeshelf defined=YumeShelf desktop=yumeshelf.desktop
+yummywatch defined=yummywatch desktop=yummywatch-AM.desktop
+yunheshiguang-droid defined=yunheshiguang desktop=yunheshiguang-droid-AM.desktop
+yup source=binary desktop=- class=yup
+yuview source=binary desktop=yuview-AM.desktop class=yuview
+yw4recomp defined=yw4-recomp-launcher desktop=yw4recomp-AM.desktop
+yzpzcode defined=yzpzcode desktop=yzpzcode-AM.desktop
+z3-launcher source=binary desktop=z3-launcher.desktop class=z3-launcher
+z3r-launcher source=reverse-dns desktop=io.github.xander_haj.Z3RLauncher.desktop class=io.github.xander_haj.Z3RLauncher
+zabbleaf source=binary desktop=zabbleaf-AM.desktop class=zabbleaf
+zaguanblade defined=zblade desktop=zaguanblade-AM.desktop
+zai-chat-desktop defined=pake-zaichat desktop=zai-chat-desktop-AM.desktop
+zalo defined=zalo desktop=zalo-AM.desktop
+zalos defined=zalos desktop=zalos.desktop
+zalux defined=Zalo desktop=zalux.desktop
+zalux-r defined=zalux-r desktop=zalux-r.desktop
+zamunda-rip defined=ZamundaRIP desktop=zamundarip.desktop
+zap source=binary desktop=- class=zap
+zap-browser defined=zap-browser desktop=zap-browser.desktop
+zapdesktop defined=Zap desktop=zap-desktop.desktop
+zapfast defined=zapfast desktop=zapfast.desktop
+zapkube defined=org.wails.zapkube desktop=zapkube.desktop
+zaptide defined=org.luminusos.ZapTide desktop=zaptide-AM.desktop
+zapzap defined=zapzap desktop=zapzap-AM.desktop
+zar-rs source=binary desktop=zar-rs-AM.desktop class=zar-rs
+zarmanager source=binary desktop=zarmanager.desktop class=zarmanager
+zathuradbg source=binary desktop=zathuradbg-AM.desktop class=zathuradbg
+zbq defined=zbq desktop=zbq-AM.desktop
+zcashflow defined=zcashflow desktop=zcashflow-AM.desktop
+zcode defined=ZCode desktop=zcode.desktop
+zcode-account-switcher defined=ZCode Account Switcher desktop=zcode-account-switcher-desktop.desktop
+zcode-ce defined=ZCode-CE desktop=zcode-ce.desktop
+zcode-pet defined=zcode_pet desktop=zcode-pet-AM.desktop
+zcode-pool defined=zcode-pool desktop=zcode-pool-AM.desktop
+zcodium defined=ZCodium desktop=zcodium.desktop
+zcolor defined=ZColor desktop=zcolor.desktop
+zcom-mod-manager defined=zcom-mod-manager desktop=zcom-mod-manager-AM.desktop
+zed defined=dev.zed.Zed desktop=zed-AM.desktop
+zedis defined=zedis desktop=cargo-appimage.desktop
+zedsecure defined=zedsecure-ZedSecure desktop=zedsecure.desktop
+zedsuite defined=zedsuite desktop=zedsuite-AM.desktop
+zeebx-emu source=binary desktop=zeebx-emu-AM.desktop class=zeebx-emu
+zeedle defined=Zeedle desktop=zeedle-AM.desktop
+zeenkovna defined=ZeenkoVNA desktop=zeenkovna-AM.desktop
+zegarek source=binary desktop=zegarek.desktop class=zegarek
+zegrapher source=binary desktop=zegrapher-AM.desktop class=zegrapher
+zelda-inside-the-dream source=binary desktop=zelda-inside-the-dream-AM.desktop class=zelda-inside-the-dream
+zelda-oot-port source=binary desktop=zelda-oot-port-AM.desktop class=zelda-oot-port
+zelda-totk-port source=binary desktop=zelda-totk-port-AM.desktop class=zelda-totk-port
+zelda64-recompiled defined=Zelda64Recompiled desktop=zelda64-recompiled-AM.desktop
+zelda64recomp defined=Zelda64Recompiled desktop=zelda64recomp-AM.desktop
+zeldawwhdrecomp source=binary desktop=zeldawwhdrecomp-AM.desktop class=zeldawwhdrecomp
+zellij source=binary desktop=- class=zellij
+zen-app-manager defined=zen-app-manager desktop=zen-app-manager-AM.desktop
+zen-browser defined=zen desktop=zen-browser-AM.desktop
+zen-gate defined=zen-gate desktop=zen-gate-AM.desktop
+zen-profile defined=zen-profile desktop=zen-profile-AM.desktop
+zenity-gtk3 defined=zenity desktop=zenity-gtk3-AM.desktop
+zenkit defined=Zenkit desktop=Zenkit.desktop
+zennotes defined=ZenNotes desktop=ZenNotes.desktop
+zeno defined=Zeno desktop=Zeno.desktop
+zenoffice defined=genoffice desktop=genoffice.desktop
+zenpod defined=ZenPod desktop=zenpod-AM.desktop
+zenroomstudio source=binary desktop=zenroomstudio-AM.desktop class=zenroomstudio
+zentradeck defined=zentradeck desktop=zentradeck.desktop
+zephyr defined=zephyr desktop=zephyr-AM.desktop
+zeppbridge defined=zeppbridge desktop=zeppbridge-AM.desktop
+zero-limit defined=zero-limit desktop=zero-limit-AM.desktop
+zeroclaw defined=zeroclaw-desktop desktop=zeroclaw-AM.desktop
+zeroed defined=Zeroed desktop=zeroed.desktop
+zerog defined=ZeroG desktop=zerog-AM.desktop
+zerotier-qt defined=zerotier-qt desktop=zerotier-qt-AM.desktop
+zerowhats defined=zerowhats desktop=zerowhats-AM.desktop
+zerror defined=zerror desktop=zerror-AM.desktop
+zestbay source=binary desktop=- class=zestbay
+zettleagent defined=zettelagent desktop=zettleagent-AM.desktop
+zettlr defined=zettlr desktop=Zettlr.desktop
+zeuss-lens source=binary desktop=zeuss-lens-AM.desktop class=zeuss-lens
+zevan defined=zevan-desktop desktop=zevan-AM.desktop
+zfind source=binary desktop=- class=zfind
+zfontmanager defined=zfontmanager desktop=zfontmanager-AM.desktop
+zfxtop source=binary desktop=- class=zfxtop
+zhidun defined=星川智盾 desktop=zhidun-electron.desktop
+zhijiao-reader defined=知交文献阅读 desktop=zhijiao-reader.desktop
+zhiyuan defined=纸鸢 desktop=zhiyuan.desktop
+zhongyu-copybook defined=钟毓字帖生成器 desktop=zhy-en-copybook-electron.desktop
+zhongyu-english-copybook-hengshui defined=钟毓字帖生成器 desktop=zhy-en-copybook-electron.desktop
+zhuquan7237 defined=DeepSeek Harness desktop=DeepSeek.desktop
+zigy defined=zig-april-captions-ui desktop=zigy-AM.desktop
+zikaron defined=zikaron-desk desktop=zikaron-desk.desktop
+zimanyar source=binary desktop=zimanyar-AM.desktop class=zimanyar
+zimi defined=Zimi desktop=zimi.desktop
+zinc defined=org.zinc.app desktop=org.zinc.app.desktop
+zingo-pc defined=zingopc desktop=zingo-pc.desktop
+zipagent source=binary desktop=zipagent-AM.desktop class=zipagent
+zipax defined=zipax desktop=zipax-AM.desktop
+ziplark defined=ziplark-gui desktop=ziplark-AM.desktop
+zipply defined=Zipply desktop=zipply.desktop
+zitext-editor defined=zitext-editor desktop=zitext-editor-AM.desktop
+zju-learning-assistant defined=zju-learning-assistant desktop=zju-learning-assistant-AM.desktop
+zk source=binary desktop=- class=zk
+zkool2 source=binary desktop=zkool2-AM.desktop class=zkool2
+zlack defined=Zlack desktop=zlack-AM.desktop
+zlang source=binary desktop=zlang.desktop class=zlang
+zmd-charge-plus defined=EndfieldChargePlus desktop=endfield-charge-plus-for-linux.desktop
+zmk-battery-center defined=zmk-battery-center desktop=zmk-battery-center-AM.desktop
+zmk-studio source=binary desktop=zmk-studio-AM.desktop class=zmk-studio
+zmninja defined=zmninja desktop=zmninja.desktop
+znaide defined=xiufan desktop=xiufan.desktop
+znax source=binary desktop=znax.desktop class=znax
+znote defined=znote desktop=znote.desktop
+zod-engine defined=zod_launcher desktop=zod-engine-AM.desktop
+zograscope source=binary desktop=zograscope-AM.desktop class=zograscope
+zola source=binary desktop=- class=zola
+zone-new-companion source=binary desktop=zone-new-companion.desktop class=zone-new-companion
+zonith source=binary desktop=zonith-AM.desktop class=zonith
+zoo-design-studio defined=Zoo Design Studio desktop=zoo-modeling-app.desktop
+zoom defined=zoom desktop=Zoom.desktop
+zootr-nx defined=zootr-app desktop=zootr-nx-AM.desktop
+zorite source=binary desktop=zorite-AM.desktop class=zorite
+zotero source=binary desktop=zotero-AM.desktop class=zotero
+zoterorag defined=zotero-rag-assistant desktop=zotero-rag-assistant.desktop
+zoxide source=binary desktop=- class=zoxide
+zoyi-gui source=binary desktop=zoyi-gui-AM.desktop class=zoyi-gui
+zplab defined=ZPLab desktop=zplab-AM.desktop
+zptah defined=app.zptah.desktop desktop=zptah.desktop
+zramen source=binary desktop=- class=zramen
+zrythm defined=zrythm desktop=zrythm-AM.desktop
+zsh-patina source=binary desktop=- class=zsh-patina
+zsnes defined=zsnes desktop=zsnes-AM.desktop
+zsync2 source=binary desktop=zsync2.desktop class=zsync2
+zulip defined=org.zulip.Zulip desktop=org.zulip.Zulip.desktop
+zumibot defined=ZumiBot desktop=zumibot.desktop
+zune-explorer defined=Zune Explorer desktop=zune-explorer.desktop
+zuno defined=zuno desktop=zuno-AM.desktop
+zupt source=binary desktop=zupt-AM.desktop class=zupt
+zureshot defined=zureshot desktop=zureshot-AM.desktop
+zuse defined=zuse desktop=zuse.desktop
+zuuned-linux defined=Zuuned desktop=zuuned-linux-AM.desktop
+zvec-studio defined=zvec-studio-desktop desktop=zvec-studio-AM.desktop
+zwyka defined=com-tercad-zwyka-MainKt desktop=zwyka-AM.desktop
+zx-poly defined=zx-poly-emulator desktop=zx-poly-emulator.desktop
+zxinfo-file-browser defined=zxinfo-file-browser desktop=zxinfo-file-browser.desktop
+zy-player defined=ZY Player desktop=zy.desktop
+zyfun defined=zyfun desktop=zyfun.desktop
+zync defined=zync desktop=zync-AM.desktop
+zynkbot defined=app desktop=zynkbot-AM.desktop
+zyrngis defined=ZYRNGIS desktop=zyrngis-AM.desktop
