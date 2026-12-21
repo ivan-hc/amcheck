@@ -6,6 +6,8 @@
 # Byte order matters (comm --check-order downstream): pin C locale so this
 # behaves identically on any runner or local machine.
 export LC_ALL=C
+# sibling scripts are found from this script's location, not the caller's CWD
+here=$(cd "$(dirname "$0")" && pwd)
 mkdir -p results
 rm -f failing
 for LogFile in results/out-* results/job-*/out-*; do
@@ -129,20 +131,32 @@ done
 for f in requires requires-raw probes static-missing evidence; do
   [ -f "results/$f" ] && sort -u "results/$f" -o "results/$f"
 done
+# StartupWMClass census: the desktop evidence kept by the chunks (wm-<app>/)
+# becomes one record per app, latest run wins. wm-class.sh needs no container.
+for WmDir in results/wm-* results/job-*/wm-*; do
+  [ -d "$WmDir" ] || continue
+  wmapp=${WmDir##*/wm-}
+  wmfallback=$(cat "$WmDir/exec-fallback" 2>/dev/null || true)
+  wmrec=$(bash "$here/scripts/measure/wm-class.sh" --app "$wmapp" --exec-fallback "$wmfallback" \
+    --desktops "$WmDir/desktops" --am-desktops "$WmDir/am-desktops" 2>/dev/null || true)
+  if [ -n "$wmrec" ]; then upsert_line results/wm-class "$wmapp" "$wmrec"; fi
+  rm -rf "$WmDir"
+done
+[ -f results/wm-class ] && sort -u results/wm-class -o results/wm-class
 mkdir -p /tmp/keep
-for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence wm-class; do
   [ -f "results/$f" ] && cp "results/$f" "/tmp/keep-$f"
 done
 rm -rf results
 mkdir -p results
-for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence wm-class; do
   [ -f "/tmp/keep-$f" ] && cp "/tmp/keep-$f" "results/$f"
 done
 # results/run-apps: the apps this run measured, sorted, one per line (may be empty)
 LC_ALL=C sort -u "$run_apps_tmp" | grep -v '^$' > results/run-apps || : > results/run-apps
 rm -f "$run_apps_tmp"
 git add -A results
-if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' -e 'results/run-apps$' -e 'results/evidence$' | grep -q '^A '; then
+if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' -e 'results/run-apps$' -e 'results/evidence$' -e 'results/wm-class$' | grep -q '^A '; then
   echo "unexpected new tracked file under results/"
   exit 1
 fi

@@ -61,8 +61,8 @@ pull() {  # pull <outdir> [env...] -> exit status
   : > "$work/log"
   env PATH="$work/bin:$PATH" DOCKER_LOG="$work/log" FAKE_SRC="${FAKE_SRC:-$work/built}" "$@" bash "$apps/pull.sh" "$out" >/dev/null 2>&1; echo $?
 }
-check "pull: succeeds with a complete image" 0 "$(pull "$work/p1" GITHUB_REPOSITORY_OWNER=Kazam0180)"
-check "pull: image name is lowercase owner, tag is the content hash" "pull -q ghcr.io/kazam0180/amcheck-test-apps:$h1" "$(grep '^pull' "$work/log")"
+check "pull: succeeds with a complete image" 0 "$(pull "$work/p1" GITHUB_REPOSITORY_OWNER=Ivan-hc)"
+check "pull: image name is lowercase owner, tag is the content hash" "pull -q ghcr.io/ivan-hc/amcheck-test-apps:$h1" "$(grep '^pull' "$work/log")"
 check "pull: the container is removed" 1 "$(grep -c '^rm -f' "$work/log")"
 check "pull: writes the marker" 1 "$([ -f "$work/p1/.complete" ] && echo 1 || echo 0)"
 check "pull: TEST_APPS_IMAGE and TEST_APPS_TAG override" "pull -q reg.example/x:v9" "$(pull "$work/p2" TEST_APPS_IMAGE=reg.example/x TEST_APPS_TAG=v9 >/dev/null; grep '^pull' "$work/log")"
