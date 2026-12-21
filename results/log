@@ -68257,3 +68257,15 @@ GITHUB='yes'
 SITE="blessandy9104-hue/zoveli-ai"
 DURATION=74
 -----------------------------------------------------------------
+APP="matrix-duo"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="matrix-hardline/matrix-duo"
+DURATION=1867
+-----------------------------------------------------------------
+APP="table-habit"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="FriesI23/mhabit"
+DURATION=27
+-----------------------------------------------------------------

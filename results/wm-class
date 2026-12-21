@@ -1,4 +1,5 @@
 matrix-duo source=binary desktop=- class=matrix-duo
+table-habit source=binary desktop=table-habit-AM.desktop class=table-habit
 torosu defined=torosu desktop=torosu-AM.desktop
 torrentdeck defined=TorrentDeck desktop=torrentdeck.desktop
 torrentplayer defined=TorrentPlayer desktop=torrentplayer-AM.desktop

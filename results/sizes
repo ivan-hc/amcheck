@@ -9572,6 +9572,7 @@ tabchat dload=126356402 install=- appimage=yes ai_file=tabchat.real ai_bytes=126
 tabengine dload=90802680 install=- appimage=yes ai_file=tabengine ai_bytes=90802680 fuse2=no kind=AppImage
 tabforge dload=264722936 install=- appimage=yes ai_file=tabforge ai_bytes=264722936 fuse2=no kind=AppImage
 table-craft dload=133250630 install=- appimage=yes ai_file=table-craft.real ai_bytes=133250630 fuse2=yes kind=AppImage
+table-habit dload=44505592 install=- appimage=yes ai_file=table-habit ai_bytes=44505592 fuse2=no kind=AppImage
 table-x dload=84331000 install=- appimage=yes ai_file=table-x ai_bytes=84331000 fuse2=no kind=AppImage
 tables dload=20863480 install=- appimage=yes ai_file=tables ai_bytes=20863480 fuse2=no kind=AppImage
 tabless dload=56502776 install=- appimage=yes ai_file=tabless ai_bytes=56502776 fuse2=no kind=AppImage
