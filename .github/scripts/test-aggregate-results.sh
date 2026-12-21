@@ -110,5 +110,23 @@ check "failed step: the app's older evidence is removed" "" "$(grep '^fail-app '
 check "failed step: other apps' records are kept" "keep-app KeptEntry" "$(cat results/requires)"
 check "failed step: the app keeps its size" "yes" "$(grep -q '^fail-app dload=3' results/sizes && echo yes)"
 
+# StartupWMClass census: the desktop evidence kept by a chunk becomes one record
+# per app, kept across the results reset and replaced by a later run
+cd "$work" || exit 1
+mkdir -p results/job-14/wm-wmapp/desktops results/job-14/wm-wmapp/am-desktops
+printf 'wmapp\n' > results/job-14/wm-wmapp/exec-fallback
+printf '[Desktop Entry]\nExec=wmapp %%U\n' > results/job-14/wm-wmapp/desktops/wmapp.desktop
+git add -A && git commit -qm wm-base
+bash "$agg" >/dev/null 2>&1
+check "wm-class: the derived record is kept" "wmapp source=binary desktop=wmapp.desktop class=wmapp" "$(grep '^wmapp ' results/wm-class)"
+check "wm-class: kept across the reset" "yes" "$(test -f results/wm-class && echo yes)"
+check "wm-class: the evidence dir is consumed" "no" "$([ -d results/job-14/wm-wmapp ] && echo yes || echo no)"
+mkdir -p results/job-15/wm-wmapp/desktops
+printf 'wmapp\n' > results/job-15/wm-wmapp/exec-fallback
+printf '[Desktop Entry]\nExec=wmapp\n' > results/job-15/wm-wmapp/desktops/org.example.Wmapp.desktop
+bash "$agg" >/dev/null 2>&1
+check "wm-class: one line per app after a later run" "1" "$(grep -c '^wmapp ' results/wm-class)"
+check "wm-class: the later run's reverse-DNS record wins" "wmapp source=reverse-dns desktop=org.example.Wmapp.desktop class=org.example.Wmapp" "$(grep '^wmapp ' results/wm-class)"
+
 [ "$fail" -eq 0 ] && echo "all aggregate tests passed"
 exit "$fail"

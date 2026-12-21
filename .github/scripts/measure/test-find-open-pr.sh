@@ -41,16 +41,15 @@ echo "fake gh: unhandled call: $*" >&2; exit 1
 EOF
 chmod +x "$work/bin/gh"
 
-# run_case <prs-json> <branches> <view-fail-numbers> -> stdout; rc in $rc, stderr in $work/err
+# run_case <prs-json> <branches> <view-fail-numbers> [branch-prefix] -> stdout; rc in $rc
 run_case() {
   printf '%s' "$1" > "$work/prs.json"
   printf '%s\n' $2 > "$work/branches"   # word-split is the point: one branch per line
   printf '%s\n' $3 > "$work/view-fail"
   : > "$work/log"
-  env -i PATH="$work/bin:$PATH" HOME="$work" \
-    SITE_REPO=example/site GH_LOG="$work/log" \
+  env -i PATH="$work/bin:$PATH" HOME="$work" GH_LOG="$work/log" \
     FAKE_PRS="$work/prs.json" FAKE_BRANCHES="$work/branches" FAKE_VIEW_FAIL="$work/view-fail" \
-    bash "$here/find-open-pr.sh" 2> "$work/err"
+    bash "$here/find-open-pr.sh" example/site ${4:+"$4"} 2> "$work/err"
   rc=$?
 }
 
@@ -119,17 +118,27 @@ fi
 
 # a failing pr list must fail loudly: silently opening a duplicate PR is worse
 printf '%s' "$prs" > "$work/prs.json"; : > "$work/branches"; : > "$work/view-fail"; : > "$work/log"
-out=$(env -i PATH="$work/bin:$PATH" HOME="$work" SITE_REPO=example/site GH_LOG="$work/log" \
+out=$(env -i PATH="$work/bin:$PATH" HOME="$work" GH_LOG="$work/log" \
   FAKE_PRS="$work/prs.json" FAKE_BRANCHES="$work/branches" FAKE_VIEW_FAIL="$work/view-fail" FAKE_LIST_FAIL=1 \
-  bash "$here/find-open-pr.sh" 2>/dev/null)
+  bash "$here/find-open-pr.sh" example/site 2>/dev/null)
 check "pr list failure exits non-zero rather than reporting 'no PR'" "1" "$([ $? -ne 0 ] && echo 1 || echo 0)"
 check "pr list failure prints nothing to reuse" "" "$out"
 
-# the repo comes from the environment, never hardcoded
+# the repo is an argument and is never hardcoded
 out=$(env -i PATH="$work/bin:$PATH" HOME="$work" GH_LOG="$work/log" \
   FAKE_PRS="$work/prs.json" FAKE_BRANCHES="$work/branches" FAKE_VIEW_FAIL="$work/view-fail" \
   bash "$here/find-open-pr.sh" 2>/dev/null)
-check "missing SITE_REPO is refused" "1" "$([ $? -ne 0 ] && echo 1 || echo 0)"
+check "missing repo argument is refused" "1" "$([ $? -ne 0 ] && echo 1 || echo 0)"
+
+# the prefix selects which branch family is reused (the site PRs vs the WM list PRs)
+wm_prs='[
+  {"number":7,"headRefName":"amcheck/wm-class-7-1","isCrossRepository":false,"mergeable":"MERGEABLE"},
+  {"number":3,"headRefName":"amcheck/size-requirements-3-1","isCrossRepository":false,"mergeable":"MERGEABLE"}
+]'
+run_case "$wm_prs" "amcheck/wm-class-7-1 amcheck/size-requirements-3-1" "" amcheck/wm-class- > "$work/out"; out=$(cat "$work/out")
+check "a prefix selects only its own branch family" "$(printf '7\tamcheck/wm-class-7-1')" "$out"
+run_case "$wm_prs" "amcheck/wm-class-7-1 amcheck/size-requirements-3-1" "" > "$work/out"; out=$(cat "$work/out")
+check "the default prefix selects the site PRs" "$(printf '3\tamcheck/size-requirements-3-1')" "$out"
 
 [ "$fail" -eq 0 ] && echo "all find-open-pr tests passed"
 exit "$fail"

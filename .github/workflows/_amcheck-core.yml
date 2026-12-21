@@ -231,6 +231,8 @@ jobs:
             .github/scripts/measure/test-requirements-timed.sh \
             .github/scripts/measure/test-open-pr-wiring.sh \
             .github/scripts/measure/test-find-open-pr.sh \
+            .github/scripts/measure/test-wm-class.sh \
+            .github/scripts/measure/test-update-wm-class-list.sh \
             .github/scripts/measure/test-pull-requirement-images.sh \
             .github/scripts/measure/test-collect-icons.sh \
             .github/scripts/measure/test-install-budget.sh \
@@ -532,6 +534,9 @@ jobs:
           # site, in the same PR as the size and requirements fields.
           COLLECT_ICONS=false
           if [ "${{ inputs.upload_icons }}" = true ] || [ "${{ inputs.open_pr }}" = true ]; then COLLECT_ICONS=true; fi
+          # StartupWMClass census: only the PR flow consumes it (StartupWMCrapList).
+          COLLECT_WMCLASS=false
+          if [ "${{ inputs.open_pr }}" = true ]; then COLLECT_WMCLASS=true; fi
           for app in ${{ matrix.files }}; do
             if [ $(( $(date +%s) - chunk_start )) -gt "${CHUNK_BUDGET_S:-2400}" ]; then
               echo "chunk time budget reached: $app not started, will be retried" | tee -a "$GITHUB_STEP_SUMMARY"
@@ -633,6 +638,43 @@ jobs:
                 if [ "$COLLECT_ICONS" = true ] && compgen -G '/opt/'"$LASTDIR"'/icons/*' > /dev/null; then
                   mkdir -p results/job-$CHUNK/icons/"$app"
                   cp -rL /opt/"$LASTDIR"/icons/. results/job-$CHUNK/icons/"$app"/ || echo "icon copy failed for $app" | tee -a "$GITHUB_STEP_SUMMARY"
+                fi
+
+                # StartupWMClass census: keep the desktop files, not the app. The
+                # class is derived later (wm-class.sh) from the file name and Exec.
+                if [ "$COLLECT_WMCLASS" = true ]; then
+                  wm_dir="results/job-$CHUNK/wm-$app"
+                  mkdir -p "$wm_dir/desktops" "$wm_dir/am-desktops"
+                  printf '%s\n' "$pure_arg" > "$wm_dir/exec-fallback"
+                  # the app's own desktop files: their original names carry the reverse-DNS id
+                  while IFS= read -r -d '' d; do
+                    cp -n "$d" "$wm_dir/desktops/$(basename "$d")" 2>/dev/null || true
+                  done < <(find /opt/"$LASTDIR" -type f -name '*.desktop' -print0 2>/dev/null)
+                  # AM's launcher for this app: it may carry StartupWMClass
+                  while IFS= read -r -d '' d; do
+                    grep -qs "^Exec=$app\\b" "$d" || continue
+                    cp -n "$d" "$wm_dir/am-desktops/$(basename "$d")" 2>/dev/null || true
+                  done < <(find /usr/local/share/applications -maxdepth 1 -type f -name '*AM.desktop' -print0 2>/dev/null)
+                  # An AppImage often ships its desktop file inside: extract only
+                  # .desktop members (never run the app) when none was installed.
+                  if [ -z "$(find "$wm_dir/desktops" -mindepth 1 -type f -print -quit)" ]; then
+                    ai=""
+                    while IFS= read -r -d '' f; do
+                      [ "$(head -c 4 "$f" | od -An -tx1 | tr -d ' \n')" = 7f454c46 ] || continue
+                      [ "$(dd if="$f" bs=1 skip=8 count=3 2>/dev/null | od -An -tx1 | tr -d ' \n')" = 414902 ] || continue
+                      # absolute: the extraction below changes directory
+                      ai=$(readlink -f "$f"); break
+                    done < <(find /opt/"$LASTDIR" -mindepth 1 -maxdepth 1 -type f -print0 2>/dev/null | sort -z)
+                    if [ -n "$ai" ]; then
+                      ex=$(mktemp -d)
+                      # '*.desktop' matches at any depth (fnmatch), so one call
+                      # gets both the root and usr/share/applications entries.
+                      # chmod on the same line: test-extract-readable.sh audits it.
+                      ( cd "$ex" && timeout -k 5 60 "$ai" --appimage-extract '*.desktop' >/dev/null 2>&1; chmod -R a+rX squashfs-root 2>/dev/null || true )
+                      find "$ex/squashfs-root" -type f -name '*.desktop' -exec cp -n {} "$wm_dir/desktops/" \; 2>/dev/null || true
+                      rm -rf "$ex"
+                    fi
+                  fi
                 fi
 
                 printf "\n-------------------------------------------------------------\n\n"
@@ -780,6 +822,7 @@ jobs:
             results/static-missing
             results/run-apps
             results/evidence
+            results/wm-class
             results/excluded
 
       - name: "Show results"
@@ -910,6 +953,133 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+  wm-class-pr:
+    name: "StartupWMClass list 🔀"
+    needs: [measure-gate, update-results]
+    # Feeds StartupWMCrapList with the classes derived for apps whose desktop
+    # file does not define StartupWMClass (results/wm-class, collected in the
+    # chunks when open_pr is on). Serialized like open-pr: concurrent runs must
+    # not race on the list repo's branches.
+    concurrency:
+      group: amcheck-wm-class-push
+      cancel-in-progress: false
+    if: ${{ always() && inputs.open_pr == 'true' && needs.measure-gate.outputs.measure == 'true' && needs.update-results.result == 'success' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    env:
+      WM_LIST_REPO: ivan-hc/StartupWMCrapList
+      # The single census list, one "app : class" per line, * on automated classes.
+      WM_LIST_FILE: startupwmclass.list
+      WM_PR_BRANCH: amcheck/wm-class-${{ github.run_number }}-${{ github.run_attempt }}
+    steps:
+      - name: "Checkout AMCHECK"
+        uses: actions/checkout@v7
+        with:
+          path: amcheck
+
+      - name: "Download aggregated results"
+        uses: actions/download-artifact@v8
+        with:
+          name: aggregated-results
+          path: results
+
+      - name: "App token for the WM list 🔑"
+        id: wm-token
+        # The app is installed for this repo's owner; the list lives under
+        # ivan-hc. When the app is not installed there this step fails, the
+        # sync below is skipped and the summary says why: the census in
+        # results/wm-class is kept either way.
+        continue-on-error: true
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.PLA_APP_ID }}
+          private-key: ${{ secrets.PLA_APP_KEY }}
+          owner: ivan-hc
+          repositories: StartupWMCrapList
+
+      - name: "Find existing PR 🔀"
+        id: find-pr
+        if: ${{ steps.wm-token.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ steps.wm-token.outputs.token }}
+        run: |
+          # Same reuse rule as the site PR: append to the oldest usable open PR of
+          # this job's branch family (WM_PR_BRANCH's prefix), else open a new one.
+          found=$(bash amcheck/.github/scripts/measure/find-open-pr.sh "$WM_LIST_REPO" amcheck/wm-class-)
+          if [ -n "$found" ]; then
+            number=$(printf '%s' "$found" | cut -f1)
+            head=$(printf '%s' "$found" | cut -f2-)
+            echo "mode=existing" >> "$GITHUB_OUTPUT"
+            echo "head=$head" >> "$GITHUB_OUTPUT"
+            echo "Appending this run's census to existing PR #$number ($head): https://github.com/$WM_LIST_REPO/pull/$number" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "mode=new" >> "$GITHUB_OUTPUT"
+            echo "No usable open census PR: this run opens a new one from main." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: "Checkout StartupWMClass list 📥"
+        if: ${{ steps.wm-token.outcome == 'success' }}
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.WM_LIST_REPO }}
+          ref: ${{ steps.find-pr.outputs.mode == 'existing' && steps.find-pr.outputs.head || 'main' }}
+          path: wm-list
+          token: ${{ steps.wm-token.outputs.token }}
+
+      - name: "Merge the census 📝"
+        if: ${{ steps.wm-token.outcome == 'success' }}
+        run: |
+          # pipefail: a failing merge must fail the step, not be hidden by tee
+          set -o pipefail
+          # results/wm-class exists only when this run measured apps with chunks
+          if [ ! -f results/wm-class ]; then
+            echo "no StartupWMClass census in this run: nothing to merge" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          bash amcheck/.github/scripts/measure/update-wm-class-list.sh "wm-list/$WM_LIST_FILE" results/wm-class | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: "Commit and push 🌿"
+        id: push
+        if: ${{ steps.wm-token.outcome == 'success' }}
+        working-directory: wm-list
+        run: |
+          # the merge only touches the census list; a fresh checkout has no other changes
+          if [ -z "$(git status --porcelain -- .)" ]; then
+            echo "no StartupWMClass entry changed: no PR" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config --global user.name web-flow
+          git config --global user.email "noreply@github.com"
+          # Appending: HEAD is the existing PR's branch tip, push straight back to
+          # it. New PR: a per-run branch from main. Never forced.
+          if [ "${{ steps.find-pr.outputs.mode }}" = existing ]; then
+            target="${{ steps.find-pr.outputs.head }}"
+          else
+            git checkout -b "$WM_PR_BRANCH"
+            target="$WM_PR_BRANCH"
+          fi
+          git add -- .
+          git commit -m "StartupWMClass census from AMCHECK run $GITHUB_RUN_NUMBER"
+          git push origin "HEAD:$target"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: "Open PR 🔀"
+        # Only on the fallback path: an appended commit already updates the existing PR.
+        if: ${{ steps.push.outputs.changed == 'true' && steps.find-pr.outputs.mode != 'existing' }}
+        working-directory: wm-list
+        env:
+          GH_TOKEN: ${{ steps.wm-token.outputs.token }}
+        run: |
+          gh pr create --repo "$WM_LIST_REPO" --base main --head "$WM_PR_BRANCH" \
+            --title "StartupWMClass census (AMCHECK run $GITHUB_RUN_NUMBER)" \
+            --body "One 'app : class' per line in $WM_LIST_FILE. A class prefixed with '*' is automated, from AMCHECK run $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT), and may be overwritten. A class without '*' is user-authored and was left untouched."
+
+      - name: "Sync skipped"
+        if: ${{ steps.wm-token.outcome != 'success' }}
+        run: |
+          echo "StartupWMClass list not updated: no app token for $WM_LIST_REPO (is the app installed on ivan-hc?). The census stays in results/wm-class." | tee -a "$GITHUB_STEP_SUMMARY"
+
   open-pr:
     name: "open PR 🔀"
     needs: [measure-gate, app-fields]
@@ -952,7 +1122,7 @@ jobs:
         run: |
           # find-open-pr.sh validates the head name; it is still passed on only through outputs
           # that later steps read from env:, never interpolated into a script
-          found=$(bash amcheck/.github/scripts/measure/find-open-pr.sh)
+          found=$(bash amcheck/.github/scripts/measure/find-open-pr.sh "$SITE_REPO")
           if [ -n "$found" ]; then
             number=$(printf '%s' "$found" | cut -f1)
             head=$(printf '%s' "$found" | cut -f2-)

@@ -5,7 +5,7 @@ Used by "AM": The package manager for AppImage packages and other portable apps 
 
 # Included actions:
 
- - AMCHECK (`AMCHECK.yml`): scheduled/manual sweep. Checks out the AM install scripts at a pinned commit, tests up to 750 apps per run, records test, size and requirements results in `results/`, and can open a PR with the measured fields and any missing site icons.
+ - AMCHECK (`AMCHECK.yml`): scheduled/manual sweep. Checks out the AM install scripts at a pinned commit, tests up to 750 apps per run, records test, size and requirements results in `results/`, and can open a PR with the measured fields and any missing site icons. With the PR flow on it also records a StartupWMClass census for apps whose desktop file does not define it, and syncs it to [StartupWMCrapList](https://github.com/ivan-hc/StartupWMCrapList) as one `app : class` list (a class prefixed `*` is automated, the rest are user-authored).
  - AMCHECK (manual + upload icons) (`AMCHECK-manual-and-upload-icons.yml`): manual, targeted runs (by app name or count), uploading per-chunk icon artifacts.
  - Publish requirement images (`publish-req-images.yml`): manual only. Builds the four requirement Docker images and pushes them to GHCR tagged `latest` and by commit SHA, so runs pull them instead of rebuilding.
  - AMCHECK core (`_amcheck-core.yml`): the reusable workflow both AMCHECK workflows call. Not run on its own.
