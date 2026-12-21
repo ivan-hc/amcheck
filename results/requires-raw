@@ -9909,6 +9909,9 @@ torflix libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasou
 torii liblttng-ust.so.0
 torii-osu liblttng-ust.so.0
 toril libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+torosu libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+torrentdeck libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+torrentplayer libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
 torrenttools 
 torrify libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
 torrserver 
@@ -10853,3 +10856,44 @@ xchat libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.
 xclicker libXi.so.6 libXtst.so.6 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0
 xclock 
 xcloud-desktop libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libdrm.so.2 libgbm.so.1 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so libxshmfence.so.1
+xconnect libfribidi.so.0 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xcx-recomp 
+xde libX11-xcb.so.1 libXcomposite.so.1 libXcursor.so.1 libXdamage.so.1 libXfixes.so.3 libXi.so.6 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libcairo.so.2 libcups.so.2 libdbus-glib-1.so.2 libgdk-x11-2.0.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libpangocairo-1.0.so.0 libsmime3.so
+xdelta libadwaita-1.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-4.so.1 libpango-1.0.so.0
+xdelta3-cross-gui liblttng-ust.so.0
+xdesign libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatomic.so.1 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+xdg-ninja 
+xed 
+xelfviewer libGL.so.1 libglib-2.0.so.0 libgobject-2.0.so.0 libharfbuzz.so.0
+xemu libcom_err.so.2 libglib-2.0.so.0 libgpg-error.so.0 libusb-1.0.so.0
+xenia-canary 
+xenosaga-trilogy 
+xensql libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xeo-forge libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libdrm.so.2 libgbm.so.1 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+xerahs 
+xerenge libEGL.so.1 libGLX.so.0 libOpenGL.so.0 libX11-xcb.so.1 libcom_err.so.2 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xeyes 
+xfast-manager libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0
+xfb libEGL.so.1 libGLX.so.0 libOpenGL.so.0 libX11-xcb.so.1 libasound.so.2 libcom_err.so.2 libgpg-error.so.0 libharfbuzz.so.0
+xg2-decomp libGL.so.1
+xgetter libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xi-model-viewer libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xi-on-anything libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xilinota libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libdrm.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+xiphos 
+xisostudio 
+xivly libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xivthecalamity libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xjaus libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+xknx-editor 
+xl-converter libEGL.so.1 libGL.so.1 libQt6OpenGL.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6VirtualKeyboard.so.6 libQt6VirtualKeyboardQml.so.6 libavutil.so.59 libdrm.so.2 libgomp.so.1
+xl-view 
+xlights libEGL.so.1 libGL.so.1 libSM.so.6 libX11-xcb.so.1 libasound.so.2 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0 libxcb-dri3.so.0
+xm8 libX11-xcb.so.1 libasound.so.2 libcom_err.so.2 libdrm.so.2 libgbm.so.1 libgpg-error.so.0 libwayland-client.so.0
+xmachoviewer libGL.so.1 libglib-2.0.so.0 libgobject-2.0.so.0 libharfbuzz.so.0
+xmedcon libfribidi.so.0 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xmem-launcher 
+xmen2 
+xmlexplorer libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libcom_err.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libgpg-error.so.0 libharfbuzz.so.0 libwayland-client.so.0
+xmoto libGL.so.1 libasound.so.2 libcom_err.so.2 libgpg-error.so.0 libjack.so.0 libwayland-client.so.0
+xnconvert libEGL.so.1 libGL.so.1 libQt6WaylandEglClientHwIntegration.so.6 libX11-xcb.so.1 libatk-1.0.so.0 libcairo-gobject.so.2 libcairo.so.2 libdrm.so.2 libgdk-3.so.0 libgssapi_krb5.so.2 libgtk-3.so.0 libpango-1.0.so.0 libpangocairo-1.0.so.0 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libxcb-glx.so.0 libxcb-randr.so.0 libxcb-sync.so.1 libxcb-xfixes.so.0

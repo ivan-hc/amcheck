@@ -1,0 +1,45 @@
+matrix-duo source=binary desktop=- class=matrix-duo
+torosu defined=torosu desktop=torosu-AM.desktop
+torrentdeck defined=TorrentDeck desktop=torrentdeck.desktop
+torrentplayer defined=TorrentPlayer desktop=torrentplayer-AM.desktop
+xconnect defined=xconnect desktop=xconnect.desktop
+xcx-recomp source=binary desktop=xcx-recomp-AM.desktop class=xcx-recomp
+xde defined=Expo XDE desktop=xde.desktop
+xdelta source=binary desktop=xdelta.desktop class=xdelta
+xdelta3-cross-gui source=binary desktop=xdelta3-cross-gui-AM.desktop class=xdelta3-cross-gui
+xdesign defined=xDesign desktop=xdesign.desktop
+xdg-ninja source=binary desktop=- class=xdg-ninja
+xed defined=xed.anylinux desktop=xed-AM.desktop
+xelfviewer source=binary desktop=xelfviewer.desktop class=xelfviewer
+xemu source=binary desktop=xemu.desktop class=xemu
+xenia-canary defined=xenia-canary-bin desktop=xenia-canary-AM.desktop
+xenosaga-trilogy source=binary desktop=xenosaga-trilogy-AM.desktop class=xenosaga-trilogy
+xensql source=binary desktop=xensql-AM.desktop class=xensql
+xeo-forge defined=Xeo Forge desktop=xeo-forge.desktop
+xerahs defined=xerahs desktop=xerahs.desktop
+xerenge source=binary desktop=xerenge-AM.desktop class=xerenge
+xeyes defined=XEyes desktop=xeyes-AM.desktop
+xfast-manager defined=xfastmanager desktop=xfast-manager-AM.desktop
+xfb source=binary desktop=xfb-AM.desktop class=xfb
+xg2-decomp source=binary desktop=xg2-decomp-AM.desktop class=xg2-decomp
+xgetter defined=xgetter-app-v2 desktop=xgetter-AM.desktop
+xi-model-viewer defined=xi-model-viewer desktop=xi-model-viewer-AM.desktop
+xi-on-anything defined=ffxi-launcher desktop=xi-on-anything-AM.desktop
+xilinota defined=Xilinota desktop=@xilinotaapp-desktop.desktop
+xiphos defined=xiphos desktop=xiphos-AM.desktop
+xisostudio source=binary desktop=xisostudio-AM.desktop class=xisostudio
+xivly defined=xivly desktop=Xivly.desktop
+xivthecalamity defined=xivthecalamity desktop=xivthecalamity-AM.desktop
+xjaus defined=io.github.xjaus.xjaus desktop=io.github.xjaus.xjaus.desktop
+xknx-editor defined=XKNX-Editor desktop=xknx-editor.desktop
+xl-converter defined=xl-converter desktop=xl-converter.desktop
+xl-view defined=io.github.andrinbr.xl-view desktop=xl-view-AM.desktop
+xlights source=binary desktop=xlights-AM.desktop class=xlights
+xm8 source=binary desktop=xm8-AM.desktop class=xm8
+xmachoviewer source=binary desktop=xmachoviewer.desktop class=xmachoviewer
+xmedcon source=binary desktop=xmedcon-AM.desktop class=xmedcon
+xmem-launcher defined=xmem-launcher desktop=xmem-launcher.desktop
+xmen2 source=binary desktop=xmen2-AM.desktop class=xmen2
+xmlexplorer defined=xmlexplorer desktop=xmlexplorer-AM.desktop
+xmoto source=binary desktop=xmoto-AM.desktop class=xmoto
+xnconvert source=binary desktop=xnconvert.desktop class=xnconvert
