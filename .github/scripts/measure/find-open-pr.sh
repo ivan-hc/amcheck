@@ -14,7 +14,9 @@
 # Env: GH_TOKEN   token gh uses (set by the caller)
 set -euo pipefail
 
-repo=${1:?usage: find-open-pr.sh <repo> [branch-prefix]}
+# The repo is an argument; SITE_REPO is accepted for older callers. Never hardcoded.
+repo=${1:-${SITE_REPO:-}}
+[ -n "$repo" ] || { echo "usage: find-open-pr.sh <repo> [branch-prefix]" >&2; exit 2; }
 prefix=${2:-amcheck/size-requirements-}
 case "$prefix" in
   ''|*[!A-Za-z0-9/_-]*) echo "find-open-pr: invalid branch prefix '$prefix'" >&2; exit 2 ;;
@@ -31,6 +33,12 @@ while IFS=$'\t' read -r number head; do
   # Head branch deleted under a still-open PR: nothing to check out or push to.
   if ! gh api --silent "repos/$repo/git/ref/heads/$head" >/dev/null 2>&1; then
     echo "skipping PR #$number: head branch $head is gone" >&2
+    continue
+  fi
+  # a head name that is not one this job generates is never returned:
+  # it reaches a checkout ref and a push, so anything else is refused
+  if ! printf '%s\n' "$head" | grep -Eq "^${prefix}[0-9]+-[0-9]+$"; then
+    echo "skipping PR #$number: unexpected head name $head" >&2
     continue
   fi
   if ! mergeable=$(gh pr view "$number" --repo "$repo" --json mergeable --jq .mergeable 2>/dev/null); then

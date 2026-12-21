@@ -1042,6 +1042,12 @@ jobs:
         id: push
         if: ${{ steps.wm-token.outcome == 'success' }}
         working-directory: wm-list
+        env:
+          GH_TOKEN: ${{ steps.wm-token.outputs.token }}
+          # through env, not interpolated into the script: the values are data
+          MODE: ${{ steps.find-pr.outputs.mode }}
+          PR_NUMBER: ${{ steps.find-pr.outputs.number }}
+          PR_HEAD: ${{ steps.find-pr.outputs.head }}
         run: |
           # the merge only touches the census list; a fresh checkout has no other changes
           if [ -z "$(git status --porcelain -- .)" ]; then
@@ -1053,11 +1059,18 @@ jobs:
           git config --global user.email "noreply@github.com"
           # Appending: HEAD is the existing PR's branch tip, push straight back to
           # it. New PR: a per-run branch from main. Never forced.
-          if [ "${{ steps.find-pr.outputs.mode }}" = existing ]; then
-            target="${{ steps.find-pr.outputs.head }}"
+          if [ "$MODE" = existing ]; then
+            # the PR may have been merged or closed since the lookup: a push to
+            # its branch would then be lost without a trace
+            state=$(gh pr view "$PR_NUMBER" --repo "$WM_LIST_REPO" --json state --jq .state)
+            if [ "$state" != OPEN ]; then
+              echo "::error::PR #$PR_NUMBER is $state, not open: not pushing. Re-run the job; it will open a new PR."
+              exit 1
+            fi
+            target=$PR_HEAD
           else
             git checkout -b "$WM_PR_BRANCH"
-            target="$WM_PR_BRANCH"
+            target=$WM_PR_BRANCH
           fi
           git add -- .
           git commit -m "StartupWMClass census from AMCHECK run $GITHUB_RUN_NUMBER"

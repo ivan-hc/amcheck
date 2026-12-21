@@ -14,11 +14,12 @@ fail=0
 check() { if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1: want [$2] got [$3]"; fail=1; fi; }
 
 # number of --appimage-extract lines in a file that are followed by chmod -R a+rX on the same
-# line. The pattern allows an extraction pattern argument ('*.desktop'); a line that only
-# mentions appimage-extract in quotes (a grep) has no redirection and does not count.
+# line. The pattern allows an extraction pattern argument ('*.desktop') and requires a
+# redirection to a path (>/...): an error message (--appimage-extract failed ... >&2) and a
+# grep quoting the string are not extractions.
 readable() {  # readable <file> -> "<extractions> <with-chmod>"
   awk '
-    /--appimage-extract[^>]*>/ { n++; if ($0 ~ /chmod -R a\+rX/) c++ }
+    /--appimage-extract[^>]*>\// { n++; if ($0 ~ /chmod -R a\+rX/) c++ }
     END { print n+0, c+0 }' "$1"
 }
 for s in requires-static.sh single-run.sh; do

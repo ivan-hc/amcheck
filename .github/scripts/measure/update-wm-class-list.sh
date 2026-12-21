@@ -64,12 +64,14 @@ if [ -f "$list" ]; then
     if [ "${val:0:1}" != "*" ]; then
       echo "$key kept: user-authored ($val)"
       kept=$((kept + 1))
+      out+=("$line")
       unset 'want[$key]'
       continue
     fi
     if [ "$val" = "*${want[$key]}" ]; then
       echo "$key unchanged: $val"
       unchanged=$((unchanged + 1))
+      out+=("$line")
       unset 'want[$key]'
       continue
     fi
