@@ -967,7 +967,7 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 15
     env:
-      WM_LIST_REPO: ivan-hc/StartupWMCrapList
+      WM_LIST_REPO: kazam0180/StartupWMCrapList
       # The single census list, one "app : class" per line, * on automated classes.
       WM_LIST_FILE: startupwmclass.list
       WM_PR_BRANCH: amcheck/wm-class-${{ github.run_number }}-${{ github.run_attempt }}
@@ -994,7 +994,7 @@ jobs:
         with:
           client-id: ${{ secrets.PLA_APP_ID }}
           private-key: ${{ secrets.PLA_APP_KEY }}
-          owner: ivan-hc
+          owner: kazam0180
           repositories: StartupWMCrapList
 
       - name: "Find existing PR 🔀"
