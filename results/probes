@@ -1962,15 +1962,3 @@ xbased opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
 xblinux opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 xc2-recomp opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
 xclock opengl=no vulkan=no opengl_missing=- vulkan_missing=-
-xcx-recomp opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
-xed opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
-xenia-canary opengl=no vulkan=no opengl_missing=- vulkan_missing=-
-xenosaga-trilogy opengl=no vulkan=no opengl_missing=- vulkan_missing=-
-xerahs opengl=no vulkan=no opengl_missing=- vulkan_missing=-
-xeyes opengl=no vulkan=no opengl_missing=- vulkan_missing=-
-xiphos opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
-xisostudio opengl=no vulkan=no opengl_missing=- vulkan_missing=-
-xknx-editor opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
-xl-view opengl=no vulkan=no opengl_missing=- vulkan_missing=-
-xmem-launcher opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
-xmen2 opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
