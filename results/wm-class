@@ -31,7 +31,9 @@
 8b source=binary desktop=io.github.LucasPicoli._8B.desktop class=8b
 8voice defined=eightvoice desktop=8voice-AM.desktop
 9launcher source=binary desktop=9launcher-AM.desktop class=9launcher
+a-me defined=A.ME desktop=a-me.desktop
 a0-launcher defined=Agent Zero Launcher desktop=a0-launcher.desktop
+a0lite defined=a0lite-app desktop=a0lite-AM.desktop
 aaa-code defined=aaa-code desktop=aaa-code-AM.desktop
 aaaaxy source=binary desktop=aaaaxy-AM.desktop class=aaaaxy
 aartiq defined=Aartiq desktop=aartiq.desktop
@@ -80,6 +82,7 @@ adelie defined=Adelie desktop=adelie.desktop
 adeorq defined=adeorq desktop=adeorq-AM.desktop
 adiman source=binary desktop=Adiman.desktop class=adiman
 adm defined=adm desktop=adm-AM.desktop
+adminlr defined=ADMINLR desktop=adminlr-desktop.desktop
 adobe-flash-player defined=flashplayer desktop=adobe-flash-player-AM.desktop
 adosmissioncontrol defined=Altnautica Command desktop=altnautica-command.desktop
 adosmissioncontrolgcs defined=Altnautica Command desktop=altnautica-command.desktop
@@ -117,6 +120,7 @@ agency defined=Agency desktop=agency-AM.desktop
 agency-agents-app defined=agency-agents-app desktop=agency-agents-app-AM.desktop
 agenda-heritage-generator defined=agenda-heritage-studio desktop=agenda-heritage-studio.desktop
 agent-arcade defined=agent-arcade desktop=agent-arcade-AM.desktop
+agent-archive defined=agent-archive desktop=agent-archive-AM.desktop
 agent-buddy defined=agent-companion-desktop desktop=agent-buddy-AM.desktop
 agent-campus defined=Agent Campus desktop=agent-campus-desktop.desktop
 agent-comm-hub defined=agent-comm-hub-app desktop=agent-comm-hub-AM.desktop
@@ -266,6 +270,7 @@ aistudio2api defined=aistudio2api desktop=aistudio2api.desktop
 ait defined=Ait desktop=Ait.desktop
 aiterminal defined=AITerminal desktop=aiterminal.desktop
 aitracker defined=aitracker desktop=aitracker.desktop
+ajelix-code defined=ajelix-code desktop=ajelix-code-AM.desktop
 ajour source=binary desktop=ajour.desktop class=ajour
 ak820-linux defined=ak820 desktop=ak820.desktop
 aka defined=aka desktop=aka-AM.desktop
@@ -352,6 +357,7 @@ anatria-3d defined=anatria3d desktop=anatria-3d-AM.desktop
 anavis defined=AnaVis Beta desktop=anavis.desktop
 anchor defined=Anchor Wallet desktop=anchor-wallet.desktop
 anchor-code defined=Anchor Code desktop=anchor-code.desktop
+anclav defined=anclav-desktop desktop=anclav.desktop
 anda-app source=binary desktop=anda-app-AM.desktop class=anda-app
 andbible defined=net-bible-desktop-MainKt desktop=org.andbible.AndBible.desktop
 android-debloater defined=android-debloater-rs desktop=android-debloater-AM.desktop
@@ -460,6 +466,7 @@ anywhereai defined=AnywhereAI desktop=anywhereai-desktop.desktop
 anzeigenchef source=binary desktop=anzeigenchef-AM.desktop class=anzeigenchef
 aobana source=binary desktop=aobana.desktop class=aobana
 aperant defined=Aperant desktop=aperant.desktop
+apertrust defined=org.apertrust.Apertrust.Nightly desktop=apertrust-AM.desktop
 apex-kube-manager defined=apex-kube-manager desktop=apex-kube-manager-AM.desktop
 apex-studio defined=Apex Studio desktop=apex-studio.desktop
 aph defined=firefox desktop=aph.desktop
@@ -480,6 +487,7 @@ apkinfotool source=binary desktop=apkinfotool-AM.desktop class=apkinfotool
 apkscope defined=apkscope desktop=io.github.suffixing.apkscope.desktop
 apkstart defined=apkstart desktop=apkstart.desktop
 apkstudio source=binary desktop=apkstudio-AM.desktop class=apkstudio
+apl-tv defined=APL TV desktop=apl-tv.desktop
 apla source=binary desktop=apla-AM.desktop class=apla
 apocrypha defined=apocrypha desktop=apocrypha-AM.desktop
 apollo-patcher source=binary desktop=apollo-patcher-AM.desktop class=apollo-patcher
@@ -553,6 +561,7 @@ arena-tracker source=binary desktop=arena-tracker-AM.desktop class=arena-tracker
 ares defined=ares desktop=ares-AM.desktop
 aretext source=binary desktop=- class=aretext
 argentum defined=Argentum desktop=argentum-AM.desktop
+argonaut defined=stashddl desktop=StashDDL.desktop
 argus defined=Argus desktop=argus-AM.desktop
 argus-overview source=binary desktop=argus-overview-AM.desktop class=argus-overview
 ari defined=Ari desktop=ari.desktop
@@ -653,6 +662,7 @@ athen defined=athen-app desktop=athen-AM.desktop
 athena defined=ATHENA desktop=context-workspace-client.desktop
 athena-launcher source=binary desktop=athena.desktop class=athena-launcher
 atk-control defined=atk-control desktop=io.github.atkcontrol.AtkControl.desktop
+atlarix source=binary desktop=atlarix-AM.desktop class=atlarix
 atlas defined=atlas desktop=atlas-AM.desktop
 atlas-filemanager defined=atlas desktop=atlas-filemanager-AM.desktop
 atomic-agent defined=atomic-agent-desktop desktop=atomic-agent-desktop.desktop
@@ -698,6 +708,7 @@ aura defined=aura desktop=aura-AM.desktop
 aura-engine defined=aura-engine desktop=aura-engine-AM.desktop
 aura-player defined=Aura Player desktop=aura-player.desktop
 auralis defined=Auralis desktop=auralis-desktop.desktop
+auralyne source=binary desktop=auralyne-AM.desktop class=auralyne
 auramail defined=auramail desktop=auramail-AM.desktop
 aureon defined=Aureon desktop=aureon-AM.desktop
 auris source=binary desktop=auris-AM.desktop class=auris
@@ -819,6 +830,7 @@ barkos defined=barkos desktop=barkos.desktop
 barnacal defined=Barnacal desktop=barnacal.desktop
 barrel defined=barrel desktop=barrel-AM.desktop
 bartleby defined=bartleby desktop=bartleby-AM.desktop
+basa defined=dev.basa.Basa desktop=basa-AM.desktop
 basalt-launcher defined=basalt-launcher desktop=basalt-launcher-AM.desktop
 basecamp source=binary desktop=basecamp-AM.desktop class=basecamp
 basecraft defined=BaseCraft desktop=basecraft.desktop
@@ -937,6 +949,7 @@ beyond-all-reason defined=Beyond-All-Reason desktop=beyond-all-reason.desktop
 bezique source=binary desktop=bezique-AM.desktop class=bezique
 bforartists defined=Bforartists desktop=bforartists-AM.desktop
 bgsd defined=BGSD desktop=bgsd.desktop
+bhai defined=bhai desktop=bhai-AM.desktop
 bibavpn defined=bibavpn-desktop desktop=bibavpn-AM.desktop
 bibiocr source=binary desktop=bibiocr.desktop class=bibiocr
 bible-song-pro-studio defined=Bible Song Pro Studio desktop=bible-song-pro-studio.desktop
@@ -945,6 +958,7 @@ biblemultithesonofman source=binary desktop=biblemultithesonofman-AM.desktop cla
 bibletime defined=info.bibletime.BibleTime desktop=bibletime-AM.desktop
 biblia-sagrada defined=biblia-sagrada desktop=biblia-sagrada.desktop
 biblioteca-traducciones defined=biblioteca-traducciones desktop=biblioteca-traducciones-AM.desktop
+bicraft defined=io.github.digorpeptra.bicraft desktop=io.github.digorpeptra.bicraft.desktop
 bidirectional source=binary desktop=bidirectional.desktop class=bidirectional
 bidsheet defined=BidSheet desktop=bidsheet.desktop
 biflow source=binary desktop=biflow-AM.desktop class=biflow
@@ -1098,6 +1112,7 @@ boostchanger defined=boostchanger desktop=boostchanger.desktop
 bootable defined=app.bootable.Bootable desktop=bootable-AM.desktop
 bootagent source=binary desktop=bootagent-AM.desktop class=bootagent
 booth defined=booth desktop=booth-AM.desktop
+bootible defined=bootible desktop=bootible.desktop
 bootstrap-love2d-project source=binary desktop=bootstrap-love2d-project-AM.desktop class=bootstrap-love2d-project
 boracall defined=boracall desktop=boracall-AM.desktop
 boreal source=binary desktop=boreal.desktop class=boreal
@@ -1136,12 +1151,14 @@ brave-origin defined=brave-origin desktop=brave-origin-AM.desktop
 bread source=binary desktop=bread-AM.desktop class=bread
 breadpilot defined=breadpilot desktop=breadpilot.desktop
 breaktimer defined=BreakTimer desktop=breaktimer.desktop
+breathoffiresnesrecomp source=binary desktop=breathoffiresnesrecomp-AM.desktop class=breathoffiresnesrecomp
 breezecode defined=Breeze Code desktop=breeze-code.desktop
 brewmate defined=BrewMate desktop=brewmate.desktop
 briar source=binary desktop=briar-AM.desktop class=briar
 brickstore source=reverse-dns desktop=dev.brickstore.BrickStore.desktop class=dev.brickstore.BrickStore
 bridge defined=Bridge desktop=megascans-bridge.desktop
 bridgeclip defined=BridgeClip desktop=bridgeclip.desktop
+brigadier defined=sh.brigadier.app desktop=sh.brigadier.app.desktop
 brisasync defined=BrisaSync desktop=brisasync-AM.desktop
 brisk defined=io.github.BrisklyDev.Brisk desktop=brisk.desktop
 brisqi defined=Brisqi desktop=brisqi.desktop
@@ -1205,6 +1222,7 @@ byedpi-gtk source=reverse-dns desktop=io.github.duckesteles.byedpigtk.desktop cl
 bymr-desktop-launcher defined=bymr-launcher desktop=bymr-desktop-launcher-AM.desktop
 bytebox defined=ByteBox desktop=bytebox.desktop
 bytepad defined=bytepad desktop=bytepad.desktop
+bytescape defined=bytescape desktop=bytescape-AM.desktop
 bytespeichertrayicon source=binary desktop=bytespeichertrayicon-AM.desktop class=bytespeichertrayicon
 bytetable defined=bytetable desktop=bytetable-AM.desktop
 bytune defined=bytune desktop=bytune.desktop
@@ -1214,6 +1232,7 @@ c-ssh defined=C-SSH desktop=c-ssh-AM.desktop
 c64kernalgenesis source=binary desktop=c64kernalgenesis-AM.desktop class=c64kernalgenesis
 cabal-desktop defined=Cabal desktop=cabal-desktop.desktop
 cabin defined=Cabin desktop=cabin.desktop
+cable-planner defined=LZ Cable Planner desktop=lz-cable-planner.desktop
 cables-gl defined=cables desktop=cables.desktop
 cachemire defined=cachemire desktop=cachemire.desktop
 cacher defined=Cacher desktop=cacher.desktop
@@ -1286,6 +1305,7 @@ caprock defined=caprock-app desktop=Caprock.desktop
 capsulecraft defined=capsuleos-native desktop=capsulecraft.desktop
 captae defined=captae-desktop desktop=captae-AM.desktop
 captainfm defined=captainfm desktop=captainfm-AM.desktop
+captainrecomp source=binary desktop=captainrecomp-AM.desktop class=captainrecomp
 captivela-office defined=captivela-office desktop=captivela-office.desktop
 captureplayer defined=CapturePlayer desktop=captureplayer.desktop
 capubridge defined=app desktop=capubridge-AM.desktop
@@ -1864,6 +1884,7 @@ convertcad source=binary desktop=convertcad-AM.desktop class=convertcad
 converter432hz defined=Converter432Hz desktop=converter432hz.desktop
 converternow source=reverse-dns desktop=io.github.ferraridamiano.ConverterNOW.desktop class=io.github.ferraridamiano.ConverterNOW
 convertidor source=binary desktop=Convertidor.desktop class=convertidor
+convertthespireflutter defined=io.github.Lukas_Bohez.ConvertTheSpireFlutter desktop=io.github.Lukas_Bohez.ConvertTheSpireFlutter.desktop
 convex-panel defined=convex-panel desktop=convex-panel-AM.desktop
 convt source=binary desktop=convt-AM.desktop class=convt
 conxol defined=conxol desktop=conxol-AM.desktop
@@ -1923,6 +1944,7 @@ coursive defined=io.github.walkerkiller.coursive desktop=io.github.walkerkiller.
 cove-nexus defined=Cove Nexus desktop=cove-nexus.desktop
 cove-universal-converter source=binary desktop=cove-universal-converter.desktop class=cove-universal-converter
 coven-cave defined=app desktop=coven-cave-AM.desktop
+cowbot defined=cowbot-desktop desktop=cowbot-AM.desktop
 cowitness source=binary desktop=- class=cowitness
 cowork-z defined=cowork-z desktop=cowork-z-AM.desktop
 coxswain defined=coxswain-gui desktop=coxswain-AM.desktop
@@ -2036,6 +2058,7 @@ cumora defined=Cumora desktop=cumora.desktop
 cura source=binary desktop=cura-AM.desktop class=cura
 cura-beta source=binary desktop=cura-beta-AM.desktop class=cura-beta
 curcuma source=binary desktop=curcuma.desktop class=curcuma
+curio defined=curio desktop=curio-AM.desktop
 curlie source=binary desktop=- class=curlie
 curlit defined=CurlIt desktop=curlit.desktop
 curseforge defined=CurseForge desktop=curseforge.desktop
@@ -2089,6 +2112,7 @@ dabstar source=reverse-dns desktop=io.github.tomneda.DABstar.desktop class=io.gi
 daex defined=ade-desktop desktop=ade-desktop.desktop
 daggerfall-js defined=Daggerfall Online desktop=daggerfall-js-app.desktop
 daggerfall-unity defined=DaggerfallUnity.x86_64 desktop=daggerfall-unity-AM.desktop
+dagu defined=dagu-desktop desktop=Dagu Desktop.desktop
 daisy source=binary desktop=daisy-AM.desktop class=daisy
 daisypatcher defined=Daisypatcher desktop=daisypatcher.desktop
 dala defined=Dala desktop=dala-desktop.desktop
@@ -2161,6 +2185,7 @@ dbv-md-reader defined=dbv-md-reader desktop=dbv-md-reader-AM.desktop
 dbv-typst-editor source=binary desktop=- class=dbv-typst-editor
 dcat source=binary desktop=dcat-handler-AM.desktop class=dcat
 dcf77-soundwave defined=DCF77Soundwave desktop=dcf77soundwave.desktop
+dd2recomp source=binary desktop=dd2recomp.desktop class=dd2recomp
 ddev-manager defined=ddev-manager desktop=ddev-manager-AM.desktop
 ddt4all source=binary desktop=- class=ddt4all
 de-koi defined=de-koi desktop=de-koi-AM.desktop
@@ -2393,6 +2418,7 @@ dockev defined=dockev desktop=dockev-AM.desktop
 docking source=reverse-dns desktop=org.docking.Docking.desktop class=org.docking.Docking
 dockstation defined=DockStation desktop=dockstation.desktop
 dockterm defined=DockTerm desktop=dockterm.desktop
+docpipe defined=docpipe desktop=docpipe-AM.desktop
 docs-for-dev defined=codex-chat desktop=docs-for-dev-AM.desktop
 docsie-screen-recorder defined=Docsie Screen Recorder desktop=docsie-screen-recorder.desktop
 document-ai-assistant defined=AI公文智能优化助手 desktop=ai-document-assistant.desktop
@@ -2418,6 +2444,7 @@ domolens defined=domolens desktop=domolens-AM.desktop
 domonote source=binary desktop=- class=domonote
 domterm source=binary desktop=domterm.desktop class=domterm
 donkeykong64recomp defined=DK64Recompiled desktop=donkeykong64recomp-AM.desktop
+dontbemichael defined=Don't Be Michael desktop=dontbemichael.desktop
 donutbrowser defined=donutbrowser desktop=donutbrowser-AM.desktop
 dooit source=binary desktop=- class=dooit
 doom-ascii source=reverse-dns desktop=io.github.wojciech_graj.doom_ascii.desktop class=io.github.wojciech_graj.doom_ascii
@@ -2456,6 +2483,7 @@ downkyicore source=binary desktop=downkyicore-AM.desktop class=downkyicore
 downline source=binary desktop=downline.desktop class=downline
 downvid defined=DownVid desktop=downvid.desktop
 dox defined=Dox desktop=dox.desktop
+dozer defined=dozer desktop=dozer-AM.desktop
 dozerencore source=binary desktop=dozerencore.desktop class=dozerencore
 dpanahub-rdm defined=Dpana Hub – ROM Download Manager desktop=dpanahub-rdm.desktop
 dpcc-harness defined=PccAgent desktop=pcc-agent.desktop
@@ -2477,6 +2505,7 @@ drally defined=drally_linux desktop=drally-AM.desktop
 dram defined=DRAM desktop=dram-desktop.desktop
 draw source=binary desktop=- class=draw
 draw.io defined=draw-io desktop=drawio.desktop
+drawcraft defined=drawcraft desktop=drawcraft.desktop
 drawish source=binary desktop=drawish-AM.desktop class=drawish
 drawpile source=reverse-dns desktop=net.drawpile.drawpile.desktop class=net.drawpile.drawpile
 drawx defined=drawx desktop=drawx-AM.desktop
@@ -2509,6 +2538,7 @@ dropbox source=binary desktop=dropbox.desktop class=dropbox
 dropbridge source=binary desktop=dropbridge-AM.desktop class=dropbridge
 dropocalypse defined=dropocalypse desktop=dropocalypse-AM.desktop
 droppoint defined=DropPoint desktop=droppoint.desktop
+dropquest defined=DropQuest desktop=guia-poe2-mano-imp.desktop
 dropshrink defined=dropshrink desktop=dropshrink-AM.desktop
 dropy defined=dropy desktop=dropy-AM.desktop
 drover source=binary desktop=drover-AM.desktop class=drover
@@ -2757,6 +2787,7 @@ emudeck defined=EmuDeck desktop=emudeck.desktop
 emulebb-rust source=binary desktop=emulebb-rust-AM.desktop class=emulebb-rust
 emulsion defined=Emulsion desktop=emulsion.desktop
 emuze defined=emuze desktop=emuze.desktop
+emwaver defined=EMWaver desktop=emwaver-desktop.desktop
 en-croissant defined=en-croissant desktop=en-croissant-AM.desktop
 enchantedarmsrecomp source=binary desktop=enchantedarmsrecomp-AM.desktop class=enchantedarmsrecomp
 enclose defined=enclose desktop=enclose.desktop
@@ -2924,6 +2955,7 @@ faber defined=faber desktop=faber-AM.desktop
 fabother-world defined=fabother-world desktop=fabother-world-AM.desktop
 face-crop-studio defined=fcs-qt desktop=face-crop-studio-AM.desktop
 facenox defined=Facenox desktop=facenox.desktop
+faceship source=binary desktop=faceship-AM.desktop class=faceship
 factorai defined=factorai desktop=factorai-AM.desktop
 factoruide defined=factoruide-app desktop=factoruide-AM.desktop
 factwallet defined=electrum desktop=factwallet.desktop
@@ -2977,3 +3009,971 @@ fd source=binary desktop=- class=fd
 fd2-re source=binary desktop=fd2-re-AM.desktop class=fd2-re
 fdm defined=fdm desktop=freedownloadmanager.desktop
 fdroidcl source=binary desktop=- class=fdroidcl
+fe-awakening-recomp source=binary desktop=fe-awakening-recomp-AM.desktop class=fe-awakening-recomp
+featherengine defined=app desktop=featherengine-AM.desktop
+feathermail defined=app.feathermail.FeatherMail desktop=feathermail-AM.desktop
+feathermd defined=feathermd desktop=feathermd-AM.desktop
+featherpad defined=featherpad desktop=featherpad-AM.desktop
+featherplay defined=dev.candygoogy.featherplay desktop=dev.candygoogy.featherplay.desktop
+featherwallet defined=feather desktop=featherwallet-AM.desktop
+fedistar defined=fedistar desktop=fedistar-AM.desktop
+feebas defined=feebas-desktop-app desktop=feebas-desktop-app.desktop
+feedflow defined=com-prof18-feedflow-desktop-MainKt desktop=com.prof18.feedflow.desktop
+feedforge defined=FeedForge desktop=FeedForge.desktop
+feedseries defined=FeedSeries desktop=feedseries.desktop
+feetech-servo-tool source=binary desktop=feetech-servo-tool-AM.desktop class=feetech-servo-tool
+fefw defined=eden desktop=fefw-AM.desktop
+fefw-ps5-recomp source=binary desktop=fefw-ps5-recomp-AM.desktop class=fefw-ps5-recomp
+feilv source=binary desktop=feilv.desktop class=feilv
+feishin defined=Feishin desktop=feishin.desktop
+feishu-cursor-bridge defined=Cursor Claw desktop=cursor-claw.desktop
+ferdium defined=ferdium desktop=ferdium.desktop
+ferestre source=reverse-dns desktop=io.github.icex.ferestre.desktop class=io.github.icex.ferestre
+fern defined=fern-tasks desktop=fern-tasks.desktop
+ferret defined=io.sofluffy.ferret desktop=io.sofluffy.ferret.desktop
+ferricone defined=io.github.nobledoodle.ferricone desktop=io.github.nobledoodle.ferricone.desktop
+ferrisscope defined=ferrisscope desktop=ferrisscope-AM.desktop
+ferrite-console defined=ferrite-console-app desktop=ferrite-console-AM.desktop
+ferriteweazle defined=io.github.hobbo91.ferriteweazle desktop=ferriteweazle-AM.desktop
+ferrix source=binary desktop=ferrix-AM.desktop class=ferrix
+ferrocad source=binary desktop=ferrocad.desktop class=ferrocad
+ferrodock defined=ferrodock desktop=ferrodock.desktop
+ferrotag defined=ferrotag desktop=ferrotag-AM.desktop
+ferrumkix defined=FerrumKix desktop=io.github.Bitpainter75.FerrumKix.desktop
+ferrumpix defined=FerrumPix desktop=io.github.Bitpainter75.FerrumPix.desktop
+ferryx defined=ferryx desktop=ferryx-AM.desktop
+ferx defined=ferx desktop=ferx-AM.desktop
+fetch-github-hosts defined=fetch-github-hosts desktop=fetch-github-hosts-AM.desktop
+fetchit source=binary desktop=- class=fetchit
+ff-password-exporter defined=FF Password Exporter desktop=ff-password-exporter.desktop
+ffcceot-recomp source=binary desktop=ffcceot-recomp-AM.desktop class=ffcceot-recomp
+ffchan defined=ffchan desktop=ffchan-AM.desktop
+ffdec source=binary desktop=ffdec-AM.desktop class=ffdec
+ffdec-nightly source=binary desktop=ffdec-nightly-AM.desktop class=ffdec-nightly
+fflogs-uploader defined=FF Logs Uploader desktop=FF Logs Uploader.desktop
+ffmpeg defined=ffmpeg desktop=ffmpeg-AM.desktop
+ffmpegnodes defined=ffmpegnodes desktop=ffmpegnodes-AM.desktop
+ffsend source=binary desktop=- class=ffsend
+ffta-recomp defined=FFTARecomp desktop=ffta-recomp.desktop
+ffui defined=ffui desktop=ffui-AM.desktop
+ffxiv-best-craft defined=BestCraft desktop=ffxiv-best-craft-AM.desktop
+ffxiv-timeline-app defined=ffxiv-timeline-app desktop=ffxiv-timeline-app-AM.desktop
+fh2mp defined=encore desktop=encore.desktop
+fh6-tel defined=fh6-tel desktop=fh6-tel-AM.desktop
+fheroes2-save-editor source=binary desktop=fheroes2-save-editor-AM.desktop class=fheroes2-save-editor
+fiamy source=binary desktop=fiamy.desktop class=fiamy
+fiber-desktop defined=fiber-desktop desktop=fiber-desktop-AM.desktop
+fiber-studio defined=fiber-studio desktop=fiber-studio-AM.desktop
+fiberpath defined=fiberpath_gui desktop=fiberpath-AM.desktop
+ficc source=binary desktop=ficc-AM.desktop class=ficc
+ficus defined=ficus desktop=ficus.desktop
+fiddler-everywhere defined=com.progress-telerik.fiddler desktop=fiddler-everywhere.desktop
+fidget defined=fidget desktop=fidget-AM.desktop
+fidias-database-migration-app source=binary desktop=fidias-database-migration-app-AM.desktop class=fidias-database-migration-app
+field-notes defined=field_notes desktop=field-notes-AM.desktop
+fieldcraft defined=io.github.tangencylabs.fieldcraft desktop=io.github.tangencylabs.fieldcraft.desktop
+fifo defined=Fifo desktop=fifo.desktop
+figcraft defined=ai.storyteller.figcraft.nightly-v1 desktop=ai.storyteller.figcraft.nightly-v1.desktop
+figma-linux defined=figma-linux desktop=figma-linux.desktop
+figma-linux-next defined=figma-linux-next desktop=figma-linux-next.desktop
+figmaboy defined=figmaboy desktop=figmaboy-AM.desktop
+figsmith defined=figsmith-desktop desktop=figsmith-AM.desktop
+filament-calibration-wizard defined=PerfectFit desktop=filament-calibration-wizard-AM.desktop
+filament-db defined=Filament DB desktop=filament-db.desktop
+fildos defined=FilDOS desktop=fildos-app.desktop
+file-commander source=binary desktop=file-commander-AM.desktop class=file-commander
+file-converter source=binary desktop=file-converter.desktop class=file-converter
+file-explorer defined=dev.fileexplorer desktop=file-explorer-AM.desktop
+file-lens defined=File Lens desktop=filelens.desktop
+file-roller source=reverse-dns desktop=org.gnome.FileRoller.desktop class=org.gnome.FileRoller
+file-to-c source=binary desktop=file-to-c.desktop class=file-to-c
+fileapex defined=FileApex desktop=fileapex.desktop
+filebrowser source=binary desktop=filebrowser-AM.desktop class=filebrowser
+filebrowser-quantum source=binary desktop=filebrowser-quantum-AM.desktop class=filebrowser-quantum
+filegram defined=filegram desktop=filegram-AM.desktop
+filelight defined=filelight desktop=filelight-AM.desktop
+fileman source=binary desktop=- class=fileman
+filen defined=Filen desktop=Filen.desktop
+filen-cli source=binary desktop=- class=filen-cli
+filepad source=binary desktop=filepad.desktop class=filepad
+fileterm defined=fileterm desktop=fileterm-AM.desktop
+filex defined=filex desktop=filex-app.desktop
+filezilla source=binary desktop=filezilla.desktop class=filezilla
+film-render-topview defined=nitemovie desktop=film-render-topview-AM.desktop
+filmcraft defined=ai.storyteller.filmcraft.nightly-v1 desktop=ai.storyteller.filmcraft.nightly-v1.desktop
+filmulator-gui source=binary desktop=filmulator-gui-AM.desktop class=filmulator-gui
+finceptterminal source=binary desktop=finceptterminal-AM.desktop class=finceptterminal
+finch defined=Finch desktop=Finch.desktop
+findx defined=findx2-gui desktop=findx-AM.desktop
+fingerprint-chromium source=binary desktop=fingerprint-chromium-AM.desktop class=fingerprint-chromium
+fingrom source=reverse-dns desktop=com.tercad.fingrom.desktop class=com.tercad.fingrom
+fini defined=fini-app desktop=fini-AM.desktop
+firealpaca source=binary desktop=firealpaca-AM.desktop class=firealpaca
+firecamp defined=Firecamp desktop=Firecamp.desktop
+firecraft source=binary desktop=firecraft.desktop class=firecraft
+firedocs defined=FireDocs desktop=firedocs.desktop
+firedragon defined=org.garudalinux.firedragon-catppuccin desktop=org.garudalinux.firedragon-catppuccin.desktop
+firefly-desktop defined=Firefly desktop=desktop.desktop
+fireform defined=FireForm desktop=fireform.desktop
+fireform-backend defined=FireForm desktop=fireform.desktop
+firefox source=binary desktop=- class=firefox
+firefox-beta source=binary desktop=- class=firefox-beta
+firefox-devedition source=binary desktop=- class=firefox-devedition
+firefox-esr source=binary desktop=- class=firefox-esr
+firefox-nightly source=binary desktop=- class=firefox-nightly
+firelink defined=firelink desktop=firelink-AM.desktop
+fireminipro source=binary desktop=fireminipro.desktop class=fireminipro
+firestudio defined=Firestudio desktop=firestudio.desktop
+firesync defined=firesync desktop=firesync-AM.desktop
+firetail defined=Firetail desktop=firetail.desktop
+firetv-toolkit defined=Android Toolkit desktop=android-toolkit.desktop
+firevoice defined=firevoice desktop=FireVoice.desktop
+fish source=binary desktop=- class=fish
+fish-fillets-remake source=binary desktop=fish-fillets-remake-handler-AM.desktop class=fish-fillets-remake
+fishbone defined=FishBone desktop=fishbone-desktop-client.desktop
+fishing-funds defined=Fishing Funds desktop=fishing-funds.desktop
+fishman defined=fishman desktop=fishman-AM.desktop
+fishterm defined=fishterm desktop=fishterm.desktop
+fit-dashboard defined=fit-dashboard-core desktop=fit-dashboard-AM.desktop
+fitfileviewer defined=Fit File Viewer desktop=fitfileviewer.desktop
+fitgirl-repacks-downloader defined=fr-downloader desktop=fr-downloader.desktop
+fivedollars defined=five-dollars desktop=fivedollars-AM.desktop
+fixit source=binary desktop=- class=fixit
+fixplay-diagnosetool defined=fixplay-tauri desktop=fixplay-diagnosetool-AM.desktop
+fixyl defined=FIXYL desktop=fixyl.desktop
+fizzy defined=fizzy desktop=fizzy.desktop
+fjord defined=fjord-app desktop=fjord-AM.desktop
+fjordlauncher defined=FjordLauncher desktop=fjordlauncher-AM.desktop
+fkie-multi-agent-suite defined=mas-gui desktop=fkie-multi-agent-suite-AM.desktop
+flac-cast source=binary desktop=flac-cast-AM.desktop class=flac-cast
+flac-verifier defined=flac-verifier-desktop desktop=flac-verifier-AM.desktop
+flaccompagnon defined=flaccompagnon-desktop desktop=flaccompagnon-AM.desktop
+flacidal source=binary desktop=flacidal-AM.desktop class=flacidal
+flacon source=binary desktop=flacon.desktop class=flacon
+fladder source=reverse-dns desktop=nl.jknaapen.fladder.desktop class=nl.jknaapen.fladder
+flameget source=binary desktop=flameget-AM.desktop class=flameget
+flameshot defined=flameshot desktop=org.flameshot.Flameshot.desktop
+flare source=binary desktop=flare.desktop class=flare
+flash-transfer defined=flash-transfer desktop=flash-transfer-AM.desktop
+flashagent source=binary desktop=flashagent.desktop class=flashagent
+flashback defined=Flashback desktop=flashback.desktop
+flashback-raw-editor defined=LoFi Logic desktop=lofilogic.desktop
+flashforgeui-electron defined=FlashForgeUI desktop=FlashForgeUI.desktop
+flashgbx defined=flashgbx desktop=flashgbx.desktop
+flashot defined=flashot desktop=flashot-AM.desktop
+flashpoint source=binary desktop=flashpoint-AM.desktop class=flashpoint
+flashrec defined=com.flashrec.FlashRec desktop=flashrec-AM.desktop
+flashrom defined=flashrom desktop=flashrom-AM.desktop
+flatcam-evo source=binary desktop=flatcam-evo-AM.desktop class=flatcam-evo
+flathub-electron defined=Flathub desktop=flathub.desktop
+flawesome defined=Flawesome desktop=flawesome.desktop
+flaxeoui defined=Flaxeo Image desktop=flaxeo-ui.desktop
+flb defined=FLB Music desktop=flbmusic.desktop
+flclash defined=com.follow.clash desktop=FlClash.desktop
+flecten defined=Flecten desktop=flecten.desktop
+fleet defined=Fleet desktop=fleet.desktop
+fleetify defined=fleetify-app desktop=Fleetify.desktop
+flicky defined=Flicky desktop=flicky.desktop
+flightcore source=binary desktop=flightcore-AM.desktop class=flightcore
+flightdvr-studio defined=FlightDVRStudio desktop=flightdvr-studio.desktop
+flightgear source=binary desktop=flightgear-AM.desktop class=flightgear
+flightgear-airports defined=flightgear-airports desktop=flightgear-airports.desktop
+fliks defined=fliks desktop=fliks.desktop
+flipfile defined=flipfile desktop=flipfile-AM.desktop
+flipflop defined=dev.flipflop.app desktop=dev.flipflop.app.desktop
+flipper-emulator source=binary desktop=flipper-emulator-AM.desktop class=flipper-emulator
+flipperui defined=flipperui desktop=flipperui-AM.desktop
+flippy-qualitative-testbench defined=Flippy Qualitative Testbench desktop=flippy-qualitative-testbench.desktop
+flitdrop defined=Flitdrop desktop=flitdrop.desktop
+floatlyrics defined=floatlyrics desktop=floatlyrics.desktop
+floe defined=Floe desktop=floe.desktop
+floorp defined=floorp desktop=floorp-AM.desktop
+floppa-vpn defined=floppa-client desktop=floppa-vpn-AM.desktop
+floria-browser defined=Floria desktop=floria.desktop
+flota defined=Flota desktop=flota.desktop
+flotilla defined=social.flotilla desktop=social.flotilla.desktop
+flov defined=flov_app desktop=flov-AM.desktop
+flow source=binary desktop=flow-AM.desktop class=flow
+flow-browser defined=Flow desktop=flow-browser.desktop
+flow-desktop defined=flow-desktop-nightly desktop=flow-desktop-AM.desktop
+flow-downloader defined=flow-downloader desktop=flow-downloader-AM.desktop
+flow-navigator defined=flow-navigator desktop=flow-navigator-AM.desktop
+flow-reader defined=flow-reader desktop=flow-reader-AM.desktop
+flow-tracker source=binary desktop=flow-tracker.desktop class=flow-tracker
+flowacross defined=flowacross desktop=flowacross-AM.desktop
+flowie defined=flowie.spokey.cn desktop=flowie.spokey.cn.desktop
+flowinity defined=Flowinity desktop=flowinity.desktop
+flowmap defined=flowmap desktop=flowmap-AM.desktop
+flowpad defined=Flowpad desktop=flowpad.desktop
+flowscale-aios defined=FlowScale AI OS desktop=@flowscaleaios-desktop.desktop
+flowscroll source=binary desktop=flowscroll-AM.desktop class=flowscroll
+flowtake defined=flowtake desktop=flowtake-AM.desktop
+flowvision defined=FlowVision desktop=@flowvisiondesktop.desktop
+flowz defined=flowz desktop=flowz-AM.desktop
+fluautoclicker defined=fluautoclicker desktop=fluautoclicker-AM.desktop
+flucto defined=Flucto desktop=flucto.desktop
+fluent-reader defined=fluent-reader desktop=fluent-reader.desktop
+fluentflame-reader defined=fluentflame-reader desktop=fluentflame-reader.desktop
+fluffychat defined=fluffyChat desktop=fluffychat-AM.desktop
+fluidcad defined=fluidcad-desktop desktop=fluidcad-desktop.desktop
+fluidvoice defined=fluidvoice desktop=fluidvoice-AM.desktop
+flut-renamer source=binary desktop=flut-renamer.desktop class=flut-renamer
+flutter defined=com.invoiceninja.InvoiceNinja desktop=com.invoiceninja.InvoiceNinja.desktop
+flutter-alacritty source=binary desktop=flutter-alacritty-AM.desktop class=flutter-alacritty
+flutter-linglong-store defined=com.dongpl.linglong-store.v2 desktop=flutter-linglong-store-AM.desktop
+flux defined=Flux desktop=flux-desktop.desktop
+flux-hub defined=FLUX Hub desktop=flux-hub.desktop
+fluxcast source=binary desktop=fluxcast-AM.desktop class=fluxcast
+fluxdown defined=com.fluxdown.app desktop=com.fluxdown.app.desktop
+fluxer defined=app.fluxer.FluxerDesktop desktop=app.fluxer.FluxerDesktop.desktop
+fluxora defined=io.fluxora.app desktop=Fluxora.desktop
+fluxtty defined=fluxtty desktop=fluxtty-AM.desktop
+fly-on-the-wall defined=fly-app desktop=fly-on-the-wall-AM.desktop
+flybudget defined=flybudget desktop=flybudget.desktop
+flybywire defined=FlyByWire Installer desktop=fbw-installer.desktop
+flycast defined=flycast desktop=flycast.desktop
+flycast-dojo source=binary desktop=flycast-dojo-AM.desktop class=flycast-dojo
+flyctl source=binary desktop=- class=flyctl
+flying defined=flying-android desktop=flying-AM.desktop
+flyingcarpet defined=FlyingCarpet desktop=flyingcarpet-AM.desktop
+flymd defined=flymd desktop=flymd-AM.desktop
+flynarwhal source=binary desktop=flynarwhal-AM.desktop class=flynarwhal
+flysight-viewer-2 source=binary desktop=flysight-viewer-2-AM.desktop class=flysight-viewer-2
+fm-savelens-24 defined=fm-savelens-24 desktop=fm-savelens-24-AM.desktop
+fm4ever source=binary desktop=fm4ever-AM.desktop class=fm4ever
+fman source=binary desktop=- class=fman
+fmcl source=binary desktop=fmcl.desktop class=fmcl
+fmess defined=fmess desktop=fmess-AM.desktop
+fmradio defined=FMRadio desktop=fmradio.desktop
+fms-file-explorer defined=BioFile Finder desktop=fms-file-explorer-desktop.desktop
+fnordlauncher defined=FnordLauncher desktop=fnordlauncher-AM.desktop
+foampilot defined=FoamPilot desktop=foampilot.desktop
+focalizzare source=binary desktop=focalizzare-AM.desktop class=focalizzare
+focra defined=Focra desktop=focra.desktop
+focus source=binary desktop=- class=focus
+focus-diff defined=focus-diff desktop=focus-diff-AM.desktop
+focus-flow defined=floating-todo desktop=focus-flow-AM.desktop
+focus-island defined=focus-island desktop=focus-island-AM.desktop
+focusatwill defined=focusatwill desktop=focusatwill.desktop
+focuspath defined=FocusPath desktop=focuspath-AM.desktop
+focust defined=focust desktop=focust-AM.desktop
+focustrack source=binary desktop=focustrack.desktop class=focustrack
+focuswriter source=binary desktop=focuswriter.desktop class=focuswriter
+fofa-leak-search defined=fofa-leak-search desktop=fofa-leak-search-AM.desktop
+foghorn defined=foghorn desktop=foghorn.desktop
+folderskin defined=folderskin desktop=folderskin-AM.desktop
+folio defined=com.toolstack.Folio desktop=folio-AM.desktop
+folo defined=Folo desktop=Folo.desktop
+fongmi-player defined=fmplayer desktop=fmplayer.desktop
+fonos defined=fonos-desktop desktop=fonos-AM.desktop
+font-cipher defined=font-cipher desktop=font-cipher.desktop
+font-moeum defined=font-moeum desktop=font-moeum-AM.desktop
+fontbase defined=FontBase desktop=fontbase-app.desktop
+fontforge defined=fontforge desktop=org.fontforge.FontForge.desktop
+fontlet defined=FontLet desktop=fontlet.desktop
+fontmatrix defined=fontmatrix desktop=com.github.fontmatrix.Fontmatrix.desktop
+fontyar defined=fontyar desktop=fontyar-AM.desktop
+foobar2000 source=binary desktop=foobar2000-AM.desktop class=foobar2000
+foobillardpp defined=foobillardplus desktop=foobillardpp-AM.desktop
+foot defined=foot desktop=foot-AM.desktop
+fooyin defined=fooyin desktop=fooyin-AM.desktop
+forcaslicer source=binary desktop=forcaslicer-AM.desktop class=forcaslicer
+forceterm source=binary desktop=- class=forceterm
+forestfire-simulator source=binary desktop=forestfire-simulator-AM.desktop class=forestfire-simulator
+forge defined=forge-desktop desktop=forge-AM.desktop
+forgehub defined=ForgeHub desktop=forgehub-app.desktop
+forgepilot defined=ForgePilot desktop=forgepilot.desktop
+forja defined=Forja desktop=@forjadesktop.desktop
+forkgram source=binary desktop=- class=forkgram
+formal-ai defined=formal-ai Desktop desktop=formal-ai-desktop.desktop
+format-lab defined=com.warlordsoftwares.formatlab desktop=com.warlordsoftwares.formatlab.desktop
+formatusb source=binary desktop=formatusb-AM.desktop class=formatusb
+formdam defined=formdam-desktop desktop=formdam-AM.desktop
+formicand defined=Formicand desktop=formicand.desktop
+formportal defined=formportal desktop=formportal-AM.desktop
+forsion defined=Forsion desktop=forsion-desktop.desktop
+forum-saver defined=tauri-app desktop=forum-saver-AM.desktop
+forumwatch defined=forumwatch desktop=forumwatch.desktop
+fotollection defined=fotollection desktop=fotollection-AM.desktop
+fotufilm-engine source=binary desktop=fotufilm-engine-AM.desktop class=fotufilm-engine
+foundation defined=FOUNDATION desktop=foundation-AM.desktop
+four defined=FOUR desktop=four.desktop
+foveonic defined=app.foveonic.Foveonic desktop=app.foveonic.Foveonic.desktop
+foxfolio source=binary desktop=foxfolio-AM.desktop class=foxfolio
+foxhole defined=foxhole-desktop desktop=foxhole-desktop.desktop
+foxsdr source=binary desktop=foxsdr.desktop class=foxsdr
+fpm source=binary desktop=fpm-AM.desktop class=fpm
+fpv-dvr-cleaner source=binary desktop=fpv-dvr-cleaner-AM.desktop class=fpv-dvr-cleaner
+fpvtheplanet defined=FPVTP desktop=fpvtp.desktop
+fractale source=binary desktop=fractale-AM.desktop class=fractale
+fraidycat defined=Fraidycat desktop=fraidycat.desktop
+fraktal source=binary desktop=fraktal-AM.desktop class=fraktal
+frame source=binary desktop=frame-AM.desktop class=frame
+frame-control defined=frame-control desktop=frame-control.desktop
+frame-eth-dev defined=Frame desktop=frame.desktop
+framedeck defined=FrameDeck desktop=framedeck.desktop
+frameextractor source=binary desktop=frameextractor.desktop class=frameextractor
+frameflow defined=FrameFlow desktop=frameflow.desktop
+framescale defined=framescale desktop=framescale-AM.desktop
+frameshift-command defined=frameshift-command desktop=frameshift-command-AM.desktop
+framework source=binary desktop=framework-AM.desktop class=framework
+frameworkdeck defined=framework-deck desktop=frameworkdeck-AM.desktop
+francetv source=binary desktop=francetv-AM.desktop class=francetv
+frank-mangaplus defined=mangaplus-desktop desktop=frank-mangaplus-AM.desktop
+frank-scanlation defined=scanlation-desktop desktop=frank-scanlation-AM.desktop
+frankmdfast defined=frankmdfast desktop=frankmdfast.desktop
+franksherlock defined=sherlock_app desktop=franksherlock-AM.desktop
+franz defined=Franz desktop=franz.desktop
+frappebooks defined=Frappe Books desktop=frappe-books.desktop
+freac source=binary desktop=freac-AM.desktop class=freac
+free-google-index-checker defined=IndexCheck desktop=indexcheck.desktop
+freebo defined=Freebo desktop=freebo.desktop
+freebox defined=FreeBox desktop=FreeBox.desktop
+freebuddy defined=FreeBuddy desktop=freebuddy.desktop
+freecad defined=FreeCAD desktop=org.freecad.FreeCAD.desktop
+freecad-assembly3 source=binary desktop=freecad-assembly3-AM.desktop class=freecad-assembly3
+freecad-launcher source=binary desktop=freecad-launcher-AM.desktop class=freecad-launcher
+freecad-weekly defined=FreeCAD desktop=org.freecad.FreeCAD.desktop
+freecontrol defined=FreeControl desktop=freecontrol-AM.desktop
+freecontrol2 defined=FreeControl desktop=freecontrol2-AM.desktop
+freecoredata source=binary desktop=freecoredata-AM.desktop class=freecoredata
+freecrawl-seo-tool defined=FreeCrawl SEO Tool desktop=freecrawl-seo.desktop
+freedom-guard defined=Freedom Guard desktop=freedom-guard.desktop
+freedom-loader defined=com.masteracnolo.freedomloader desktop=freedom-loader.desktop
+freedpi defined=freedpi desktop=freedpi-AM.desktop
+freedv-gui source=binary desktop=freedv-gui-AM.desktop class=freedv-gui
+freefall source=binary desktop=freefall.desktop class=freefall
+freefilesync source=binary desktop=- class=freefilesync
+freehand defined=Freehand desktop=freehand-desktop.desktop
+freelasercut defined=FreeLaserCut desktop=freelasercut.desktop
+freelattice defined=FreeLattice desktop=freelattice.desktop
+freelens defined=Freelens desktop=freelens.desktop
+freellm-gateway defined=GoalRoute desktop=goalroute.desktop
+freelook defined=freelook desktop=freelook-AM.desktop
+freely defined=freely desktop=freely-AM.desktop
+freeman source=binary desktop=freeman-AM.desktop class=freeman
+freemkv defined=org.freemkv.FreeMKV desktop=freemkv-AM.desktop
+freeorbit defined=freeorbit-desktop desktop=freeorbit-AM.desktop
+freerouting defined=app-freerouting-Freerouting desktop=freerouting-AM.desktop
+freescp source=binary desktop=freescp-AM.desktop class=freescp
+freeshape defined=FreeShape desktop=freeshape.desktop
+freeshow defined=FreeShow desktop=freeshow.desktop
+freesolid defined=freesolid-desktop desktop=freesolid-AM.desktop
+freessh defined=FreeSSH desktop=freessh.desktop
+freestyle defined=freestyle desktop=freestyle.desktop
+freetexturepacker defined=Free texture packer desktop=FreeTexturePacker.desktop
+freetube defined=FreeTube desktop=freetube.desktop
+freetunnel source=binary desktop=freetunnel-AM.desktop class=freetunnel
+freevideo defined=FreeVideo desktop=org.flashml.FreeVideo.desktop
+freeze source=binary desktop=- class=freeze
+freezer defined=Freezer desktop=freezer.desktop
+freight-fate source=binary desktop=freight-fate-AM.desktop class=freight-fate
+fresh source=binary desktop=fresh.desktop class=fresh
+fresh-mayhem-public defined=fresh-mayhem desktop=fresh-mayhem-public-AM.desktop
+freshfetch source=binary desktop=- class=freshfetch
+fretboard defined=dev.bragefuglseth.Fretboard desktop=fretboard-AM.desktop
+fretwire defined=fretwire-gui desktop=fretwire-AM.desktop
+friction defined=friction desktop=graphics.friction.Friction.desktop
+friday defined=Friday desktop=friday-work.desktop
+friday-code defined=Friday desktop=friday-work.desktop
+friendlyterminal defined=FriendlyTerminal desktop=friendlyterminal.desktop
+frieren-desktop defined=frieren-desktop desktop=frieren-desktop.desktop
+frightworks-no100f defined=FrightWorks desktop=FrightWorks.desktop
+frigoligo source=binary desktop=frigoligo-AM.desktop class=frigoligo
+frink defined=frink desktop=frink.desktop
+friture source=binary desktop=friture.desktop class=friture
+frog-pond-launcher source=binary desktop=frog-pond-launcher-AM.desktop class=frog-pond-launcher
+frogg defined=frogg-next desktop=frogg-AM.desktop
+from-dust-community-patch source=binary desktop=from-dust-community-patch-AM.desktop class=from-dust-community-patch
+fromscratch defined=FromScratch desktop=fromscratch.desktop
+frond source=binary desktop=frond-AM.desktop class=frond
+front-porch-ai source=binary desktop=front-porch-ai-AM.desktop class=front-porch-ai
+frontend defined=tmgr desktop=frontend-AM.desktop
+frontimer defined=frontimer desktop=frontimer.desktop
+frostbyte defined=frostbyte desktop=frostbyte.desktop
+froststrap defined=Froststrap desktop=Froststrap.desktop
+frozen-bubble source=binary desktop=frozen-bubble-AM.desktop class=frozen-bubble
+frpc defined=frpc-desktop desktop=frpc-AM.desktop
+fs-uae defined=fs-uae-launcher desktop=fs-uae-AM.desktop
+fsae-recomp source=binary desktop=fsae-recomp-AM.desktop class=fsae-recomp
+fsm source=binary desktop=fsm-AM.desktop class=fsm
+fspy defined=fSpy desktop=fspy.desktop
+fss-mini-rag source=binary desktop=fss-mini-rag-0-AM.desktop class=fss-mini-rag
+fswlauncher defined=fsw-launcher desktop=fsw-launcher.desktop
+fthr-clips defined=FTHR Clips desktop=fthr-clips.desktop
+ftm defined=ftm-desktop desktop=ftm-desktop.desktop
+ftpeach defined=FTPeach desktop=FTPeach.desktop
+fugue defined=fugue desktop=fugue-AM.desktop
+fulgur defined=Fulgur desktop=fulgur-AM.desktop
+fundacad defined=dev.fundacad.Experimental desktop=fundacad-AM.desktop
+funkin source=binary desktop=funkin-AM.desktop class=funkin
+funkin-legacy source=binary desktop=funkin-legacy-AM.desktop class=funkin-legacy
+funsync-player defined=FunSync Player desktop=funsync-player.desktop
+fuoevolve defined=org-feeluown-mobile-nucleus-NucleusMainKt desktop=fuoevolve.desktop
+furnace source=binary desktop=furnace.desktop class=furnace
+fused-render source=binary desktop=fused-render-AM.desktop class=fused-render
+fuselane defined=fuselane-desktop desktop=Fuselane.desktop
+fuseport source=binary desktop=fuseport-AM.desktop class=fuseport
+fusion defined=com.obsidian-raven.fusion desktop=fusion-AM.desktop
+fusion-ai defined=Fusion AI desktop=fusion-ai.desktop
+futureboard-studio defined=FutureboardNative desktop=futureboard-studio.desktop
+fw-fanctrl-gui defined=fw-fanctrl-gui desktop=fw-fanctrl-gui-AM.desktop
+fwaun-tools source=binary desktop=fwaun-tools-AM.desktop class=fwaun-tools
+fx source=binary desktop=- class=fx
+fxsound-for-linux defined=fxsound-linux desktop=fxsound-for-linux-AM.desktop
+fxxkdjtu defined=fxxkdjtu desktop=fxxkdjtu-AM.desktop
+fyf-photo-culler defined=ui desktop=fyf-photo-culler-AM.desktop
+fyllocode defined=FylloCode desktop=fyllocode.desktop
+fynodoro source=binary desktop=fynodoro-AM.desktop class=fynodoro
+fzerosnesrecomp source=binary desktop=fzerosnesrecomp-AM.desktop class=fzerosnesrecomp
+fzf source=binary desktop=- class=fzf
+fzfr source=binary desktop=fzfr-AM.desktop class=fzfr
+g-helper-linux defined=ghelper desktop=ghelper.desktop
+g-toolbox defined=G-Toolbox desktop=g-toolbox.desktop
+g-v2ray source=binary desktop=g-v2ray-AM.desktop class=g-v2ray
+g0v0 defined=g0v0 desktop=g0v0.desktop
+g9browseragent defined=g9browseragent desktop=g9browseragent.desktop
+ga-manager defined=GA Manager desktop=ga-manager.desktop
+gaiasky source=binary desktop=gaiasky.desktop class=gaiasky
+galculator defined=galculator desktop=galculator-AM.desktop
+gale defined=gale desktop=gale-AM.desktop
+galefling source=binary desktop=galefling.desktop class=galefling
+gall defined=gall desktop=gall-AM.desktop
+gallery-dl source=binary desktop=- class=gallery-dl
+gallery-dl-nightly source=binary desktop=- class=gallery-dl-nightly
+game-cheetah defined=game-cheetah desktop=game-cheetah.desktop
+game-release-tracker defined=game-release-tracker desktop=game-release-tracker.desktop
+gamebasebox defined=gamebasebox desktop=gamebasebox-AM.desktop
+gameconqueror source=binary desktop=gameconqueror-AM.desktop class=gameconqueror
+gameflex defined=gameflex-window desktop=gameflex.desktop
+gameflow-deck source=binary desktop=gameflow-deck-AM.desktop class=gameflow-deck
+gamehub source=binary desktop=gamehub-AM.desktop class=gamehub
+gameimage source=binary desktop=gameimage-AM.desktop class=gameimage
+gameindex defined=gameindex desktop=gameindex.desktop
+gamepad-io defined=gamepad-io desktop=gamepad-io.desktop
+gamepadla-plus source=binary desktop=gamepadla-plus-AM.desktop class=gamepadla-plus
+gamescope defined=gamescope desktop=gamescope-AM.desktop
+gamestringer defined=gamestringer desktop=gamestringer-AM.desktop
+gamevault source=binary desktop=gamevault-AM.desktop class=gamevault
+gamevault-frontend source=binary desktop=gamevault-frontend-AM.desktop class=gamevault-frontend
+gams-studio source=binary desktop=gams-studio-AM.desktop class=gams-studio
+gamut source=binary desktop=gamut-AM.desktop class=gamut
+ganache defined=Ganache desktop=Ganache.desktop
+gantrybar source=binary desktop=gantrybar-AM.desktop class=gantrybar
+ganttproject defined=ganttproject desktop=GanttProject.desktop
+gap-secret-editor defined=GAP Secret Editor desktop=gap-secret-editor.desktop
+gaphor source=binary desktop=gaphor-AM.desktop class=gaphor
+gapless defined=com.github.neithern.g4music desktop=gapless-AM.desktop
+gargoyle-bin source=binary desktop=gargoyle-bin-AM.desktop class=gargoyle-bin
+garimpo defined=garimpo desktop=garimpo-AM.desktop
+garlic-gui source=binary desktop=garlic-gui-AM.desktop class=garlic-gui
+garudust-agent source=binary desktop=garudust-agent-AM.desktop class=garudust-agent
+gather-linux defined=Gather desktop=gather-linux.desktop
+gaucho defined=Gaucho desktop=gaucho.desktop
+gauzzadocs defined=gauzzaDocs desktop=gauzzadocs.desktop
+gazboard defined=gazboard desktop=gazboard.desktop
+gba-emulator defined=argus desktop=argus.desktop
+gba-studio source=binary desktop=gba-studio-AM.desktop class=gba-studio
+gbp source=binary desktop=gbp-AM.desktop class=gbp
+gcap2025 defined=br-gov-serpro-gcap-app-PGDGCAP desktop=gcap2025-AM.desktop
+gcap2026 defined=br-gov-serpro-gcap-app-PGDGCAP desktop=gcap2026-AM.desktop
+gcstar defined=gcstar desktop=gcstar-AM.desktop
+gde-groningen defined=gde-groningen desktop=gde-groningen.desktop
+gdesktopsuite defined=G Desktop Suite desktop=gdesktopsuite.desktop
+gdevelop defined=GDevelop 5 desktop=gdevelop.desktop
+gdlauncher defined=GDLauncher desktop=gdlauncher.desktop
+gdm-settings defined=io.github.realmazharhussain.GdmSettings desktop=io.github.realmazharhussain.GdmSettings.desktop
+geany source=binary desktop=geany.desktop class=geany
+gearboy defined=gearboy desktop=gearboy-AM.desktop
+gearcoleco defined=gearcoleco desktop=gearcoleco-AM.desktop
+geargrafx defined=geargrafx desktop=geargrafx-AM.desktop
+gearlever defined=it.mijorus.gearlever desktop=gearlever-AM.desktop
+gearlynx defined=gearlynx desktop=gearlynx-AM.desktop
+gearsystem defined=gearsystem desktop=gearsystem-AM.desktop
+geckit defined=GeckIt desktop=geckit.desktop
+gede source=binary desktop=gede.desktop class=gede
+gedit source=reverse-dns desktop=org.gnome.gedit.desktop class=org.gnome.gedit
+geekdown defined=GeekDown desktop=geekdown.desktop
+geekezbrowser defined=GeekEZ Browser desktop=geekez-browser.desktop
+geekfit defined=geekfit desktop=geekfit-AM.desktop
+geeqie defined=geeqie desktop=geeqie-AM.desktop
+geetree defined=app.geetree.GeeTree desktop=geetree-AM.desktop
+geforce-eternity defined=GeForce Eternity desktop=geforce-eternity.desktop
+geforce-infinity defined=GeForceInfinity desktop=geforce-infinity.desktop
+geforcenow-electron defined=geforce now desktop=com.github.hmlendea.geforcenow-electron.desktop
+geist source=binary desktop=geist-AM.desktop class=geist
+gekkoaot source=binary desktop=gekkoaot-AM.desktop class=gekkoaot
+gem defined=gem desktop=gem-AM.desktop
+gemalaya source=binary desktop=gemalaya-AM.desktop class=gemalaya
+gemget source=binary desktop=- class=gemget
+gemini-cli-desktop defined=gemini-cli-desktop desktop=gemini-cli-desktop-AM.desktop
+gemini-desktop defined=Gemini Desktop desktop=gemini-desktop.desktop
+gemrb source=binary desktop=gemrb-AM.desktop class=gemrb
+gemtype defined=GemType desktop=gemtype-desktop.desktop
+gen1recomp defined=love desktop=gen1recomp.desktop
+genact source=binary desktop=- class=genact
+genaicode defined=genaicode-desktop desktop=Genaicode.desktop
+genericagent-harness defined=ga-harness-desktop desktop=ga-harness-desktop.desktop
+genesis source=binary desktop=genesis-AM.desktop class=genesis
+genesis-grid defined=genesis-grid desktop=genesis-grid-AM.desktop
+genieengine defined=GenieEngine desktop=genieengine.desktop
+geniuz defined=geniuz-dashboard desktop=geniuz-AM.desktop
+genoffice defined=genoffice desktop=genoffice.desktop
+genovalauncher defined=GenovaLauncherMCPE desktop=genovalauncher.desktop
+gentactix-dsh defined=gentactix-dsh desktop=gentactix-dsh.desktop
+gents defined=gents-desktop-tauri desktop=gents-AM.desktop
+geny defined=geny-connector desktop=geny-connector.desktop
+genyconnect defined=GenyConnect desktop=genyconnect-AM.desktop
+geofs defined=GeoFS desktop=geofsapp.desktop
+geolibre defined=geolibre-desktop desktop=geolibre-AM.desktop
+geometrize source=binary desktop=geometrize.desktop class=geometrize
+geometry-wars-retro-evolved-2 defined=io.github.saulob.geometry-wars-retro-evolved-2 desktop=io.github.saulob.geometry-wars-retro-evolved-2.desktop
+geordi defined=Geordi desktop=geordi.desktop
+georgian-for-garmin defined=georgian-for-garmin-app desktop=georgian-for-garmin-AM.desktop
+geoshield defined=geoshield desktop=geoshield-AM.desktop
+gerbil defined=Gerbil desktop=gerbil.desktop
+gerbv source=binary desktop=gerbv.desktop class=gerbv
+gert source=binary desktop=- class=gert
+gespan defined=dev.gespan.native desktop=dev.gespan.native.desktop
+gestioncalificacionesaules source=binary desktop=gestioncalificacionesaules-AM.desktop class=gestioncalificacionesaules
+gesture-based-drone-control defined=GestureBasedDroneControl desktop=gesture-based-drone-control.desktop
+get-it defined=Get It desktop=get-it.desktop
+get-sidequest defined=sidequest desktop=get-sidequest-AM.desktop
+getjmanga source=binary desktop=- class=getjmanga
+getman source=binary desktop=getman.desktop class=getman
+getssh defined=GETSSH desktop=getssh.desktop
+getthermal source=binary desktop=getthermal-AM.desktop class=getthermal
+gextractwinicons source=binary desktop=gextractwinicons-AM.desktop class=gextractwinicons
+gg defined=gg desktop=gg-AM.desktop
+gggateway-jiqi defined=GGGateway_JiQi desktop=gggateway-jiqi.desktop
+ggpk-explorer source=binary desktop=ggpk-explorer-AM.desktop class=ggpk-explorer
+gh source=binary desktop=- class=gh
+gh-eco source=binary desktop=- class=gh-eco
+gharmonize defined=gharmonize desktop=gharmonize.desktop
+ghdl source=binary desktop=- class=ghdl
+ghidra source=binary desktop=ghidra-AM.desktop class=ghidra
+ghost defined=ghost desktop=ghost-AM.desktop
+ghost-job defined=ghost-job desktop=ghost-job-AM.desktop
+ghostex defined=ghostex desktop=ghostex.desktop
+ghostlane source=binary desktop=ghostlane-AM.desktop class=ghostlane
+ghostline defined=ghostline desktop=ghostline.desktop
+ghostscript defined=gs desktop=ghostscript-AM.desktop
+ghostship defined=Ghostship desktop=ghostship-AM.desktop
+ghostsquad-recomp source=binary desktop=ghostsquad-recomp-AM.desktop class=ghostsquad-recomp
+ghostty defined=com.mitchellh.ghostty desktop=ghostty-AM.desktop
+ghostty-glfw defined=com.mitchellh.ghostty desktop=ghostty-glfw-AM.desktop
+ghostty-glfw-nightly defined=com.mitchellh.ghostty desktop=ghostty-glfw-nightly-AM.desktop
+ghostty-nightly defined=com.mitchellh.ghostty desktop=ghostty-nightly-AM.desktop
+ghosxy defined=Ghosxy desktop=ghosxy.desktop
+ghrel source=binary desktop=- class=ghrel
+giada source=binary desktop=giada.desktop class=giada
+gianoreader source=binary desktop=- class=gianoreader
+giantsrecomp source=binary desktop=giantsrecomp-AM.desktop class=giantsrecomp
+gibs source=binary desktop=gibs.desktop class=gibs
+gickup source=binary desktop=- class=gickup
+gifbar defined=gifbar desktop=gifbar-AM.desktop
+gifcurry source=binary desktop=gifcurry-AM.desktop class=gifcurry
+gifengine defined=gifengine desktop=gifengine.desktop
+gigamail defined=gigamail desktop=gigamail.desktop
+gigchain-keys defined=GigChainKeys desktop=gigchain-keys-AM.desktop
+gilbertcodex defined=gilbert-codex desktop=gilbertcodex-AM.desktop
+gilbertrift defined=gilbert-rift desktop=Gilbert Rift.desktop
+giligili defined=giligili desktop=giligili-AM.desktop
+gimagereader defined=gimagereader-qt6 desktop=gimagereader-AM.desktop
+gimp defined=org.gimp.GIMP.Stable desktop=gimp-AM.desktop
+gimp-git defined=gimp desktop=gimp.desktop
+gimp-hybrid defined=gimp-2.10 desktop=gimp.desktop
+gingko defined=Gingko desktop=gingko-client.desktop
+girru defined=Girru desktop=Girru.desktop
+git-account-manager source=binary desktop=git-account-manager-AM.desktop class=git-account-manager
+git-ai-studio defined=git-ai-studio desktop=git-ai-studio-AM.desktop
+git-city defined=Git City desktop=git-city.desktop
+git-cliff source=binary desktop=- class=git-cliff
+git-credential-oauth source=binary desktop=- class=git-credential-oauth
+git-good defined=git-good desktop=git-good.desktop
+git-krill defined=git-krill desktop=git-krill-AM.desktop
+git-light defined=git-light desktop=git-light-AM.desktop
+git-side source=binary desktop=- class=git-side
+git-updater defined=git-updater desktop=git-updater.desktop
+gitanimals-on-desk defined=GitAnimals on Desk desktop=gitanimals-on-desk.desktop
+gitbackup defined=GitBackup desktop=gitbackup.desktop
+gitbench defined=DiffDino desktop=DiffDino.desktop
+gitbox defined=GitboxApp desktop=io.github.luispalacios.gitbox.desktop
+gitbutler defined=gitbutler-tauri desktop=GitButler.desktop
+gitcat defined=gitcat desktop=gitcat-AM.desktop
+gitcha source=binary desktop=gitcha-AM.desktop class=gitcha
+gitchef defined=gitchef desktop=gitchef-AM.desktop
+gitcomet defined=gitcomet desktop=gitcomet.desktop
+gitcontext defined=git-context desktop=gitcontext-AM.desktop
+gitcraft defined=gitcraft desktop=gitcraft.desktop
+gitfast source=binary desktop=gitfast.desktop class=gitfast
+gitfourchette source=binary desktop=gitfourchette-AM.desktop class=gitfourchette
+gitgud defined=io.github.zeuros.gitgud desktop=gitgud-AM.desktop
+gitgui defined=gitgui desktop=gitgui.desktop
+githoard defined=GitHoard desktop=githoard.desktop
+github-desktop-plus defined=Desktop Plus desktop=desktop-plus.desktop
+github-mobile-maxxing source=binary desktop=github-mobile-maxxing.desktop class=github-mobile-maxxing
+github-stars-manager defined=GitHub Stars Manager desktop=github-stars-manager.desktop
+githuttbr defined=githuttbr desktop=githuttbr.desktop
+gitify defined=Gitify desktop=gitify.desktop
+gitilla defined=gitilla desktop=gitilla-AM.desktop
+gitjournal source=reverse-dns desktop=io.gitjournal.gitjournal.desktop class=io.gitjournal.gitjournal
+gitkraft defined=io.github.sorinirimies.GitKraft desktop=io.github.sorinirimies.GitKraft.desktop
+gitkraken defined=gitkraken desktop=gitkraken-AM.desktop
+gitlane defined=GitLane desktop=gitlane-AM.desktop
+gitleaks source=binary desktop=- class=gitleaks
+gitlight source=binary desktop=gitlight-AM.desktop class=gitlight
+gitmoire defined=gitmoire desktop=gitmoire.desktop
+gitnado defined=gitnado desktop=gitnado-AM.desktop
+gitpulse defined=gitpulse desktop=gitpulse-AM.desktop
+gitql source=binary desktop=- class=gitql
+gitqlient source=binary desktop=gitqlient.desktop class=gitqlient
+gitr source=binary desktop=gitr-AM.desktop class=gitr
+gitroot defined=gitroot desktop=gitroot-AM.desktop
+gitsight defined=GitSight desktop=gitsight.desktop
+gitstudio defined=GitStudio desktop=gitstudio-desktop.desktop
+gitty defined=gitty desktop=gitty.desktop
+gittyup defined=com.github.Murmele.Gittyup desktop=com.github.Murmele.Gittyup.desktop
+gitui source=binary desktop=- class=gitui
+gitust defined=gitust desktop=gitust.desktop
+gitviber defined=app.gitviber.desktop desktop=gitviber.desktop
+gitwand defined=gitwand-desktop desktop=gitwand-AM.desktop
+giztui source=binary desktop=giztui-AM.desktop class=giztui
+gjoa defined=gjoa desktop=gjoa-AM.desktop
+gl-warp2mp4 source=binary desktop=gl-warp2mp4-AM.desktop class=gl-warp2mp4
+glab source=binary desktop=- class=glab
+glance source=binary desktop=glance.desktop class=glance
+glass-music defined=Glass Music desktop=glass-music.desktop
+glassbox defined=glassbox desktop=glassbox-AM.desktop
+glassdesk source=binary desktop=glassdesk.desktop class=glassdesk
+glassline defined=space.mooncellar.rooftops desktop=space.mooncellar.rooftops.desktop
+glasstube defined=glasstube desktop=glasstube-AM.desktop
+glaxnimate source=binary desktop=glaxnimate.desktop class=glaxnimate
+gleditor source=binary desktop=gleditor-AM.desktop class=gleditor
+glimpse defined=GLIMPSE desktop=glimpse.desktop
+glint defined=glint desktop=glint.desktop
+glissando source=binary desktop=glissando-AM.desktop class=glissando
+glm-prox-monitor defined=glm-overflow desktop=glm-prox-monitor-AM.desktop
+glm-tray defined=glm-tray desktop=glm-tray-AM.desktop
+global-platform-gui-qt source=binary desktop=global-platform-gui-qt-AM.desktop class=global-platform-gui-qt
+globalplatform source=binary desktop=globalplatform-AM.desktop class=globalplatform
+glogger defined=glogger desktop=glogger-AM.desktop
+gloomhavensecretariat defined=gloomhavensecretariat desktop=gloomhavensecretariat.desktop
+glorious-ctl source=binary desktop=glorious-ctl-AM.desktop class=glorious-ctl
+glossa defined=glossa desktop=io.github.bropines.Glossa.desktop
+glossreader defined=glossreader desktop=glossreader-AM.desktop
+glotshot defined=GlotShot desktop=electron_app.desktop
+glover-r source=binary desktop=glover-r-AM.desktop class=glover-r
+glow source=binary desktop=- class=glow
+glowsnap defined=glowsnap desktop=glowsnap.desktop
+gltf-insight source=binary desktop=gltf-insight.desktop class=gltf-insight
+glulxe source=binary desktop=glulxe-AM.desktop class=glulxe
+glypdl source=reverse-dns desktop=io.github.sureshsoudararajan.Glypdl.desktop class=io.github.sureshsoudararajan.Glypdl
+glyph defined=glyph desktop=glyph-AM.desktop
+glyphic defined=glyphic desktop=glyphic-AM.desktop
+glyphr-studio-desktop defined=Glyphr Studio desktop=glyphr-studio-desktop.desktop
+glyphvisualizer source=binary desktop=glyphvisualizer-AM.desktop class=glyphvisualizer
+gm-companion source=binary desktop=gm-companion-AM.desktop class=gm-companion
+gmaps-scraper-studio defined=GMST Scraper desktop=google-maps-scrapper.desktop
+gmark defined=GMark desktop=GMark.desktop
+gmd defined=GMD desktop=gmd-gui.desktop
+gmk87-node defined=GMK87 Configurator desktop=gmk87-hid-uploader.desktop
+gmpublished defined=gmpublished desktop=gmpublished.desktop
+gnarlyr defined=Gnarlyr Companion desktop=gnarlyr-desktop.desktop
+gnatstudio source=binary desktop=gnatstudio.desktop class=gnatstudio
+gncdu source=binary desktop=- class=gncdu
+gnexus defined=gnexus desktop=gnexus-AM.desktop
+gnobbi defined=net.meskatech.gnobbi desktop=net.meskatech.gnobbi.desktop
+gnome-boxes source=reverse-dns desktop=org.gnome.Boxes.desktop class=org.gnome.Boxes
+gnome-calculator defined=org.gnome.Calculator desktop=gnome-calculator-AM.desktop
+gnome-pomodoro source=binary desktop=gnome-pomodoro-AM.desktop class=gnome-pomodoro
+gnome-system-monitor defined=gnome-system-monitor.anylinux desktop=gnome-system-monitor-AM.desktop
+gnome-text-editor defined=org.gnome.TextEditor desktop=gnome-text-editor-AM.desktop
+gnome-theme-manager defined=org.gnome.ThemeManager desktop=org.gnome.ThemeManager.desktop
+gnome-tweaks defined=gnome-tweaks desktop=org.gnome.tweaks.desktop
+gnome-web defined=org.gnome.Epiphany desktop=gnome-web-AM.desktop
+gnu-freedink defined=freedink desktop=gnu-freedink-AM.desktop
+gnu-octave defined=GNU Octave desktop=gnu-octave-AM.desktop
+gnumeric source=reverse-dns desktop=org.gnumeric.gnumeric.desktop class=org.gnumeric.gnumeric
+go-notes defined=go-notes desktop=go-notes.desktop
+go-novel-dl source=binary desktop=go-novel-dl-AM.desktop class=go-novel-dl
+go-pd source=binary desktop=- class=go-pd
+go-pob defined=go-pob desktop=go-pob.desktop
+go-spotify-cli source=binary desktop=- class=go-spotify-cli
+go2tv source=reverse-dns desktop=app.go2tv.go2tv.desktop class=app.go2tv.go2tv
+goanime source=binary desktop=- class=goanime
+gobbonet source=binary desktop=gobbonet.desktop class=gobbonet
+goblintown defined=Goblintown desktop=goblintown.desktop
+gobuster source=binary desktop=- class=gobuster
+god-of-war-sons-of-sparta defined=sons_of_sparta desktop=io.github.saulob.sons_of_sparta_pc.desktop
+godesk defined=GoDesk desktop=GoDesk.desktop
+godmode defined=GodMode desktop=godmode.desktop
+godot defined=Godot desktop=godot-AM.desktop
+godothub defined=Ryko.GodotHub desktop=Ryko.GodotHub.desktop
+godspeed defined=godspeed desktop=godspeed-AM.desktop
+godsvg defined=GodSVG desktop=godsvg-AM.desktop
+godterm source=binary desktop=godterm.desktop class=godterm
+gog-archive-desktop defined=GOG Archive Desktop desktop=gog-archive.desktop
+gog-conjure source=binary desktop=gog-conjure.desktop class=gog-conjure
+goink source=binary desktop=goink.desktop class=goink
+gojq source=binary desktop=- class=gojq
+gokey source=binary desktop=- class=gokey
+goland defined=jetbrains-goland desktop=goland-AM.desktop
+goldenballoon source=binary desktop=goldenballoon-AM.desktop class=goldenballoon
+goldencheetah source=binary desktop=goldencheetah-AM.desktop class=goldencheetah
+goldendict source=reverse-dns desktop=org.goldendict.GoldenDict.desktop class=org.goldendict.GoldenDict
+goldendict-ng defined=GoldenDict-ng desktop=goldendict-ng-AM.desktop
+golem defined=Ryko.GodotHub desktop=Ryko.GodotHub.desktop
+golivebypass defined=com.golivebypass.gui desktop=golive-gui.desktop
+gomokuai defined=gomoku-ai desktop=gomoku-ai.desktop
+gooboxfileshare defined=GooboxFileShare desktop=gooboxfileshare.desktop
+goodboy defined=goodboy-desktop desktop=goodboy-AM.desktop
+goodbuddy defined=GoodBuddy desktop=GoodBuddy.desktop
+goodls source=binary desktop=- class=goodls
+gooey-pi defined=gooeypi desktop=gooeypi.desktop
+goofcord defined=io.github.milkshiift.GoofCord desktop=io.github.milkshiift.GoofCord.desktop
+google-chrome defined=google-chrome desktop=google-chrome-AM.desktop
+google-chrome-beta defined=google-chrome-beta desktop=google-chrome-beta-AM.desktop
+google-chrome-dev defined=google-chrome-unstable desktop=google-chrome-dev-AM.desktop
+google-docs defined=Google Docs desktop=Google-Docs.desktop
+google-map-scraper defined=Map Scraper desktop=map-scraper.desktop
+google-task-tauri source=binary desktop=google-task-tauri-AM.desktop class=google-task-tauri
+google-tasks-desktop defined=google-tasks-desktop desktop=google-tasks-desktop.desktop
+googlephotos-takeoutrestorer source=binary desktop=googlephotos-takeoutrestorer-AM.desktop class=googlephotos-takeoutrestorer
+gooseberry source=binary desktop=- class=gooseberry
+gopass source=binary desktop=- class=gopass
+gopeed source=binary desktop=gopeed.desktop class=gopeed
+gopher64 defined=gopher64 desktop=gopher64-AM.desktop
+gopromax-conversion-tools source=binary desktop=gopromax-conversion-tools-AM.desktop class=gopromax-conversion-tools
+gorilla-wallet defined=gorilla-wallet desktop=gorilla-wallet-AM.desktop
+gorzray source=binary desktop=gorzray-AM.desktop class=gorzray
+gost-shred source=binary desktop=- class=gost-shred
+gostman defined=Gostman desktop=gostman.desktop
+got source=binary desktop=- class=got
+gotimer source=binary desktop=- class=gotimer
+goto source=binary desktop=- class=goto
+govault defined=dev.txchen.govault desktop=dev.txchen.govault.desktop
+goverlay defined=goverlay desktop=goverlay-AM.desktop
+gow-pc-port defined=gow-launcher desktop=gow-pc-port-AM.desktop
+gowc-pc defined=io.github.supermedo.gowc_pc desktop=io.github.supermedo.gowc_pc.desktop
+goxel source=binary desktop=goxel-AM.desktop class=goxel
+gpg-tui source=binary desktop=- class=gpg-tui
+gpgfrontend defined=GpgFrontend desktop=com.bktus.gpgfrontend.desktop
+gping source=binary desktop=- class=gping
+gpodder defined=gpodder desktop=gpodder-AM.desktop
+gpodofus3 defined=gpodofus3 desktop=gpodofus3-AM.desktop
+gpredict source=binary desktop=gpredict-AM.desktop class=gpredict
+gpt-anywhere source=binary desktop=gpt-anywhere.desktop class=gpt-anywhere
+gpt-image-2-skill defined=gpt-image-2-app desktop=gpt-image-2-skill-AM.desktop
+gpt-image-studio defined=gpt-image-studio desktop=gpt-image-studio-AM.desktop
+gptme defined=gptme-tauri desktop=gptme-AM.desktop
+gpu-j defined=GPU-J desktop=gpuj.desktop
+gpu-screen-recorder defined=gpu-screen-recorder-gtk desktop=gpu-screen-recorder-AM.desktop
+gpu-t defined=GPU-T desktop=gpu-t-AM.desktop
+gpui-memory-game source=binary desktop=gpui-memory-game-AM.desktop class=gpui-memory-game
+gpupad source=binary desktop=gpupad-AM.desktop class=gpupad
+gputube defined=gputube desktop=gputube-AM.desktop
+gqrx source=reverse-dns desktop=dk.gqrx.gqrx.desktop class=dk.gqrx.gqrx
+gquick defined=gquick desktop=gquick-AM.desktop
+grabscr source=binary desktop=grabscr-AM.desktop class=grabscr
+gradia defined=be.alexandervanhee.gradia desktop=gradia-AM.desktop
+gram defined=app.liten.Gram desktop=gram-AM.desktop
+grammar-llm defined=GrammarLLM desktop=grammarllm-electron.desktop
+grand-theft-auto-2-recompiled source=binary desktop=grand-theft-auto-2-recompiled-AM.desktop class=grand-theft-auto-2-recompiled
+grandorgue source=binary desktop=grandorgue-AM.desktop class=grandorgue
+grapefruit defined=grapefruit desktop=grapefruit-AM.desktop
+graphest defined=graphest desktop=graphest.desktop
+graphite defined=Graphite desktop=graphite-AM.desktop
+graphprime defined=graph-prime desktop=graphprime-AM.desktop
+graphql-playground defined=GraphQL Playground desktop=graphql-playground-electron.desktop
+graphs defined=se.sjoerd.Graphs desktop=graphs-AM.desktop
+grapi defined=grapi desktop=grapi-AM.desktop
+gratis defined=com.gratis.desktop desktop=com.gratis.desktop
+graveyard-keeper-2-savegame-editor defined=graveyard-keeper-2-savegame-editor desktop=graveyard-keeper-2-savegame-editor-AM.desktop
+graviton defined=Graviton Editor desktop=graviton.desktop
+grayslate defined=Grayslate desktop=grayslate-AM.desktop
+grazysai source=binary desktop=grazysai-AM.desktop class=grazysai
+greenboy source=binary desktop=greenboy-AM.desktop class=greenboy
+greenlight defined=Greenlight desktop=greenlight-desktop.desktop
+greentunnel defined=green-tunnel-desktop desktop=green-tunnel-desktop.desktop
+greybeard defined=Greybeard desktop=greybeard-companion.desktop
+greycard defined=greycard desktop=greycard.desktop
+grid4d defined=grid4d desktop=grid4d.desktop
+gridcast defined=GridCast desktop=gridcast.desktop
+gridcoin-research defined=gridcoinresearch desktop=gridcoinresearch.desktop
+gridcraft defined=ai.storyteller.gridcraft.nightly-v1 desktop=ai.storyteller.gridcraft.nightly-v1.desktop
+gridea defined=Gridea desktop=gridea.desktop
+gridea-pro source=binary desktop=gridea-pro.desktop class=gridea-pro
+gridix source=binary desktop=gridix.desktop class=gridix
+gridline defined=gridline desktop=gridline-AM.desktop
+gridlock defined=gridlock desktop=gridlock.desktop
+gridman defined=Gridman desktop=gridman.desktop
+gridplayer source=reverse-dns desktop=com.vzhd1701.gridplayer.desktop class=com.vzhd1701.gridplayer
+gridsync source=binary desktop=gridsync-AM.desktop class=gridsync
+griffin-hub defined=Griffin Hub desktop=griffinhub.desktop
+grimoire defined=Grimoire desktop=grimoire.desktop
+grimp defined=GRIMP desktop=grimp.desktop
+grinplusplus defined=Grin++ desktop=grinplusplus.desktop
+grip source=binary desktop=- class=grip
+grist-desktop defined=Grist Desktop desktop=grist-desktop.desktop
+grok-app defined=grok-app desktop=grok-app-AM.desktop
+grok-build-desktop defined=Grok Build desktop=grok-build-desktop.desktop
+grok-build-vscode defined=AFK Pilot desktop=grok-build-desktop.desktop
+grok-desktop defined=cliastra desktop=grok-desktop-AM.desktop
+grokked-bot defined=grokked-desktop desktop=grokked-bot-AM.desktop
+groky defined=groky desktop=groky-AM.desktop
+gron source=binary desktop=- class=gron
+gron.awk source=binary desktop=- class=gron.awk
+groot source=binary desktop=groot-AM.desktop class=groot
+grport source=binary desktop=- class=grport
+grubielauncher defined=grubie-launcher desktop=grubie-launcher.desktop
+gruntlauncher defined=GruntLauncher desktop=GruntLauncher.desktop
+gsb-wifi-autologin defined=gsb-wifi-autologin desktop=gsb-wifi-autologin-AM.desktop
+gsequencer source=binary desktop=gsequencer.desktop class=gsequencer
+gshell defined=gShell desktop=gshell.desktop
+gssquared source=binary desktop=gssquared-AM.desktop class=gssquared
+gstack-studio defined=gstack Studio desktop=gstack-studio.desktop
+gsubs defined=gSubs desktop=gsubs.desktop
+gswitch defined=gswitch desktop=gswitch-AM.desktop
+gt-dayn defined=GT-DAYN desktop=gt-dayn.desktop
+gt-muslimapp source=binary desktop=gt-muslimapp-AM.desktop class=gt-muslimapp
+gt-sirm defined=GT-SIRM desktop=gt-sirm.desktop
+gt-stacer defined=gt-stacer desktop=gt-stacer-AM.desktop
+gt7-datalogger source=reverse-dns desktop=io.github.jbhoorasingh.gt7-datalogger.desktop class=io.github.jbhoorasingh.gt7-datalogger
+gta-vcs-recomp defined=VCSLauncher desktop=gta-vcs-launcher.desktop
+gtasa-open-downgrader defined=me.xxanqw.gtasa-open-downgrader desktop=me.xxanqw.gtasa-open-downgrader.desktop
+gthumb defined=gthumb desktop=gthumb-AM.desktop
+gtk-llm-chat defined=org.fuentelibre.gtk_llm_Chat desktop=gtk-llm-chat-AM.desktop
+gtty source=binary desktop=- class=gtty
+guarana defined=guarana desktop=io.github.karimalsalah.guarana.desktop
+guarda defined=Guarda desktop=guarda.desktop
+guesthouse source=reverse-dns desktop=io.github.xnixy.Guesthouse.desktop class=io.github.xnixy.Guesthouse
+guglielmo defined=guglielmo desktop=guglielmo.desktop
+gugufly defined=gugufly desktop=gugufly-AM.desktop
+gui defined=gui desktop=gui.desktop
+guide-studio defined=Guide Studio desktop=guide-studio.desktop
+guidedreel defined=GuidedReel desktop=guidedreel.desktop
+guiscrcpy defined=guiscrcpy desktop=guiscrcpy.desktop
+guitar source=binary desktop=guitar-AM.desktop class=guitar
+guitar-tap source=binary desktop=guitar-tap.desktop class=guitar-tap
+guitarist-tools defined=guitarist-tools-desktop desktop=guitarist-tools-AM.desktop
+guitarlab defined=GuitarLab desktop=guitarlab.desktop
+gulpsuite source=binary desktop=gulpsuite.desktop class=gulpsuite
+gum source=binary desktop=- class=gum
+gumdrop-studio defined=gumdrop-studio desktop=gumdrop-studio-AM.desktop
+gurt defined=gurt desktop=gurt.desktop
+gurushots-auto-vote defined=GuruShotsAutoVote desktop=gurushots-auto-vote.desktop
+gutterberg defined=gutterberg desktop=gutterberg-AM.desktop
+guya defined=guya desktop=guya.desktop
+gvim source=binary desktop=gvim-AM.desktop class=gvim
+gwenview defined=gwenview desktop=gwenview-AM.desktop
+gxc-smart-contract-ide defined=gxc-smart-contract-ide desktop=gxc-smart-contract-ide.desktop
+gyroflow source=binary desktop=xyz.gyroflow.desktop class=gyroflow
+gyshell defined=gyshell desktop=gyshell.desktop
+h-reader source=binary desktop=h-reader-AM.desktop class=h-reader
+ha-desktop-widget defined=com.github.robertg761.hadesktopwidget desktop=com.github.robertg761.hadesktopwidget.desktop
+haarness defined=haarness-desktop desktop=haarness-desktop.desktop
+hackerscad source=reverse-dns desktop=it.andreafontana.hackerscad.gui.desktop class=it.andreafontana.hackerscad.gui
+hackintosh-for-all-computers source=binary desktop=hackintosh-for-all-computers-AM.desktop class=hackintosh-for-all-computers
+hackman3d-control-deck defined=HackMan3D Control Deck desktop=hackman3d-control-deck.desktop
+hacksor defined=hacksor desktop=hacksor-AM.desktop
+hadamard defined=Hadamard Canvas desktop=HadamardCanvas.desktop
+hades-emu source=binary desktop=hades-emu-AM.desktop class=hades-emu
+haejeokrisuai defined=haejeok-risuai desktop=haejeokrisuai-AM.desktop
+hairharpy source=binary desktop=hairharpy-AM.desktop class=hairharpy
+hakimi-agent defined=hakimi-desktop desktop=hakimi-agent-AM.desktop
+hallucinate defined=hallucinate desktop=hallucinate-AM.desktop
+halo-3 defined=halo3 desktop=halo3.desktop
+halo-3-reloaded defined=halo3 desktop=halo3.desktop
+halo2-recomp source=binary desktop=halo2-recomp-AM.desktop class=halo2-recomp
+halorim defined=glowframe-desktop desktop=halorim-AM.desktop
+hammer source=binary desktop=hammer-AM.desktop class=hammer
+han-notes defined=HAN desktop=han-notes-AM.desktop
+hanami source=binary desktop=hanami-AM.desktop class=hanami
+handbrake source=binary desktop=handbrake-AM.desktop class=handbrake
+handlr source=binary desktop=- class=handlr
+handy defined=handy desktop=Handy.desktop
+handy-tool defined=handy desktop=handy-tool-AM.desktop
+hangar source=binary desktop=hangar-AM.desktop class=hangar
+hanko-mail defined=hankomail desktop=hanko-mail-AM.desktop
+hanterill defined=hanterill-desktop desktop=hanterill-AM.desktop
+haos-usb-creator source=binary desktop=haos-usb-creator-AM.desktop class=haos-usb-creator
+hapee defined=Negibox desktop=negibox.desktop
+happy-desktop defined=Happy desktop=happy-desktop-electron.desktop
+happy-friday-lite defined=Happy Friday Lite desktop=happy-friday-lite.desktop
+happyvibe defined=happyvibe desktop=happyvibe.desktop
+haram-music-remover source=binary desktop=haram-music-remover-AM.desktop class=haram-music-remover
+harbor defined=harbor-app desktop=harbor-AM.desktop
+harbor-db defined=dev.harbordb.desktop desktop=dev.harbordb.desktop.desktop
+hard-corps-uprising defined=io.github.saulob.hard-corps-uprising desktop=io.github.saulob.hard-corps-uprising.desktop
+hardwarevisualizer defined=hardware-visualizer desktop=HardwareVisualizer.desktop
+harmonoid defined=harmonoid desktop=harmonoid.desktop
+harmony-music source=binary desktop=harmony-music-AM.desktop class=harmony-music
+harness-kit defined=harness-kit-desktop desktop=harness-kit-AM.desktop
+harness-relay defined=Harness Relay desktop=harness-relay.desktop
+harness-studio defined=harness-studio desktop=harness-studio.desktop
+harnessforge-public defined=HarnessForge desktop=harness-forge.desktop
+harnesst defined=Harnesst desktop=harnesst-desktop.desktop
+harnex defined=Harnex-desktop desktop=harnex-AM.desktop
+harnss defined=Harnss desktop=harnss.desktop
+harubble defined=harubble desktop=harubble-AM.desktop
+haruna defined=haruna desktop=haruna-AM.desktop
+haruspex defined=haruspex desktop=haruspex-AM.desktop
+hascard source=binary desktop=- class=hascard
+hash-gui defined=Hash-GUI desktop=hash-gui.desktop
+hashcat-gui source=binary desktop=hashcat-gui.desktop class=hashcat-gui
+hashcat-reactor defined=Hashcat Reactor desktop=hashcat-reactor.desktop
+hashsum source=binary desktop=hashsum-AM.desktop class=hashsum
+hashverifier source=binary desktop=hashverifier.desktop class=hashverifier
+hastyheroes source=binary desktop=hastyheroes-AM.desktop class=hastyheroes
+hatari defined=hatari desktop=hatari-AM.desktop
+hatch-sh defined=hatch-desktop desktop=hatch-sh-AM.desktop
+hatchzip source=binary desktop=hatchzip-AM.desktop class=hatchzip
+hatearena source=binary desktop=hatearena-AM.desktop class=hatearena
+hatoba defined=Hatoba desktop=hatoba-AM.desktop
+hats defined=HATS desktop=hats.desktop
+haul defined=Haul desktop=io.github.firsttris.haul.desktop
+haven defined=haven-desktop desktop=haven-desktop.desktop
+haven-desktop defined=Haven desktop=haven-desktop.desktop
+haveno-reto defined=Haveno desktop=exchange.haveno.Haveno.desktop
+havne source=binary desktop=havne.desktop class=havne
+hcad defined=hcad desktop=hcad.desktop
+hctl source=binary desktop=- class=hctl
+hd-fpv-video-tool source=binary desktop=hd-fpv-video-tool-AM.desktop class=hd-fpv-video-tool
+hdict source=binary desktop=hdict.desktop class=hdict
+hdlboard defined=HDLBoard desktop=io.github.rlangoy.HDLBoard.desktop
+hdrezka-client defined=HDRezka-Client desktop=hdrezka-client.desktop
+hdrmerge source=binary desktop=hdrmerge-AM.desktop class=hdrmerge
+hdrview defined=HDRView desktop=io.github.wkjarosz.hdrview.desktop
+hdwallet-desktop source=binary desktop=HDWallet.desktop class=HDWallet
+headlamp defined=Headlamp desktop=headlamp.desktop
+headroom defined=headroom desktop=headroom-AM.desktop
+headroom-desktop defined=headroom-desktop desktop=headroom-desktop-AM.desktop
+headset-battery-indicator defined=Headset Battery Indicator desktop=dev.ruflas.headset-battery-indicator.desktop
+headsetcontrol source=binary desktop=headsetcontrol-handler-AM.desktop class=headsetcontrol
+headwater defined=social.pleroma.Headwater desktop=social.pleroma.Headwater.desktop
+health-reminder defined=health-reminder desktop=health-reminder-AM.desktop
+hearthlight defined=Hearthlight desktop=hearthlight.desktop
+heat1d source=binary desktop=heat1d-AM.desktop class=heat1d
+heaviside defined=Heaviside desktop=heaviside.desktop
+hebnix source=binary desktop=hebnix-AM.desktop class=hebnix
+heborisce source=binary desktop=heborisce-AM.desktop class=heborisce
+hecate defined=hecate-app desktop=hecate-AM.desktop
+hedon defined=Hedon desktop=hedon-AM.desktop
+heeler defined=heeler-desktop desktop=heeler-AM.desktop
+heimdall defined=heimdall desktop=heimdall-AM.desktop
+heimer source=binary desktop=heimer.desktop class=heimer
+heinplay source=binary desktop=heinplay-AM.desktop class=heinplay
+heins-true-diyae-pro defined=HeinsTrueDiyaePro desktop=heins-true-diyae-pro.desktop
+heion defined=io.github.Goddv.Heion desktop=io.github.Goddv.Heion.desktop
+helecho defined=Helecho desktop=helecho.desktop
+helicon defined=helicon desktop=helicon-AM.desktop
+helio source=binary desktop=Helio.desktop class=helio
+helion source=binary desktop=helion-AM.desktop class=helion
+helios defined=Helios desktop=helios-desktop.desktop
+helioslauncher defined=Helios Launcher desktop=helioslauncher.desktop
+heliox-os defined=heliox-os desktop=heliox-os-AM.desktop
+helium source=binary desktop=helium.desktop class=helium
+helix source=binary desktop=helix-AM.desktop class=helix
+helixai defined=helix-plateforme desktop=helix-plateforme.desktop
+helixnotes defined=helixnotes desktop=helixnotes-AM.desktop
