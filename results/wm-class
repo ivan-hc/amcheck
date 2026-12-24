@@ -5980,6 +5980,9 @@ mrwriter source=binary desktop=mrwriter-AM.desktop class=mrwriter
 ms-365-electron defined=MS-365-Electron desktop=ms-365-electron.desktop
 msg-reader defined=msg-reader desktop=msg-reader-AM.desktop
 msh3js defined=msh3js_tauri desktop=msh3js-AM.desktop
+msr2ds source=binary desktop=msr2ds-AM.desktop class=msr2ds
+msuscripter defined=MSUScripter desktop=org.mattequalscoder.msuscripter.desktop
+mtarsier defined=mtarsier desktop=mtarsier-AM.desktop
 mtcelledit source=binary desktop=mtcelledit-AM.desktop class=mtcelledit
 mterm defined=mterm desktop=mterm.desktop
 mtgatool-desktop defined=mtgatool-desktop desktop=mtgatool-desktop.desktop
@@ -6957,3 +6960,994 @@ opius-workspace defined=Opius desktop=opius.desktop
 opolyglot source=binary desktop=opolyglot-AM.desktop class=opolyglot
 opossumui defined=OpossumUI desktop=opossum-ui.desktop
 opp defined=opp desktop=opp-AM.desktop
+oppwire defined=oppwire desktop=Oppwire.desktop
+ops-claw defined=Ops Claw desktop=ops-claw.desktop
+opsbatch defined=opsbatch desktop=opsbatch.desktop
+opsdeck defined=opsdeck desktop=opsdeck-AM.desktop
+opsmaxx defined=OpsMaxx desktop=opsmaxx.desktop
+opsnerva defined=opsnerva-desktop desktop=opsnerva-AM.desktop
+opstrellis defined=opstrellis desktop=opstrellis-AM.desktop
+optees source=binary desktop=optees.desktop class=optees
+optiimage defined=org.kde.optiimage desktop=optiimage-AM.desktop
+optimum defined=Optimum.Installer desktop=Optimum.Installer.desktop
+oracle-speakflow defined=Oracle SpeakFlow desktop=oracle-speakflow.desktop
+orbis defined=fleet-watch-desktop desktop=orbis-AM.desktop
+orbis-reframe defined=orbis-reframe desktop=orbis-reframe-AM.desktop
+orbiscreen defined=orbiscreen-gui desktop=com.orbiscreen.host.desktop
+orbit defined=orbit desktop=orbit-AM.desktop
+orbital-x defined=orbital-x desktop=orbital-x-AM.desktop
+orbitals-ps5-port source=binary desktop=orbitals-ps5-port-AM.desktop class=orbitals-ps5-port
+orbitalspcrecomp source=binary desktop=orbitalspcrecomp-AM.desktop class=orbitalspcrecomp
+orbitdeck source=binary desktop=orbitdeck.desktop class=orbitdeck
+orbitps2-manager defined=OrbitPS2Manager desktop=orbitps2-manager.desktop
+orbitscp defined=orbitscp desktop=orbitscp-AM.desktop
+orbitshell source=binary desktop=orbitshell-AM.desktop class=orbitshell
+orbolay source=binary desktop=orbolay-AM.desktop class=orbolay
+orc-torrent defined=ORC TORRENT desktop=orc-desktop.desktop
+orca defined=orca-ide desktop=orca-ide.desktop
+orca-imboss defined=imboss desktop=orca-imboss.desktop
+orca-note defined=orca desktop=orca.desktop
+orca-oss defined=orca-ide desktop=orca-ide.desktop
+orca-q defined=orcaq desktop=orcaq.desktop
+orcaslicer source=binary desktop=orcaslicer-AM.desktop class=orcaslicer
+orcaslicer-devel source=binary desktop=orcaslicer-devel-AM.desktop class=orcaslicer-devel
+orcastudio defined=BambuStudio_OrcaSlicer desktop=com.orcaslicer.OrcaStudio.desktop
+orcha-writer defined=orcha-writer desktop=orcha-writer-AM.desktop
+orchbee defined=Orchbee desktop=orchbee.desktop
+orden defined=orden desktop=orden-AM.desktop
+order1886-pc defined=order-launcher desktop=order1886.desktop
+ordewell defined=Ordewell desktop=ordewell-desktop.desktop
+orfeo defined=Orfeo desktop=orfeo.desktop
+org-mode-zero defined=orgzero desktop=orgzero.desktop
+org2 defined=org2 desktop=ORG2.desktop
+orgamnesia defined=orgamnesia desktop=orgamnesia-AM.desktop
+ori-studio defined=ori-studio desktop=ori-studio-AM.desktop
+oria defined=Oria desktop=oria.desktop
+origamirecomp source=binary desktop=origamirecomp.desktop class=origamirecomp
+origread defined=OrigRead desktop=OrigRead.desktop
+orionlauncher source=binary desktop=orionlauncher-AM.desktop class=orionlauncher
+orisonspace defined=Orison Space desktop=@orisondesktop-shell.desktop
+orkestrai defined=Orkestrai desktop=orkestrai.desktop
+orkige defined=orkige_editor desktop=orkige.desktop
+ormah defined=ormah-desktop desktop=ormah-AM.desktop
+oronbox source=binary desktop=oronbox-AM.desktop class=oronbox
+orra defined=orra desktop=orra-AM.desktop
+orre-launcher defined=colosseum-launcher desktop=colosseum-launcher.desktop
+orrery defined=orrery desktop=orrery-AM.desktop
+orta-recompiled source=binary desktop=orta-recompiled-AM.desktop class=orta-recompiled
+ortu defined=Ortu desktop=ortu-AM.desktop
+oryn defined=Oryn desktop=oryn-AM.desktop
+oryxis defined=oryxis desktop=oryxis-AM.desktop
+os-lab defined=os-lab-app desktop=os-lab-AM.desktop
+osake defined=Osake desktop=Osake.desktop
+osc-dreamchatbox defined=osc-dreamchatbox desktop=osc-dreamchatbox.desktop
+oscar defined=OSCAR desktop=oscar.desktop
+oscleash source=binary desktop=oscleash-AM.desktop class=oscleash
+osecbox defined=OsecBox desktop=osecbox.desktop
+oshot source=binary desktop=oshot-AM.desktop class=oshot
+osrs-tools defined=OSRS Tools desktop=osrs-tools.desktop
+ossgui defined=ossgui desktop=ossgui-AM.desktop
+ossia-score defined=ossia-score desktop=ossia-score.desktop
+ossue defined=ossue desktop=ossue-AM.desktop
+ost defined=ost-desktop desktop=io.github.RandyNorthrup.ost.desktop
+ostara defined=Ostara desktop=@krud-devboost.desktop
+osu defined=osu! desktop=osu!.desktop
+osu-beatmap-seekman defined=osu_beatmap_seekman desktop=osu-beatmap-seekman-AM.desktop
+osu-mania-replay-renderer source=binary desktop=osu-mania-replay-renderer.desktop class=osu-mania-replay-renderer
+osu-radio source=binary desktop=osu-radio.desktop class=osu-radio
+osu-tracker defined=osu-tracker desktop=osu-tracker.desktop
+osu-wave source=reverse-dns desktop=io.github.tohrumeow.osuwave.desktop class=io.github.tohrumeow.osuwave
+osuautodeafen defined=osuautodeafen desktop=osuautodeafen.desktop
+osw defined=com.yinxulai.osw desktop=com.yinxulai.osw.desktop
+otake defined=otake desktop=otake.desktop
+otaku defined=app desktop=otaku-AM.desktop
+otel-desktop-viewer defined=OTel Desktop Viewer desktop=otel-desktop-viewer-app.desktop
+otelview defined=otelview-desktop desktop=otelview-AM.desktop
+otherm-recomp source=binary desktop=otherm-recomp-AM.desktop class=otherm-recomp
+otis defined=ai.triangllabs.otis desktop=ai.triangllabs.otis.desktop
+otklik defined=Otklik desktop=otklik.desktop
+otoclaw defined=otoclaw desktop=otoclaw-AM.desktop
+otools defined=OTools desktop=otools-AM.desktop
+otpal defined=otpal desktop=otpal-AM.desktop
+ots source=binary desktop=- class=ots
+ots-creator source=binary desktop=ots-creator-AM.desktop class=ots-creator
+otterly defined=otterly desktop=otterly-AM.desktop
+otto defined=otto desktop=otto-AM.desktop
+ottomatic source=binary desktop=ottomatic-AM.desktop class=ottomatic
+ottplay-foss defined=ottplay-tauri desktop=ottplay-foss-AM.desktop
+ounce2nx source=binary desktop=ounce2nx-AM.desktop class=ounce2nx
+ourcode defined=OurCode IDE desktop=ourcode-ide.desktop
+ournotes source=binary desktop=ournotes.desktop class=ournotes
+ouroboros defined=Ouroboros desktop=ouroboros.desktop
+ourprompt defined=ourprompt desktop=ourprompt-AM.desktop
+out-loud defined=Out Loud desktop=out-loud.desktop
+outl defined=outl-desktop desktop=outl-AM.desktop
+outline-client defined=Outline desktop=outline-client.desktop
+outline-manager defined=Outline Manager desktop=outline-manager.desktop
+outlo defined=outlo desktop=outlo.desktop
+outlook-for-linux defined=OutlookClient desktop=outlook-for-linux-AM.desktop
+outpost-kaloki-x-recompiled source=binary desktop=outpost-kaloki-x-recompiled-AM.desktop class=outpost-kaloki-x-recompiled
+overbind defined=OverBind desktop=overbind-AM.desktop
+overedv defined=OveredV desktop=OveredV.desktop
+overlayed source=binary desktop=overlayed-AM.desktop class=overlayed
+overleaf-app defined=overleaf desktop=overleaf.desktop
+overseer defined=overseer-app desktop=overseer-AM.desktop
+oversteer defined=oversteer desktop=oversteer-AM.desktop
+overtchat defined=com.overtchat.desktop desktop=com.overtchat.desktop.desktop
+overte source=binary desktop=overte-AM.desktop class=overte
+overtimenhl19 defined=OvertimeNHL19 desktop=overtime-nhl19.desktop
+ovideo source=binary desktop=ovideo.desktop class=ovideo
+ow-bridge defined=OW Bridge desktop=ow-bridge.desktop
+ow-mod-man defined=owmods_gui desktop=ow-mod-man-AM.desktop
+owallet defined=OWallet desktop=owallet.desktop
+ownbase defined=OwnBase desktop=ownbase.desktop
+owncloud defined=owncloud desktop=owncloud.desktop
+owncord defined=owncord-client desktop=owncord-AM.desktop
+ownfolio defined=投资项目记录台 desktop=deal-log.desktop
+ownserver-client-gui source=binary desktop=ownserver-client-gui-AM.desktop class=ownserver-client-gui
+owte defined=owte desktop=owte.desktop
+oxbow defined=oxbow desktop=oxbow-AM.desktop
+oxdesktop source=binary desktop=oxdesktop-AM.desktop class=oxdesktop
+oxen-gui-wallet defined=Oxen Electron Wallet desktop=oxen-electron-wallet.desktop
+oxen-harness defined=oxen-harness-app desktop=oxen-harness-AM.desktop
+oxicord defined=oxicord desktop=oxicord-AM.desktop
+oxide-dock defined=oxidedock desktop=oxide-dock-AM.desktop
+oxidegroundcontrol defined=oxide-gcs desktop=oxidegroundcontrol-AM.desktop
+oxidemerge defined=oxidemerge desktop=oxidemerge.desktop
+oxideterm defined=com.oxideterm.app desktop=com.oxideterm.app.desktop
+oxidom defined=dev.keepinfov.oxidom desktop=oxidom-AM.desktop
+oxigram source=binary desktop=oxigram-AM.desktop class=oxigram
+oxiguitar defined=io.github.mateusrdp.OxiGuitar desktop=io.github.mateusrdp.OxiGuitar.desktop
+oxish-session source=binary desktop=- class=oxish-session
+oxpad defined=rustnotepad desktop=oxpad-AM.desktop
+oxyn defined=oxyn-desktop desktop=oxyn-AM.desktop
+oxytocin defined=Oxytocin desktop=oxytocin.desktop
+ozendb defined=ozendb desktop=ozendb-AM.desktop
+ozgurceizle defined=ozgurceizle desktop=ozgurceizle-AM.desktop
+p-ai source=binary desktop=- class=p-ai
+p2p-chat defined=p2p-chat desktop=p2p-chat.desktop
+p2pcli defined=p2pcli-app desktop=p2pcli-AM.desktop
+p2pderivatives defined=P2PD client desktop=p2pderivatives-client.desktop
+p3x-redis-ui defined=P3X-Redis-UI desktop=p3x-redis-ui.desktop
+pa-website-validator-gui defined=DTD-AppDiValutazione desktop=pa-website-validator-ng-gui.desktop
+pabloagent defined=pablo desktop=pabloagent-AM.desktop
+pace defined=pace desktop=pace.desktop
+packageflow defined=io.packageflow.PackageFlow desktop=io.packageflow.PackageFlow.desktop
+packetsender source=binary desktop=packetsender.desktop class=packetsender
+packsquash source=reverse-dns desktop=com.github.comunidadaylas.packsquash.desktop class=com.github.comunidadaylas.packsquash
+packwright defined=Packwright desktop=packwright.desktop
+pacland-md source=binary desktop=pacland-md-AM.desktop class=pacland-md
+paclear source=binary desktop=- class=paclear
+pacto-app defined=pacto desktop=pacto-app-AM.desktop
+padloc defined=padloc desktop=padloc-AM.desktop
+pagedrop source=reverse-dns desktop=io.github.ParallaX07.PageDrop.desktop class=io.github.ParallaX07.PageDrop
+pageedit source=binary desktop=pageedit-AM.desktop class=pageedit
+pagespace defined=PageSpace desktop=desktop.desktop
+painel-web defined=Painel Web desktop=painel-web.desktop
+paint-linux defined=Paint desktop=paint.desktop
+paint-rs defined=paint-rs desktop=paint-rs.desktop
+paint-software source=binary desktop=paint-software-AM.desktop class=paint-software
+paintdeck defined=anima-app desktop=paintdeck-AM.desktop
+paintfe defined=PaintFE desktop=paintfe-AM.desktop
+pairlet defined=CC Pocket desktop=cc-pocket.desktop
+pairux-com defined=PairUX desktop=pairux.desktop
+paket source=binary desktop=- class=paket
+pakfu defined=PakFu desktop=io.github.themuffinator.PakFu.desktop
+pakkudesktop defined=teksturepako-PakkuDesktop desktop=pakku-desktop.desktop
+pal defined=pal desktop=pal-AM.desktop
+palboxstudio defined=palbox desktop=palboxstudio-AM.desktop
+palemoon defined=Pale moon desktop=palemoon-AM.desktop
+palemoon-legacy defined=Pale moon desktop=palemoon-legacy-AM.desktop
+paletomodkit defined=io.github.the_beper.PaletoModkit desktop=io.github.the_beper.PaletoModkit.desktop
+palot defined=dev.palot.desktop desktop=dev.palot.desktop.desktop
+palworld-server-manager defined=Palworld Server Manager desktop=palworld-server-manager.desktop
+palworldsavetools defined=PalworldSaveTools desktop=PalworldSaveTools.desktop
+pan-agent defined=pan-desktop desktop=pan-agent-AM.desktop
+panbeh-matrix-client defined=panbeh desktop=panbeh.desktop
+panconvert source=binary desktop=panconvert-AM.desktop class=panconvert
+panda-reader defined=panda-reader desktop=panda-reader-AM.desktop
+pandacode defined=pandacode desktop=pandacode-AM.desktop
+pandagamingdesktop defined=panda-gaming-desktop desktop=pandagamingdesktop-AM.desktop
+pandatv defined=Panda desktop=panda-desktop.desktop
+pandia defined=Pandia desktop=pandia-AM.desktop
+pandoc source=binary desktop=- class=pandoc
+pandoc-gui-mk2 defined=pandoc-gui desktop=pandoc-gui-mk2-AM.desktop
+pandorabox defined=PandoraBox desktop=pandorabox.desktop
+pandoralauncher source=binary desktop=pandoralauncher-AM.desktop class=pandoralauncher
+pandoralaunchercrack source=binary desktop=pandoralaunchercrack-AM.desktop class=pandoralaunchercrack
+pandrator source=binary desktop=pandrator-AM.desktop class=pandrator
+pane defined=Pane desktop=pane.desktop
+paneflow defined=paneflow desktop=paneflow-AM.desktop
+paneldeck defined=paneldeck desktop=paneldeck.desktop
+paneless defined=PanelessApp desktop=PanelessApp.desktop
+panes defined=Panes desktop=panes-AM.desktop
+panescale defined=panescale desktop=panescale-AM.desktop
+panini source=binary desktop=panini.desktop class=panini
+pano-scrobbler defined=pano-scrobbler desktop=pano-scrobbler.desktop
+panoply defined=panoply-desktop desktop=panoply.desktop
+panorama-secure-access defined=com.panoramasg.secureaccess desktop=panorama-secure-access.desktop
+panpdf-rs defined=panpdf desktop=panpdf.desktop
+pansy source=binary desktop=pansy-AM.desktop class=pansy
+pantheon defined=pantheon-studio desktop=pantheon-AM.desktop
+panwriter defined=PanWriter desktop=panwriter.desktop
+paper source=binary desktop=paper.desktop class=paper
+paper-cut defined=ttyd-us desktop=io.github.llcoolt.PaperCut.desktop
+paper-design defined=Paper desktop=paper-desktop.desktop
+paperback source=binary desktop=paperback.desktop class=paperback
+paperboat defined=Paperboat desktop=paperboat-AM.desktop
+paperboy defined=io.github.thecalamityjoe87.Paperboy desktop=io.github.thecalamityjoe87.Paperboy.desktop
+papercanvas defined=paper-canvas desktop=paper-canvas.desktop
+papercraft source=binary desktop=papercraft.desktop class=papercraft
+paperduet defined=paperduet desktop=PaperDuet.desktop
+paperflow source=binary desktop=paperflow-AM.desktop class=paperflow
+paperfold defined=paperfold desktop=paperfold-AM.desktop
+papergen source=binary desktop=papergen.desktop class=papergen
+paperlab defined=PaperLab desktop=paperlab-desktop.desktop
+paperlib defined=Paperlib desktop=paperlib.desktop
+paperling defined=paperling desktop=paperling-AM.desktop
+paperman source=binary desktop=paperman-AM.desktop class=paperman
+paperotter defined=tauri-app desktop=paperotter-AM.desktop
+paperpilot defined=desktop desktop=paperpilot-AM.desktop
+paperread defined=PaperRead desktop=paperread-desktop.desktop
+paperreader defined=paperlens desktop=paperlens.desktop
+paperweight defined=email.paperweight desktop=email.paperweight.desktop
+papilot defined=ai.papilot.desktop desktop=ai.papilot.desktop.desktop
+pappustravelplanner defined=dev.calyptra.pappus desktop=dev.calyptra.pappus.desktop
+papr defined=papr-desktop desktop=papr-AM.desktop
+paprika source=binary desktop=- class=paprika
+paprwork defined=Papr Work desktop=paprwork.desktop
+papyrus-desktop defined=Papyrus Desktop desktop=papyrus.desktop
+parabolic defined=org.nickvision.tubeconverter desktop=parabolic-AM.desktop
+parachord defined=parachord-desktop desktop=parachord-desktop.desktop
+paracord defined=com.paracord.desktop desktop=paracord-AM.desktop
+paradev defined=superset desktop=superset.desktop
+paradigm-memory defined=paradigm-memory desktop=paradigm-memory-AM.desktop
+paradox-translation-toolkit defined=Paradox Translation Toolkit desktop=paradox-translation-toolkit.desktop
+parakeet-cpp source=binary desktop=parakeet-cpp-AM.desktop class=parakeet-cpp
+parallax defined=Parallax desktop=parallax.desktop
+parallel-code defined=parallel-code desktop=parallel-code.desktop
+parallelcoin source=binary desktop=parallelcoin-AM.desktop class=parallelcoin
+parameter-manager defined=Parameter Manager desktop=parameter-manager.desktop
+paraviz source=reverse-dns desktop=io.github.dimitritimoz.paraviz.desktop class=io.github.dimitritimoz.paraviz
+parcad defined=parcad-app desktop=parcad-AM.desktop
+parchment source=binary desktop=parchment-AM.desktop class=parchment
+pardus-boot-analyzer source=binary desktop=pardus-boot-analyzer.desktop class=pardus-boot-analyzer
+parity-fether defined=Parity Fether desktop=fether.desktop
+parla defined=Parla desktop=parla-AM.desktop
+parler defined=parler desktop=parler-AM.desktop
+parley defined=io.github.hankanman.Parley desktop=parley-AM.desktop
+parlour defined=parlour desktop=parlour-AM.desktop
+parsec defined=Parsec desktop=parsec.desktop
+parsec-linux source=binary desktop=parsec-linux-AM.desktop class=parsec-linux
+parson defined=com.parsonlabs.parson desktop=com.parsonlabs.parson.desktop
+partcraft defined=partcraft desktop=partcraft-AM.desktop
+partnerit defined=partnerit-app desktop=partnerit.desktop
+partydeck defined=partydeck desktop=partydeck-AM.desktop
+pascoal defined=pascoal desktop=pascoal-AM.desktop
+paseo defined=Paseo desktop=Paseo.desktop
+passky defined=Passky desktop=passky.desktop
+passky-client defined=passky desktop=passky-client-AM.desktop
+passphraser defined=me.zevlee.Passphraser desktop=passphraser-AM.desktop
+passy source=reverse-dns desktop=com.glitterware.passy.desktop class=com.glitterware.passy
+pasted defined=pasted-app desktop=pasted-AM.desktop
+pastel source=binary desktop=- class=pastel
+pastemax defined=PasteMax desktop=pastemax.desktop
+patch-forge defined=patchforge desktop=patch-forge-AM.desktop
+patchbay defined=patchbay desktop=patchbay.desktop
+patchelf source=binary desktop=patchelf.desktop class=patchelf
+patchfolio source=binary desktop=patchfolio-AM.desktop class=patchfolio
+patchman defined=patchman-desktop desktop=patchman-AM.desktop
+patchopsiii defined=PatchOpsIII desktop=patchopsiii-electron.desktop
+patchwork defined=Patchwork desktop=ssb-patchwork.desktop
+patchy defined=patchy desktop=com.rtsoft.patchy.desktop
+pathephone defined=Pathephone desktop=pathephone-desktop.desktop
+pathsafe source=binary desktop=pathsafe-AM.desktop class=pathsafe
+patina-iptv defined=com.hantekllc.iptvrs desktop=com.hantekllc.iptvrs.desktop
+patronus source=binary desktop=patronus.desktop class=patronus
+patternsoft defined=patternsoft desktop=patternsoft-AM.desktop
+pattypan defined=pattypan.Main desktop=pattypan-AM.desktop
+pavo defined=Pavo desktop=pavo-AM.desktop
+pavucontrol-qt defined=pavucontrol-qt desktop=pavucontrol-qt-AM.desktop
+pawn-appetit defined=pawn-appetit desktop=pawn-appetit-AM.desktop
+pawse source=binary desktop=pawse-AM.desktop class=pawse
+pawse-music defined=pawse desktop=pawse.desktop
+pawsh defined=pawsh desktop=pawsh.desktop
+pawstash defined=pawstash desktop=pawstash-AM.desktop
+pawzy defined=Pawzy desktop=pawzy-ui.desktop
+pay-respects source=binary desktop=- class=pay-respects
+pb-for-desktop defined=PB for Desktop desktop=pb-for-desktop.desktop
+pboy source=binary desktop=- class=pboy
+pc-recap defined=pc-recap desktop=pc-recap.desktop
+pc6001vx source=binary desktop=pc6001vx-AM.desktop class=pc6001vx
+pcb-tracer source=binary desktop=pcb-tracer-AM.desktop class=pcb-tracer
+pcbcraft source=binary desktop=- class=pcbcraft
+pcbu-desktop source=binary desktop=pcbu-desktop-AM.desktop class=pcbu-desktop
+pcexhumed defined=Pcexhumed desktop=pcexhumed-AM.desktop
+pcloud defined=pcloud desktop=pcloud.desktop
+pcm-transport source=binary desktop=pcm-transport-AM.desktop class=pcm-transport
+pcpanel source=reverse-dns desktop=com.getpcpanel.PCPanel.desktop class=com.getpcpanel.PCPanel
+pcs source=binary desktop=pcs.desktop class=pcs
+pcsx-redux defined=pcsx-redux desktop=pcsx-redux-AM.desktop
+pcsx2 defined=pcsx2-qt desktop=pcsx2-AM.desktop
+pcsx2-nightly defined=pcsx2-qt desktop=pcsx2-nightly-AM.desktop
+pcsx2-performance defined=pcsx2-qt desktop=net.pcsx2.PCSX2.desktop
+pd200x-control defined=pd200x-control desktop=pd200x-control-AM.desktop
+pdefe defined=pdefe desktop=pdefe.desktop
+pdf-arranger defined=com.github.jeromerobert.pdfarranger desktop=pdf-arranger-AM.desktop
+pdf-bunny source=binary desktop=pdf-bunny-AM.desktop class=pdf-bunny
+pdf-chisel defined=PDF Chisel desktop=pdf-chisel.desktop
+pdf-diff source=binary desktop=- class=pdf-diff
+pdf-editor-offline defined=pdf-editor-offline-desktop desktop=pdf-editor-offline-AM.desktop
+pdf-master defined=PDF Master desktop=pdf-master.desktop
+pdf-metadata-editor source=binary desktop=pdf-metadata-editor-AM.desktop class=pdf-metadata-editor
+pdf-scholar defined=PDF Scholar desktop=pdf-scholar.desktop
+pdf-sync defined=pdf-sync desktop=pdf-sync.desktop
+pdf-tricks defined=com.github.muriloventuroso.pdftricks desktop=pdf-tricks-AM.desktop
+pdf2htmlex source=binary desktop=pdf2htmlex-AM.desktop class=pdf2htmlex
+pdf4qt source=binary desktop=pdf4qt-AM.desktop class=pdf4qt
+pdfapps defined=PDFApps desktop=io.github.nelsonduarte.PDFApps.desktop
+pdfcompress source=binary desktop=pdfcompress-AM.desktop class=pdfcompress
+pdfcrackgui source=binary desktop=pdfcrackgui-AM.desktop class=pdfcrackgui
+pdfcraft defined=ai.storyteller.pdfcraft.nightly desktop=ai.storyteller.pdfcraft.nightly.desktop
+pdfcube defined=org.pdfcube.pdfcube desktop=org.pdfcube.pdfcube.desktop
+pdfoxjs defined=pdfoxjs desktop=pdfoxjs.desktop
+pdfquirk source=reverse-dns desktop=de.volle-kraft-voraus.pdfquirk.desktop class=de.volle-kraft-voraus.pdfquirk
+pdfsee source=binary desktop=pdfsee.desktop class=pdfsee
+pdmaner defined=CloudDM desktop=clouddm.desktop
+pds-migration-backend source=binary desktop=pds-migration-backend-AM.desktop class=pds-migration-backend
+pe-bear source=binary desktop=pe-bear-AM.desktop class=pe-bear
+peakcode defined=peakcode desktop=peakcode.desktop
+peaknavapp source=binary desktop=peaknavapp-AM.desktop class=peaknavapp
+pealerbeads defined=pealer-beads desktop=pealerbeads-AM.desktop
+peanutsbuilder defined=PeanutsBuilder desktop=peanutsbuilder-AM.desktop
+pear-configurator source=binary desktop=pear-configurator-AM.desktop class=pear-configurator
+pear-desktop defined=com.github.th-ch.youtube-music desktop=com.github.th-ch.youtube-music.desktop
+pearcal-native defined=pearcal-electron desktop=pearcal-electron.desktop
+pearguard defined=PearGuard desktop=pearguard.desktop
+pearpass defined=PearPass desktop=pearpass-app-desktop.desktop
+peasyo4desk defined=PeaSyo4Desk desktop=peasyo4desk.desktop
+peazip defined=peazip desktop=peazip-AM.desktop
+pebble defined=pebble-mail desktop=pebble-AM.desktop
+pebrel defined=io.github.kuddev.pebrel desktop=pebrel-AM.desktop
+pecule defined=pecule desktop=pecule-AM.desktop
+pedaru defined=pedaru desktop=pedaru-AM.desktop
+peekausage defined=peeka-usage desktop=peekausage-AM.desktop
+peep source=binary desktop=- class=peep
+peer-agent defined=com.peeragent.desktop desktop=com.peeragent.desktop
+peerpayload defined=PeerPayload Connect desktop=peerpayload-connect-desktop.desktop
+peersky-browser defined=Peersky Browser desktop=peersky-browser.desktop
+pelagica defined=org.wails.pelagica desktop=org.wails.pelagica.desktop
+pelican-down defined=pelican-down desktop=pelican-down.desktop
+peligames source=binary desktop=peligames-AM.desktop class=peligames
+pelusica source=binary desktop=pelusica-AM.desktop class=pelusica
+pencil source=binary desktop=pencil-AM.desktop class=pencil
+penguin-citizen defined=penguin-citizen desktop=penguin-citizen-AM.desktop
+penguin-harness defined=PenguinHarness desktop=penguin-harness.desktop
+penguins-eggs source=binary desktop=penguins-eggs-AM.desktop class=penguins-eggs
+penguins-gui source=binary desktop=penguins-gui.desktop class=penguins-gui
+pengycpp source=binary desktop=pengycpp-AM.desktop class=pengycpp
+penio defined=penio desktop=penio-AM.desktop
+penna defined=io.github.storyaura.penna desktop=penna.desktop
+penna-markdown-desktop defined=app desktop=penna-markdown-desktop-AM.desktop
+pennywise defined=Pennywise desktop=pennywise.desktop
+penpot defined=Penpot Desktop desktop=penpot-desktop.desktop
+pensela defined=Pensela desktop=pensela.desktop
+pensieve-app defined=Pensieve desktop=pensieve.desktop
+penteos defined=penteos desktop=penteos.desktop
+pentestpath defined=app desktop=pentestpath-AM.desktop
+pepomote defined=PepoMote desktop=PepoMote.desktop
+perastage source=binary desktop=perastage-AM.desktop class=perastage
+percho defined=Percho desktop=percho.desktop
+perfboard-studio defined=perfboard-studio desktop=perfboard-studio.desktop
+perfect-dark defined=pd desktop=perfect-dark-AM.desktop
+perfect-offline-translator source=binary desktop=app.offlinetranslator.desktop class=perfect-offline-translator
+perfectmd defined=markdown-editor desktop=perfectmd-AM.desktop
+performous source=binary desktop=Performous.desktop class=performous
+pergament defined=pergament-app desktop=pergament-AM.desktop
+peridot source=binary desktop=peridot.desktop class=peridot
+perihub defined=perihub desktop=perihub-AM.desktop
+periskopos defined=Periskopos desktop=periskopos.desktop
+perl-executing-browser source=binary desktop=perl-executing-browser-AM.desktop class=perl-executing-browser
+permastead source=binary desktop=permastead-AM.desktop class=permastead
+perms-desktop defined=Perms desktop=perms.desktop
+perpetua defined=com.federicoizzi.Perpetua desktop=com.federicoizzi.Perpetua.desktop
+perplexity-ai-app defined=simplexity-ai-app desktop=simplexity-ai-app.desktop
+perry defined=perry-desktop desktop=perry-desktop.desktop
+persi defined=specweave-studio desktop=specweave-studio-desktop.desktop
+persian-typo-desktop source=binary desktop=persian-typo-desktop-AM.desktop class=persian-typo-desktop
+persona-4-dancing-all-night defined=p4d desktop=p4d.desktop
+persona-psp-recomp defined=Persona desktop=persona-psp-recomp-AM.desktop
+personal-agent-watermelon source=binary desktop=personal-agent-watermelon-AM.desktop class=personal-agent-watermelon
+personalclaw defined=personalclaw-desktop desktop=personalclaw-desktop.desktop
+pesa-playground defined=ppg desktop=pesa-playground-AM.desktop
+pet source=binary desktop=- class=pet
+petallink defined=PetalLink desktop=petallink-AM.desktop
+petpack defined=petpack-studio desktop=petpack-AM.desktop
+petpet defined=petpet-desktop desktop=petpet-AM.desktop
+pext source=reverse-dns desktop=io.pext.pext.desktop class=io.pext.pext
+pezmax-go defined=PezMax desktop=pezmax.desktop
+pezzhub defined=pezzhub desktop=pezzhub.desktop
+pfetch-rs source=binary desktop=- class=pfetch-rs
+pg-ai-status defined=pg-ai-status desktop=pg-ai-status-AM.desktop
+pg-tracker defined=PG-Tracker desktop=pg-tracker.desktop
+pget source=binary desktop=- class=pget
+pgnimbus defined=PgNimbus.App desktop=pgnimbus.desktop
+phantom defined=phantom-gui desktop=phantom-AM.desktop
+phantom-satellite defined="browser" desktop=phantom-satellite-AM.desktop
+phantom-tracks source=binary desktop=phantom-tracks-AM.desktop class=phantom-tracks
+phantomchat defined=phantomchat desktop=phantomchat.desktop
+phase defined=phase-tauri desktop=phase-AM.desktop
+phasor defined=Phasor desktop=@phasordesktop.desktop
+pheron defined=agentflow desktop=pheron-AM.desktop
+phi2ray defined=phi2ray-app desktop=phi2ray-AM.desktop
+phinch source=binary desktop=phinch-AM.desktop class=phinch
+pho source=binary desktop=- class=pho
+phoenix-desktop defined=phoenix-code desktop=phoenix-code-electron-shell.desktop
+phoenix-project defined=phoenix-project desktop=phoenix-project-AM.desktop
+phoenix-upscaler source=binary desktop=phoenix-upscaler-AM.desktop class=phoenix-upscaler
+phoenix-x-server defined=phoenix desktop=phoenix-x-server-AM.desktop
+photoboggan defined=photoboggan desktop=photoboggan-AM.desktop
+photocraft defined=ai.storyteller.photocraft.nightly-v1 desktop=ai.storyteller.photocraft.nightly-v1.desktop
+photoflare defined=io.photoflare.photoflare desktop=photoflare.desktop
+photoflow source=binary desktop=photoflow-AM.desktop class=photoflow
+photogimp defined=gimp desktop=photogimp-AM.desktop
+photoglimmer source=binary desktop=photoglimmer-AM.desktop class=photoglimmer
+photomapai source=binary desktop=photomapai-AM.desktop class=photomapai
+photon source=binary desktop=photon.desktop class=photon
+photon-studio defined=photon-studio desktop=photon-studio.desktop
+photoname source=binary desktop=photoname.desktop class=photoname
+photopane defined=photopane desktop=photopane-AM.desktop
+photopealoader defined=Photopea desktop=photopealoader.desktop
+photoqt source=binary desktop=photoqt-AM.desktop class=photoqt
+photoquick source=binary desktop=photoquick-AM.desktop class=photoquick
+photos-backup-desktop defined=Photos Backup desktop=photos-backup-desktop.desktop
+photosplice defined=io.github.eolix.PhotoSplice desktop=io.github.eolix.PhotoSplice.desktop
+photovault defined=smriti-tauri desktop=photovault-AM.desktop
+photrez defined=photrez-desktop desktop=photrez-AM.desktop
+php-gtk3 source=binary desktop=php-gtk3-AM.desktop class=php-gtk3
+phpblitz defined=phpblitz desktop=phpblitz-AM.desktop
+phreshplayer source=binary desktop=phreshplayer-AM.desktop class=phreshplayer
+phy-sim defined=Phy.Sim desktop=phy-sim.desktop
+physics-optical-assistant source=binary desktop=physics-optical-assistant-AM.desktop class=physics-optical-assistant
+phytograph defined=Phytograph desktop=phytograph.desktop
+pi-agent-dashboard defined=PI Dashboard desktop=pi-dashboard.desktop
+pi-agent-desktop defined=pi-desktop desktop=pi-agent-desktop-AM.desktop
+pi-app defined=pi Desktop desktop=pi-desktop.desktop
+pi-box defined=pi-box desktop=pi-box.desktop
+pi-desktop defined=pi-desktop desktop=pi-desktop.desktop
+pi-desktop-legacy defined=PI-Desktop desktop=pi-desktop.desktop
+pi-fategui defined=io.github.master0ffate.fateui desktop=io.github.master0ffate.fateui.desktop
+pi-gui defined=pi-gui desktop=pi-gui.desktop
+pi-harness defined=Pi-Harness desktop=pi-harness.desktop
+pi-kit defined=pi-kit desktop=pi-kit.desktop
+pi-paper defined=Pi-Paper desktop=pi-paper.desktop
+pi-pocket-desktop defined=pi-pocket-desktop desktop=pi-pocket-desktop.desktop
+pi-web defined=pi-web-simple desktop=pi-web-simple.desktop
+pi-web-ui defined=keel desktop=keel-agent.desktop
+pi-webapp defined=pi desktop=pi.desktop
+pia defined=PIA desktop=pia.desktop
+pianogame defined=PianoGame desktop=PianoGame.desktop
+pic source=binary desktop=pic-AM.desktop class=pic
+picacg-qt source=binary desktop=picacg-qt-AM.desktop class=picacg-qt
+picard-daily defined=Picard desktop=org.musicbrainz.Picard.desktop
+picasim source=binary desktop=picasim-AM.desktop class=picasim
+picasso defined=picasso desktop=picasso.desktop
+picasso-suite defined=io.github.fabox_os.PicassoSuite desktop=io.github.fabox_os.PicassoSuite.desktop
+picgo defined=PicGo desktop=PicGo.desktop
+pichamber defined=pichamber desktop=pichamber.desktop
+pickit defined=pickit desktop=io.github.dengo07.Pickit.desktop
+piclist defined=PicList desktop=PicList.desktop
+piclite defined=piclite desktop=piclite-AM.desktop
+pico-store-lab defined=dev.nkanf.picostore.desktop desktop=dev.nkanf.picostore.desktop
+picocrypt-ng source=binary desktop=picocrypt-ng-AM.desktop class=picocrypt-ng
+picpress-media defined=PicPress Media desktop=picpress-media.desktop
+picsharp source=binary desktop=picsharp-AM.desktop class=picsharp
+picsimlab source=binary desktop=picsimlab.desktop class=picsimlab
+picsou-finance defined=picsou-desktop desktop=Picsou.desktop
+picterm source=binary desktop=- class=picterm
+picturama defined=Picturama desktop=picturama.desktop
+pideck defined=PiDeck desktop=pideck.desktop
+pier-dock defined=pier desktop=pier-dock-AM.desktop
+pier-x defined=pierx desktop=pier-x-AM.desktop
+pigeon source=binary desktop=pigeon-AM.desktop class=pigeon
+pigeoneye defined=PigeonEye desktop=pigeoneye-AM.desktop
+piglit defined=piglit desktop=piglit-AM.desktop
+pigoune source=reverse-dns desktop=io.github.gor3pig.Pigoune.desktop class=io.github.gor3pig.Pigoune
+pigs-n-cows source=binary desktop=pigs-n-cows-AM.desktop class=pigs-n-cows
+pika-backup defined=org.gnome.World.PikaBackup desktop=pika-backup-AM.desktop
+pikapika defined=pikapika desktop=pikapika.desktop
+pikura source=binary desktop=pikura.desktop class=pikura
+pile source=binary desktop=pile-AM.desktop class=pile
+pile-commander defined=pile-commander desktop=pile-commander-AM.desktop
+pillsnative defined=PillsNative desktop=pillsnative.desktop
+pilo defined=app.hsingjui.pilo desktop=app.hsingjui.pilo.desktop
+pilos-agents defined=Pilos Agents desktop=pilos-agents.desktop
+pilot defined=Pilot desktop=pilot.desktop
+pilot-harness defined=pilot-harness desktop=pilot-harness.desktop
+pilothouse defined=Pilothouse desktop=pilothouse.desktop
+pinball-asset-decryptor source=binary desktop=pinball-asset-decryptor-AM.desktop class=pinball-asset-decryptor
+pinboard defined=PinBoard desktop=pinboard.desktop
+pince source=binary desktop=pince-AM.desktop class=pince
+pinepods defined=app desktop=pinepods-AM.desktop
+piney-apples defined=piney-apples desktop=piney-apples.desktop
+pingendo defined=Pingendo desktop=Pingendo.desktop
+pingnet defined=pingnet desktop=pingnet-AM.desktop
+pingnoo source=binary desktop=pingnoo-AM.desktop class=pingnoo
+pingu source=binary desktop=- class=pingu
+pingviewer source=binary desktop=pingviewer-AM.desktop class=pingviewer
+pink-parquet defined=pinkparquet desktop=pink-parquet-AM.desktop
+pinned defined=pinned desktop=pinned-AM.desktop
+pinokio defined=Pinokio desktop=pinokio.desktop
+pinote defined=pinote desktop=pinote-AM.desktop
+pinpointstudio defined=PinPointStudio desktop=pinpointstudio-AM.desktop
+pinslip defined=@pinslip/desktop desktop=@pinslipdesktop.desktop
+pinta defined=Pinta.anylinux desktop=pinta-AM.desktop
+pinta-dev defined=pinta desktop=pinta-dev-AM.desktop
+pinta-gtk3 defined=Pinta desktop=pinta-gtk3-AM.desktop
+pioneer source=binary desktop=pioneer-AM.desktop class=pioneer
+piora defined=Piora desktop=Piora.desktop
+piozalauncher source=binary desktop=piozalauncher-AM.desktop class=piozalauncher
+pipeasio source=binary desktop=pipeasio-AM.desktop class=pipeasio
+pipeline-tracker defined=PipelineTracker desktop=pipeline-tracker.desktop
+pipes-rs source=binary desktop=- class=pipes-rs
+pipette-desktop defined=pipette desktop=pipette-desktop.desktop
+pipilot defined=Research Copilot desktop=@research-copilotapp.desktop
+pipixiv defined=com-mrl-pixiv-MainKt desktop=PiPixiv.desktop
+piplus defined=piplus desktop=piplus.desktop
+pireal source=binary desktop=pireal.desktop class=pireal
+pisper defined=Pisper desktop=pisper-AM.desktop
+pist defined=pist desktop=pist.desktop
+pistisai-app source=binary desktop=pistisai-app-AM.desktop class=pistisai-app
+pith source=binary desktop=pith.desktop class=pith
+pitivi defined=org.pitivi.Pitivi desktop=pitivi-AM.desktop
+pitwall defined=pitwall desktop=pitwall-AM.desktop
+pivotsearch defined=pivotsearch-tauri desktop=pivotsearch-AM.desktop
+piwi defined=piwi-desktop desktop=piwi-AM.desktop
+piwright defined=piwright desktop=piwright.desktop
+pix defined=pix desktop=pix.desktop
+pixal defined=Pixal desktop=pixal.desktop
+pixcode defined=pixcode desktop=pixcode-AM.desktop
+pixeldrain-cli source=binary desktop=- class=pixeldrain-cli
+pixeldrain-rust defined=pixeldrain  desktop=pixeldrain.desktop
+pixelflasher source=binary desktop=pixelflasher-AM.desktop class=pixelflasher
+pixelgram defined=com-pixelgram-desktop-MainKt desktop=com.pixelgram.desktop.desktop
+pixelhopper source=binary desktop=pixelhopper-AM.desktop class=pixelhopper
+pixelorama source=binary desktop=pixelorama-AM.desktop class=pixelorama
+pixelpulse2 source=binary desktop=pixelpulse2-AM.desktop class=pixelpulse2
+pixelsky defined=像素星空 desktop=pixelsky.desktop
+pixelworld defined=io.github.zhuzhi09.pcl_pw desktop=io.github.zhuzhi09.pcl_pw.desktop
+pixesh source=binary desktop=pixesh.desktop class=pixesh
+pixfetch source=binary desktop=- class=pixfetch
+pixiv-bulk-downloader source=binary desktop=- class=pixiv-bulk-downloader
+pixivbiu-desktop defined=moe.tls.pixivbiu desktop=moe.tls.pixivbiu.desktop
+pixlstash defined=pixlstash desktop=pixlstash.desktop
+pixroot source=binary desktop=pixroot-AM.desktop class=pixroot
+pixsaur defined=pixsaur desktop=pixsaur.desktop
+pixscape-studio-free source=binary desktop=pixscape-studio-free-AM.desktop class=pixscape-studio-free
+pixsrt source=binary desktop=pixsrt.desktop class=pixsrt
+pizarra source=binary desktop=pizarra.desktop class=pizarra
+pkg-master source=binary desktop=pkg-master-AM.desktop class=pkg-master
+pkg-sender source=binary desktop=pkg-sender-AM.desktop class=pkg-sender
+pkg2appimage source=binary desktop=pkg2appimage.desktop class=pkg2appimage
+pkger-g source=binary desktop=pkger-g-AM.desktop class=pkger-g
+pkhex defined=pkhex.exe desktop=pkhex.desktop
+pkhex-avalonia source=binary desktop=pkhex-avalonia-AM.desktop class=pkhex-avalonia
+pla-recomp source=binary desktop=pla-recomp-AM.desktop class=pla-recomp
+pla-site-tool source=binary desktop=- class=pla-site-tool
+plagpatrol defined=Plag Patrol desktop=plagpatrol.desktop
+plainmerge defined=PDF Mail Merger desktop=plainmerge.desktop
+plainrepo defined=PlainRepo desktop=plainrepo.desktop
+plainva defined=plainva-desktop desktop=plainva-AM.desktop
+plancraft defined=plancraft desktop=plancraft.desktop
+planes source=binary desktop=planes-AM.desktop class=planes
+planet-blupi defined=planetblupi desktop=planetblupi.desktop
+planetary source=binary desktop=planetary-AM.desktop class=planetary
+planify defined=io.github.alainm23.planify desktop=planify-AM.desktop
+plano defined=plano desktop=plano.desktop
+plasma-addon-manager defined=plasma-addon-manager desktop=plasma-addon-manager-AM.desktop
+plateshift source=binary desktop=plateshift-AM.desktop class=plateshift
+platform-tools source=binary desktop=- class=platform-tools
+platinum-md defined=platinum-md desktop=platinum-md.desktop
+platypus-db defined=platypus-db desktop=platypus-db-AM.desktop
+platypusgit defined=platypusgit desktop=platypusgit-AM.desktop
+play source=binary desktop=play-AM.desktop class=play
+play-2048 source=binary desktop=play-2048-AM.desktop class=play-2048
+playback source=binary desktop=playback-AM.desktop class=playback
+playbox defined=Playbox desktop=playbox.desktop
+player defined=player desktop=player-AM.desktop
+player432hz defined=Player432Hz desktop=player432hz.desktop
+playerctl defined=playerctl desktop=playerctl-AM.desktop
+playhead defined=playhead desktop=playhead.desktop
+playhound defined=playhound desktop=playhound.desktop
+playit source=binary desktop=playit-AM.desktop class=playit
+playme source=binary desktop=playme-AM.desktop class=playme
+playontv defined=PlayOnTV desktop=playontv-AM.desktop
+playwright-test-studio defined=playwright-test-studio desktop=playwright-test-studio-AM.desktop
+playyourdamnturn defined=Play Your Damn Turn Client desktop=playyourdamnturn.desktop
+plazmic-legends defined=PlazmicLegends desktop=plazmic-legends.desktop
+plc-logger source=binary desktop=plc-logger-AM.desktop class=plc-logger
+plebchan source=binary desktop=plebchan-AM.desktop class=plebchan
+plethora defined=plethora-tauri desktop=Plethora.desktop
+plex source=binary desktop=plex-AM.desktop class=plex
+plex-folder-playlist-creator defined=PlexFolderPlaylistCreator desktop=PlexFolderPlaylistCreator.desktop
+plex-poster-set-helper-2 defined=Plex Poster Set Helper 2 desktop=plex-poster-set-helper-2.desktop
+plexamp defined=plexamp desktop=plexamp.desktop
+plexo defined=Plexo desktop=plexo.desktop
+plezy defined=com.edde746.plezy desktop=com.edde746.plezy.desktop
+pliable source=binary desktop=pliable-AM.desktop class=pliable
+plinth source=binary desktop=plinth-AM.desktop class=plinth
+ploq defined=Ploq desktop=ploq-AM.desktop
+plotjuggler defined=plotjuggler4 desktop=plotjuggler-AM.desktop
+plotly-orca defined=orca desktop=orca.desktop
+plover source=binary desktop=plover.desktop class=plover
+plugged defined=io.github.TriptoAfsin.Plugged desktop=io.github.TriptoAfsin.Plugged.desktop
+pluginblueprint defined=PluginBlueprint desktop=pluginblueprint.desktop
+plume defined=Plume desktop=io.github.nuttyartist.plume.desktop
+plumesql defined=plumesql-desktop desktop=plumesql-AM.desktop
+plural-star-desktop defined=Plural Star desktop=plural-star-desktop.desktop
+plus42 defined=plus42 desktop=plus42-AM.desktop
+plyfold defined=plyfold-desktop desktop=plyfold-AM.desktop
+plynk defined=plynk-desktop desktop=plynk-AM.desktop
+plza-recomp defined=zarecomp desktop=zarecomp.desktop
+pm3code defined=com.t3codepm.T3CodePM desktop=t3code-pm.desktop
+pmca-re-reloaded defined=pmca-gui desktop=pmca-re-reloaded-AM.desktop
+pmptr defined=pmptr desktop=pmptr.desktop
+pmusim defined=pmusim-app desktop=pmusim-AM.desktop
+pneuma-skills defined=Pneuma Skills desktop=pneuma-skills-desktop.desktop
+png2svg source=binary desktop=- class=png2svg
+pnpm source=binary desktop=pnpm.desktop class=pnpm
+pob-redux defined=pob-redux desktop=PoB Redux.desktop
+pocket defined=pocket desktop=pocket-AM.desktop
+pocket-browser defined=pocket-browser desktop=pocket-browser.desktop
+pocket-sync defined=pocket-sync desktop=pocket-sync-AM.desktop
+pocketcasts-electron defined=pocketcasts-electron desktop=pocketcasts-electron.desktop
+pocketsense defined=ace.software.pocketsense desktop=ace.software.pocketsense.desktop
+pocox source=binary desktop=pocox-AM.desktop class=pocox
+podcaster defined=podcaster_client desktop=podcaster-AM.desktop
+poddr defined=Poddr desktop=poddr.desktop
+podhours-podsstats defined=dev.daipai.podhours desktop=dev.daipai.podhours.desktop
+podium source=binary desktop=podium-AM.desktop class=podium
+podium-app defined=podium-app desktop=podium-app-AM.desktop
+podlocal source=binary desktop=podlocal-AM.desktop class=podlocal
+podlogs source=binary desktop=podlogs-AM.desktop class=podlogs
+podman source=binary desktop=- class=podman
+podscape defined=Podscape desktop=podscape-electron.desktop
+podstage source=binary desktop=podstage.desktop class=podstage
+podsteer defined=podsteer desktop=podsteer.desktop
+podtekst defined=podtekst desktop=podtekst-AM.desktop
+poe-campaign-copilot defined=poe-copilot-app desktop=poe-campaign-copilot-AM.desktop
+poe-ladder defined=PoeLadder desktop=poe-ladder.desktop
+poe2-upgrade-checker defined=PoE Upgrade Checker desktop=poe2-upgrade-checker.desktop
+poedit source=reverse-dns desktop=net.poedit.Poedit.desktop class=net.poedit.Poedit
+pog defined=pog desktop=pog.desktop
+poi defined=poi desktop=poi.desktop
+pointless source=binary desktop=pointless.desktop class=pointless
+poke-idle-launcher defined=Poke Idle Launcher desktop=poke-idle-launcher.desktop
+pokeclicker defined=pokeclicker desktop=pokeclicker.desktop
+pokeget-rs source=binary desktop=- class=pokeget-rs
+pokego source=binary desktop=- class=pokego
+pokegrid defined=PokeGrid desktop=pokegrid.desktop
+pokel-arecomp source=binary desktop=pokel-arecomp-AM.desktop class=pokel-arecomp
+pokela-victor source=binary desktop=pokela-victor-AM.desktop class=pokela-victor
+pokemmo defined=com.pokemmo.PokeMMO desktop=pokemmo-AM.desktop
+pokemonshowdownpro defined=pokemon-showdown-pro desktop=pokemon-showdown-pro.desktop
+pokerogue-offline defined=PokeRogue Offline desktop=pokemon-rogue-battle.desktop
+pokerpulsepro-tauri defined=pokerpulsepro desktop=pokerpulsepro-tauri-AM.desktop
+pokete source=binary desktop=pokete-AM.desktop class=pokete
+pokev-recomp source=binary desktop=pokev-recomp-AM.desktop class=pokev-recomp
+polar defined=Polar desktop=polar.desktop
+polarity defined=polar desktop=polarity-AM.desktop
+polire defined=Polire desktop=polire.desktop
+polkakey defined=PolkaKey desktop=polkakey.desktop
+pollinations-ai-studio defined=Pollinations AI Studio desktop=pollinations-ai-studio.desktop
+pollymc-continued defined=PollyMC desktop=org.pollymc.PollyMC.desktop
+poltergeist defined=Poltergeist desktop=ghostbrain-desktop.desktop
+poltertype source=binary desktop=poltertype.desktop class=poltertype
+poly-ui defined=polyui desktop=poly-ui-AM.desktop
+polybar defined=polybar desktop=polybar-AM.desktop
+polyfin source=binary desktop=polyfin-AM.desktop class=polyfin
+polygon-txt defined=jisig-bpoint-converter desktop=polygon-txt-AM.desktop
+polygot defined=polygot desktop=polygot-AM.desktop
+polygpt defined=PolyGPT desktop=polygpt.desktop
+polymc defined=PolyMC desktop=polymc-AM.desktop
+polymerium defined=Polymerium desktop=Polymerium.desktop
+polypane defined=com.firstversionist.polypane desktop=com.firstversionist.polypane.desktop
+polypore defined=polypore-shell desktop=polypore-AM.desktop
+polyuploader defined=PolyUploader desktop=polyuploader-AM.desktop
+polywms defined=PolyWMS desktop=poly.desktop
+polyzonmaker defined=polyzon-maker desktop=polyzonmaker-AM.desktop
+pom1 defined=POM1 desktop=POM1.desktop
+pom2 source=binary desktop=pom2-AM.desktop class=pom2
+pomatez defined=Pomatez desktop=pomatez.desktop
+pommemc source=binary desktop=pommemc-AM.desktop class=pommemc
+pommy-recomp source=binary desktop=pommy-recomp-AM.desktop class=pommy-recomp
+pomo-tracker source=binary desktop=pomo-tracker-AM.desktop class=pomo-tracker
+pomodoro defined=Pixel Pomodoro desktop=pixel-pomodoro.desktop
+pomodorolm defined=pomodorolm desktop=pomodorolm-AM.desktop
+pomodorologger-enhanced defined=Pomodoro Logger Enhanced desktop=pomodoro-logger-enhanced.desktop
+pomodoroz source=binary desktop=- class=pomodoroz
+pomolin defined=io-github-redddfoxxyy-pomolin-MainKt desktop=pomolin.desktop
+pomotroid defined=pomotroid desktop=pomotroid-AM.desktop
+poncho-wonky defined=Poncho Wonky desktop=ponchowonky.desktop
+pond defined=Pond desktop=pond.desktop
+poorman source=binary desktop=poorman-AM.desktop class=poorman
+pop source=binary desktop=- class=pop
+popamp defined=popamp desktop=popamp.desktop
+popdroidcam defined=PopDroidCam desktop=popdroidcam.desktop
+popguy defined=PopGuy desktop=dinh.thi.PopGuy.desktop
+popsicle source=binary desktop=popsicle-AM.desktop class=popsicle
+poptracker source=reverse-dns desktop=com.evermizer.poptracker.desktop class=com.evermizer.poptracker
+porchlight defined=porchlight desktop=porchlight-AM.desktop
+porkfolio defined=Porkfolio desktop=porkfolio.desktop
+port-ga-gotoku source=binary desktop=port-ga-gotoku-AM.desktop class=port-ga-gotoku
+port587 defined=Port587 desktop=port587.desktop
+portable2appimage source=binary desktop=portable2appimage.desktop class=portable2appimage
+portal source=binary desktop=portal-AM.desktop class=portal
+portarium defined=portarium desktop=portarium-AM.desktop
+portbridge defined=PortBridge desktop=portbridge.desktop
+portcove defined=portcove-desktop desktop=Portcove.desktop
+portemon source=binary desktop=portemon-AM.desktop class=portemon
+porthole source=binary desktop=porthole-AM.desktop class=porthole
+portkeeper defined=portkeeper desktop=portkeeper-AM.desktop
+portkeydrop source=binary desktop=portkeydrop-AM.desktop class=portkeydrop
+portly defined=Portly desktop=portly.desktop
+portmate defined=portmate desktop=portmate-AM.desktop
+portpilot defined=PortPilot desktop=portpilot.desktop
+portprotonqt defined=ru.linux_gaming.PortProtonQt desktop=portprotonqt-AM.desktop
+portunus defined=portunus desktop=portunus-AM.desktop
+portview defined=portview desktop=portview-AM.desktop
+pos defined=com.posnic.app desktop=com.posnic.app.desktop
+pose-nudge defined=pose-nudge desktop=pose-nudge-AM.desktop
+pose64 defined=ca.vibekoder.pose64 desktop=pose64-AM.desktop
+poseidonfb source=binary desktop=poseidonfb-AM.desktop class=poseidonfb
+positron defined=positron desktop=positron.desktop
+postal defined=postal1 desktop=postal-AM.desktop
+postbird defined=Postbird desktop=postbird.desktop
+postcat defined=Postcat desktop=postcat.desktop
+postgly defined=postgly desktop=postgly-AM.desktop
+postman source=binary desktop=postman-AM.desktop class=postman
+postman-gpui source=binary desktop=postman-gpui-AM.desktop class=postman-gpui
+postnova source=binary desktop=postnova-AM.desktop class=postnova
+postured source=binary desktop=postured.desktop class=postured
+postybirb defined=PostyBirb desktop=PostyBirb.desktop
+postybirb-plus defined=PostyBirb+ desktop=postybirb-plus.desktop
+pot-desktop source=binary desktop=pot-desktop-AM.desktop class=pot-desktop
+potacat defined=POTACAT desktop=potacat.desktop
+potatopresenter source=binary desktop=potatopresenter-AM.desktop class=potatopresenter
+pova source=binary desktop=pova.desktop class=pova
+powder-toy defined=powder desktop=uk.co.powdertoy.tpt.desktop
+powerfulmoon source=binary desktop=powerfulmoon-AM.desktop class=powerfulmoon
+powerliminals-player defined=PowerliminalsPlayer desktop=powerliminalsplayer.desktop
+powermanga defined=powermanga desktop=powermanga-AM.desktop
+powerpicoclient-rs defined=powerpico-client desktop=powerpicoclient-rs-AM.desktop
+powerplatformtoolbox defined=Power Platform ToolBox desktop=powerplatform-toolbox.desktop
+powershell source=binary desktop=powershell-AM.desktop class=powershell
+powerwhittle defined=powerwhittle desktop=family.yax.CutCraft.desktop
+pp-clash defined=ppclash desktop=pp-clash-AM.desktop
+ppet3 defined=PPet3 desktop=ppet3.desktop
+pprzgcs source=binary desktop=pprzgcs-AM.desktop class=pprzgcs
+ppsspp defined=org.ppsspp.PPSSPP desktop=ppsspp-AM.desktop
+ppux source=binary desktop=ppux-handler-AM.desktop class=ppux
+pqp defined=pqp desktop=pqp.desktop
+pr-cockpit defined=PR Cockpit desktop=pr-cockpit.desktop
+pragma defined=pragma desktop=pragma-AM.desktop
+pragtical defined=dev.pragtical.Pragtical desktop=dev.pragtical.Pragtical.desktop
+praw defined=praw desktop=praw-AM.desktop
+predatorvpn defined=predator-vpn desktop=predator-vpn.desktop
+predict-fun-marketmaker defined=PredictFun Market Maker desktop=predict-fun-market-maker.desktop
+preen defined=preen desktop=io.github.mdadeel.Preen.desktop
+preflight defined=preflight desktop=preFlight.desktop
+pretty-handy-privacy defined=pretty-handy-privacy desktop=pretty-handy-privacy.desktop
+pretty-policy-analyzer defined=Pretty Policy Analyzer desktop=pretty-policy-analyzer.desktop
+prev defined=run.prev desktop=run.prev.desktop
+prevu defined=prevu-desktop desktop=prevu-AM.desktop
+prey2006 defined=prey06 desktop=prey2006-AM.desktop
+primate defined=Primate desktop=primate-ce.desktop
+prime defined=prime desktop=prime-AM.desktop
+prime-wine source=binary desktop=prime-wine.desktop class=prime-wine
+prime-world-editor source=binary desktop=prime-world-editor-AM.desktop class=prime-world-editor
+primehack defined=dolphin-emu desktop=primehack-AM.desktop
+principia defined=principia desktop=principia.desktop
+print-bridge defined=print-bridge desktop=print-bridge-AM.desktop
+printerclient source=binary desktop=printerclient-AM.desktop class=printerclient
+printnotes source=reverse-dns desktop=com.printnotes.printnotes.desktop class=com.printnotes.printnotes
+printventory defined=printventory desktop=printventory.desktop
+printview3d defined=PrintView3D desktop=printview3d.desktop
+prism defined=Prism desktop=org.cutwire.Prism.desktop
+prism-desktop source=binary desktop=prism-desktop-AM.desktop class=prism-desktop
+prisma defined=com.example.gel_rule_app desktop=com.example.gel_rule_app.desktop
+prisma-desk defined=Prisma desktop=prisma-desk-AM.desktop
+prisma-studio defined=Prisma Studio desktop=prisma-studio.desktop
+prismgb-app defined=PrismGB desktop=prismgb.desktop
+prismlauncher defined=PrismLauncher desktop=prismlauncher-AM.desktop
+prismlauncher-qt5 defined=PrismLauncher desktop=org.prismlauncher.PrismLauncher.desktop
+prismlauncher-rust defined=io.github.visagan2007.prismlauncherrust desktop=io.github.visagan2007.prismlauncherrust.desktop
+prismlca defined=prism-lca desktop=prism-lca.desktop
+prismos-ai defined=prismos desktop=prismos-ai-AM.desktop
+prismux defined=io.prismux.desktop desktop=prismux.desktop
+privacy.sexy defined=privacy.sexy desktop=privacy.sexy.desktop
+privacynotes defined=privacynotes desktop=privacynotes-AM.desktop
+private-prompts-prototype defined=Private Prompts desktop=private-prompts-electron-app.desktop
+privatescribe defined=PrivateScribe desktop=privatescribe.desktop
+privatewhisper defined=PPQ Voice desktop=ppq-voice.desktop
+privaxy source=binary desktop=privaxy.desktop class=privaxy
+prixumlauncher defined=PrixumLauncher desktop=prixumlauncher-AM.desktop
+pro-wave defined=prowave-studio desktop=prowave-studio.desktop
+probe-desktop defined=OONI Probe desktop=ooniprobe-desktop.desktop
+procdepmonitor source=binary desktop=procdepmonitor.desktop class=procdepmonitor
+processflow-architect defined=Processflow-Architect desktop=processflow-architect.desktop
+procraft defined=ProCraft desktop=procraft.desktop
+procs source=binary desktop=- class=procs
+procspin source=binary desktop=procspin.desktop class=procspin
+procyon source=binary desktop=procyon.desktop class=procyon
+producer-player defined=Producer Player desktop=producer-player.desktop
+programmer-browser defined=ProgrammerBrowser desktop=programmer-browser.desktop
+project-blue-moon defined=tsuki desktop=tsuki.desktop
+project-carminium defined=Project Carminium desktop=carminium.desktop
+project-friday source=binary desktop=project-friday-AM.desktop class=project-friday
+project-indexer defined=project-indexer desktop=project-indexer-AM.desktop
+project-lightning defined=Project Lightning desktop=project-lightning-v2.desktop
+project-manager defined=project-manager desktop=project-manager-AM.desktop
+project-minder defined=minder-tray desktop=project-minder-AM.desktop
+project-orchestrator defined=project-orchestrator-desktop desktop=project-orchestrator-AM.desktop
+project8native defined=thps-p8 desktop=project8native.desktop
+projectgauntlet source=binary desktop=projectgauntlet.desktop class=projectgauntlet
+projectmind defined=projectmind-app desktop=projectmind-AM.desktop
+proma defined=proma desktop=proma.desktop
+prometeu defined=Prometeu desktop=prometeu-AM.desktop
+promethium defined=promethium desktop=promethium.desktop
+prompt-anonymizer defined=prompt-anonymizer-desktop desktop=prompt-anonymizer-AM.desktop
+prompt-bank defined=prompt-bank-desktop desktop=prompt-bank-AM.desktop
+prompt-contribution-graph defined=prompt-contribution-graph desktop=prompt-contribution-graph-AM.desktop
+prompt-evaluator defined=Prompt Evaluator desktop=prompt-evaluator.desktop
+prompt-optimizer defined=PromptOptimizer desktop=PromptOptimizer.desktop
+prompt-pilot source=binary desktop=prompt-pilot-AM.desktop class=prompt-pilot
+prompt-self-tuning defined=Prompt Self-Tuning desktop=prompt-self-tuning.desktop
+promptde defined=promptde desktop=promptde.desktop
+prompthangar defined=app desktop=prompthangar-AM.desktop
+promptops defined=promptops-desktop desktop=promptops-AM.desktop
+promptzy defined=promptzy desktop=promptzy.desktop
+proofkeeper defined=ProofKeeper desktop=proofkeeper.desktop
+propel defined=propel-tauri desktop=propel-AM.desktop
+prospect-mail defined=prospect-mail desktop=prospect-mail.desktop
+prosper source=binary desktop=prosper-AM.desktop class=prosper
+prosvet-antizapret-app defined=prosvet desktop=prosvet-antizapret-app-AM.desktop
+protasovvpn defined=app.protasovvpn.com desktop=protasovvpn.desktop
+protocol_10 defined=protocol10 # Placeholder desktop=protocol_10-AM.desktop
+protoflow defined=com.fasteda.protoflow desktop=protoflow.desktop
+protoflow-ai defined=protoflow-ai desktop=protoflow-ai.desktop
+protoman defined=Protoman desktop=protoman.desktop
+proton-drive defined=io.github.kosidhar.ProtonDrive desktop=io.github.kosidhar.ProtonDrive.desktop
+proton-drive-sync source=binary desktop=proton-drive-sync.desktop class=proton-drive-sync
+proton-forge source=binary desktop=proton-forge-AM.desktop class=proton-forge
+protondrive-gui source=binary desktop=protondrive-gui.desktop class=protondrive-gui
+protonplus defined=com.vysp3r.ProtonPlus desktop=protonplus-AM.desktop
+protontricks defined=protontricks desktop=protontricks-AM.desktop
+protonup-qt source=binary desktop=protonup-qt-AM.desktop class=protonup-qt
+provcheck defined=provcheck-app desktop=provcheck-AM.desktop
+provenanceef2 defined=provenanceef2 desktop=io.github.imjustadudegamer.provenanceef2.desktop
+proview defined=Proview desktop=proview-AM.desktop
+proxino defined=desktop desktop=proxino-AM.desktop
+proxmarkstudio defined=proxmark-studio desktop=proxmarkstudio-AM.desktop
+proxy-master source=binary desktop=proxy-master-AM.desktop class=proxy-master
+proxy-tester defined=Vital.Proxy.Tester desktop=proxy-tester-AM.desktop
+proxya-anty source=binary desktop=- class=proxya-anty
+proxycrab defined=proxy-crab-t desktop=proxycrab-AM.desktop
+proxyman defined=Proxyman desktop=proxyman.desktop
+proxync defined=proxync-desktop desktop=proxync-AM.desktop
+prusa-slicer defined=prusa-slicer desktop=PrusaSlicer.desktop
+prusaslicer defined=prusa-slicer desktop=prusaslicer-AM.desktop
+ps2-iso-batch-renamer source=binary desktop=ps2-iso-batch-renamer-AM.desktop class=ps2-iso-batch-renamer
+ps2-pnacher source=binary desktop=ps2-pnacher-AM.desktop class=ps2-pnacher
+ps2-servers source=binary desktop=ps2-servers-AM.desktop class=ps2-servers
+ps5-ffpfs-cli source=binary desktop=ps5-ffpfs-cli-AM.desktop class=ps5-ffpfs-cli
+ps5-image-forge defined=PS5 Image Forge desktop=ps5-image-forge.desktop
+ps5-longshot source=binary desktop=ps5-longshot-AM.desktop class=ps5-longshot
+ps5-usb-formatierer source=binary desktop=ps5-usb-formatierer-AM.desktop class=ps5-usb-formatierer
+ps5-y2jb-installer defined=y2jb-installer desktop=ps5-y2jb-installer-AM.desktop
+ps5pcem defined=PS5PCEM desktop=ps5pcem.desktop
+ps5upload defined=ps5upload-desktop desktop=ps5upload-AM.desktop
+psbox-cloud-gaming defined=psbox desktop=psbox.desktop
+psf-guard defined=psf-guard desktop=psf-guard-AM.desktop
+psi+ defined=Psi-plus desktop=psi-plus.desktop
+psiche defined=it.infog.psiche.ui.WriterApp desktop=psiche.desktop
+psstpsst defined=chat.psstpsst.app desktop=chat.psstpsst.app.desktop
+pstash defined=pstash-desktop desktop=pstash-AM.desktop
+pstube defined=pstube desktop=pstube.desktop
+psvr2-driverkit source=binary desktop=psvr2-driverkit-AM.desktop class=psvr2-driverkit
+psx-spyro source=binary desktop=psx-spyro-AM.desktop class=psx-spyro
+psydoom source=binary desktop=psydoom-AM.desktop class=psydoom
+psymp3 source=binary desktop=psymp3.desktop class=psymp3
+psysonic defined=psysonic desktop=psysonic-AM.desktop
+psytags source=binary desktop=psytags-AM.desktop class=psytags
+pt2vhf-aprs-client source=binary desktop=pt2vhf-aprs-client.desktop class=pt2vhf-aprs-client
+ptyxis defined=org.gnome.Ptyxis desktop=ptyxis-AM.desktop
+pubcraft defined=io.github.dwaa1660.pubcraft desktop=io.github.dwaa1660.pubcraft.desktop
+publii defined=publii desktop=publii.desktop
+pubman defined=PubMan desktop=PubMan.desktop
+puddletag defined=puddletag desktop=puddletag-AM.desktop
+puffin defined=Puffin desktop=puffin.desktop
+pullp defined=Pullp desktop=pullp.desktop
+pullwave defined=pullwave desktop=pullwave.desktop
+pulsar defined=Pulsar desktop=pulsar.desktop
+pulsar-desktop defined=pulsar desktop=pulsar-desktop-AM.desktop
+pulsar-mouse-linux source=binary desktop=pulsar-mouse-linux-AM.desktop class=pulsar-mouse-linux
+pulse defined=Pulse desktop=pulse.desktop
+pulse-download-manager defined=Pulse desktop=pulse-download-manager.desktop
+pulseapk-core defined=pulseapk desktop=pulseapk.desktop
+pulsedns source=binary desktop=pulsedns-AM.desktop class=pulsedns
+pulsenet defined=pulsenet desktop=pulsenet-AM.desktop
+pulsern defined=dev.pulsern.desktop desktop=pulsern.desktop
+pulseview source=binary desktop=pulseview-AM.desktop class=pulseview
+punch-drunk defined=Punch-Drunk desktop=punch-drunk.desktop
+punes source=binary desktop=punes-AM.desktop class=punes
+pupnet-deploy defined=KuiperZone.PupNet desktop=zone.kuiper.pupnet.desktop
+puppetry defined=puppetry desktop=puppetry.desktop
+pure-clash defined=pure-clash desktop=pure-clash-AM.desktop
+purepan defined=PurePan desktop=purepan-AM.desktop
+puretavern defined=pure-tavern-desktop desktop=puretavern-AM.desktop
+purevox source=binary desktop=purevox.desktop class=purevox
+purffle-grab defined=PurffleGrab desktop=purfflegrab.desktop
+purinbox defined=purinbox desktop=purinbox-AM.desktop
+purlis defined=purlis-app desktop=purlis.desktop
+purpleflow defined=purpleflow desktop=purpleflow.desktop
+purr defined=purr desktop=purr-AM.desktop
+pushfps source=binary desktop=pushfps-AM.desktop class=pushfps
+pushnav source=binary desktop=pushnav-AM.desktop class=pushnav
+putiacnc defined=putiacnc desktop=io.github.tonyrh.putiacnc.desktop
+puush-qt source=binary desktop=puush-qt.desktop class=puush-qt
+puzzle-moppet source=binary desktop=puzzle-moppet-AM.desktop class=puzzle-moppet
+pvfine source=binary desktop=pvfine.desktop class=pvfine
+pxmodrim defined=PxModRim desktop=pxmodrim.desktop
+py-gpt source=binary desktop=py-gpt-AM.desktop class=py-gpt
+pyappimage defined=pyappimage desktop=pyappimage-AM.desktop
+pybient source=binary desktop=pybient-AM.desktop class=pybient
+pycharm defined=jetbrains-pycharm-ce desktop=pycharm-AM.desktop
+pycroppdf source=binary desktop=pycroppdf-AM.desktop class=pycroppdf
+pyfa source=binary desktop=pyfa-AM.desktop class=pyfa
+pyfigures source=binary desktop=pyfigures-AM.desktop class=pyfigures
+pyglossary defined=pyglossary desktop=pyglossary-AM.desktop
+pylon-player source=binary desktop=pylon-player-AM.desktop class=pylon-player
+pymacrorecord source=binary desktop=pymacrorecord-AM.desktop class=pymacrorecord
+pymss-studio defined=pymss-studio desktop=pymss-studio-AM.desktop
+pyor defined=Pyor desktop=pyor-desktop.desktop
+pyqt-aosp-rom source=binary desktop=pyqt-aosp-rom-AM.desktop class=pyqt-aosp-rom
+pyquark source=binary desktop=pyquark-AM.desktop class=pyquark
+pyrocade defined=PyroCade desktop=pyrocade.desktop
+pyrowave-streaming source=binary desktop=pyrowave-streaming-AM.desktop class=pyrowave-streaming
+pythia defined=dbcraft desktop=pythia-AM.desktop
+python source=binary desktop=python-AM.desktop class=python
+pyuploadtool source=binary desktop=pyuploadtool.desktop class=pyuploadtool
+pz-mod-launcher defined=pz-mod-manager desktop=pz-mod-launcher-AM.desktop
+pz-mod-manager defined=pzmm-app desktop=pz-mod-manager-AM.desktop
+qaddapp source=binary desktop=- class=qaddapp
+qantrip defined=ai.nekro.qantrip desktop=ai.nekro.qantrip.desktop
+qarma defined=qarma desktop=qarma-AM.desktop
+qastor defined=qastor desktop=qastor-AM.desktop
+qaterialgallery source=binary desktop=qaterialgallery-AM.desktop class=qaterialgallery
+qaterialhotreload source=binary desktop=qaterialhotreload-AM.desktop class=qaterialhotreload
+qawl defined=Qawl – Quran Reader desktop=qawl.desktop
+qbittorrent defined=qbittorrent desktop=qbittorrent-AM.desktop
+qbittorrent-enhanced defined=qbittorrent desktop=qbittorrent-enhanced-AM.desktop
+qcadesigner-e source=binary desktop=qcadesigner-e-AM.desktop class=qcadesigner-e
+qcanvasapp defined=QCanvas desktop=qcanvas.desktop
+qcut defined=QCut AI Video Editor desktop=qcut.desktop
+qdiskinfo defined=QDiskInfo desktop=qdiskinfo-AM.desktop
+qdm defined=qdm desktop=qdm-AM.desktop
+qdriverstation source=binary desktop=qdriverstation.desktop class=qdriverstation
+qelectrotech source=reverse-dns desktop=org.qelectrotech.qelectrotech.desktop class=org.qelectrotech.qelectrotech
+qemby defined=qemby desktop=qemby.desktop
+qemu defined=qemu desktop=qemu-AM.desktop
+qemu-ppc source=binary desktop=qemu-ppc-AM.desktop class=qemu-ppc
+qenna-writer defined=qenna-writer desktop=qenna-writer-AM.desktop
+qeth source=binary desktop=qeth-AM.desktop class=qeth
+qevosagent defined=QevosAgent desktop=qevosagent-desktop.desktop
+qflipper defined=qFlipper desktop=qFlipper.desktop
+qfsm source=binary desktop=qfsm.desktop class=qfsm
+qgroundcontrol defined=QGroundControl desktop=org.mavlink.qgroundcontrol.desktop
+qikqr defined=qikqr desktop=qikqr.desktop
+qimgv defined=qimgv desktop=qimgv-AM.desktop
+qingagent defined=青简 desktop=qingagent.desktop
+qingjian source=binary desktop=qingjian-AM.desktop class=qingjian
+qingzhu-buddy defined=Qingzhu Buddy desktop=workbuddy-account-manager.desktop
+qiniu-browser defined=qiniu-browser desktop=qiniu-browser-AM.desktop
