@@ -11323,6 +11323,8 @@ zen-app-manager defined=zen-app-manager desktop=zen-app-manager-AM.desktop
 zen-browser defined=zen desktop=zen-browser-AM.desktop
 zen-gate defined=zen-gate desktop=zen-gate-AM.desktop
 zen-profile defined=zen-profile desktop=zen-profile-AM.desktop
+zenity-gtk3 defined=zenity desktop=zenity-gtk3-AM.desktop
+zenkit defined=Zenkit desktop=Zenkit.desktop
 zennotes defined=ZenNotes desktop=ZenNotes.desktop
 zeno defined=Zeno desktop=Zeno.desktop
 zenoffice defined=genoffice desktop=genoffice.desktop
@@ -11336,6 +11338,7 @@ zero-limit defined=zero-limit desktop=zero-limit-AM.desktop
 zeroclaw defined=zeroclaw-desktop desktop=zeroclaw-AM.desktop
 zeroed defined=Zeroed desktop=zeroed.desktop
 zerog defined=ZeroG desktop=zerog-AM.desktop
+zeroquota defined=zeroquota desktop=zeroquota-AM.desktop
 zerotier-qt defined=zerotier-qt desktop=zerotier-qt-AM.desktop
 zerowhats defined=zerowhats desktop=zerowhats-AM.desktop
 zerror defined=zerror desktop=zerror-AM.desktop

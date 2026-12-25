@@ -11322,6 +11322,8 @@ zen-app-manager dload=81930744 install=- appimage=yes ai_file=zen-app-manager ai
 zen-browser dload=151627904 install=- appimage=yes ai_file=zen-browser ai_bytes=151627904 fuse2=no kind=AppImage
 zen-gate dload=14412280 install=- appimage=yes ai_file=zen-gate ai_bytes=14412280 fuse2=no kind=AppImage
 zen-profile dload=78813688 install=- appimage=yes ai_file=zen-profile ai_bytes=78813688 fuse2=no kind=AppImage
+zenity-gtk3 dload=17391978 install=- appimage=yes ai_file=zenity-gtk3 ai_bytes=17391978 fuse2=no kind=AppImage
+zenkit dload=115465085 install=- appimage=yes ai_file=zenkit.real ai_bytes=115465085 fuse2=yes kind=AppImage
 zennotes dload=325602338 install=- appimage=yes ai_file=zennotes ai_bytes=325602338 fuse2=no kind=AppImage
 zeno dload=313101433 install=- appimage=yes ai_file=zeno.real ai_bytes=313101433 fuse2=yes kind=AppImage
 zenoffice dload=284274493 install=- appimage=yes ai_file=zenoffice.real ai_bytes=284274493 fuse2=yes kind=AppImage
@@ -11335,6 +11337,7 @@ zero-limit dload=87972344 install=- appimage=yes ai_file=zero-limit ai_bytes=879
 zeroclaw dload=110582264 install=- appimage=yes ai_file=zeroclaw ai_bytes=110582264 fuse2=no kind=AppImage
 zeroed dload=108134108 install=- appimage=yes ai_file=zeroed.real ai_bytes=108134108 fuse2=yes kind=AppImage
 zerog dload=90552824 install=- appimage=yes ai_file=zerog ai_bytes=90552824 fuse2=no kind=AppImage
+zeroquota dload=95304184 install=- appimage=yes ai_file=zeroquota ai_bytes=95304184 fuse2=no kind=AppImage
 zerotier-qt dload=77235260 install=- appimage=yes ai_file=zerotier-qt ai_bytes=77235260 fuse2=no kind=AppImage
 zerowhats dload=83007992 install=- appimage=yes ai_file=zerowhats ai_bytes=83007992 fuse2=no kind=AppImage
 zerror dload=132752576 install=- appimage=yes ai_file=zerror.real ai_bytes=132752576 fuse2=yes kind=AppImage
