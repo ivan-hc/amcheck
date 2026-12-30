@@ -1518,7 +1518,9 @@ riplay opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_
 riseup-vpn opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 ristretto opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 rkdeveloptool-gui opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
+rleapp opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 rmdv opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
+rmg opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 rmw opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 rnote opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 ro-latam-linux opengl=no vulkan=no opengl_missing=- vulkan_missing=-

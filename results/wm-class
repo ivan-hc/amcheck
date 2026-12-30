@@ -6125,6 +6125,7 @@ namehold-wallet defined=namehold-wallet desktop=namehold-wallet-AM.desktop
 nami source=binary desktop=- class=nami
 namida defined=com.msob7y.namida desktop=namida-AM.desktop
 nanna-baby-monitor source=binary desktop=nanna-baby-monitor-AM.desktop class=nanna-baby-monitor
+nano-node source=binary desktop=- class=nano-node
 nanodesk source=binary desktop=nanodesk-AM.desktop class=nanodesk
 nanokvm-usb defined=NanoKVM-USB desktop=nanokvm-usb.desktop
 nanomuse defined=nanomuse-desktop desktop=nanomuse-desktop.desktop
@@ -8173,6 +8174,7 @@ ratiomaster-net-2-0 source=binary desktop=ratiomaster-net-2-0-AM.desktop class=r
 ratrix defined=dev.ratrix.Ratrix desktop=dev.ratrix.Ratrix.desktop
 rats-search source=binary desktop=rats-search-AM.desktop class=rats-search
 rattin-public defined=Rattin desktop=rattin-public-AM.desktop
+raum defined=raum desktop=raum-AM.desktop
 raven-nest defined=Nest desktop=nest.desktop
 raven-reader defined=Raven Reader desktop=raven-reader.desktop
 ravenswatchmodmanager source=binary desktop=ravenswatchmodmanager-AM.desktop class=ravenswatchmodmanager
@@ -8456,9 +8458,12 @@ rivet source=binary desktop=rivet-AM.desktop class=rivet
 riwaq-reader defined=Riwaq desktop=riwaq-reader-AM.desktop
 rizzo-pii defined=app desktop=rizzo-pii-AM.desktop
 rkdeveloptool-gui source=reverse-dns desktop=io.github.gahingwoo.rkdeveloptool_gui.desktop class=io.github.gahingwoo.rkdeveloptool_gui
+rkdevtool defined=rkdevtool desktop=rkdevtool-AM.desktop
+rleapp defined=rleapp desktop=rleapp-AM.desktop
 rma defined=openremote-ui-desktop desktop=rma-AM.desktop
 rmdv source=binary desktop=rmdv.desktop class=rmdv
 rme-control-gui defined=rme-babyface-control desktop=rme-control-gui-AM.desktop
+rmg defined=com.github.Rosalie241.RMG desktop=rmg-AM.desktop
 rms-memory-mcp defined=rms-memory-gui desktop=rms-memory-mcp-AM.desktop
 rms-threads-assistant-public defined=rms-threads-assistant desktop=rms-threads-assistant-public-AM.desktop
 rmw defined=rmw desktop=rmw-AM.desktop
@@ -9263,6 +9268,7 @@ speaktype defined=SpeakType desktop=speaktype-AM.desktop
 speaky-miniplayer defined=Speaky MiniPlayer desktop=speaky-miniplayer.desktop
 spec2doc defined=spec2doc_app desktop=spec2doc-AM.desktop
 speclink defined=speclink-desktop desktop=speclink-AM.desktop
+specshell defined=io.github.specarchitect.specshell desktop=io.github.specarchitect.specshell.desktop
 specter-ai defined=Specter AI desktop=specter-ai.desktop
 spectra defined=Spectra desktop=spectra-AM.desktop
 spectra-pdf defined=spectrapdf desktop=spectrapdf.desktop

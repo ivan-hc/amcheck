@@ -6124,6 +6124,7 @@ namehold-wallet dload=94931448 install=- appimage=yes ai_file=namehold-wallet ai
 nami dload=9183384 install=9191568 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
 namida dload=155369672 install=- appimage=yes ai_file=namida ai_bytes=155369672 fuse2=no kind=AppImage
 nanna-baby-monitor dload=114470688 install=- appimage=yes ai_file=nanna-baby-monitor ai_bytes=114470688 fuse2=no kind=AppImage
+nano-node dload=19332371 install=64146059 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 nanodesk dload=43989496 install=- appimage=yes ai_file=nanodesk ai_bytes=43989496 fuse2=no kind=AppImage
 nanokvm-usb dload=127783091 install=- appimage=yes ai_file=nanokvm-usb.real ai_bytes=127783091 fuse2=yes kind=AppImage
 nanomuse dload=324206026 install=- appimage=yes ai_file=nanomuse.real ai_bytes=324206026 fuse2=yes kind=AppImage
@@ -8172,6 +8173,7 @@ ratiomaster-net-2-0 dload=18663928 install=- appimage=yes ai_file=ratiomaster-ne
 ratrix dload=35416568 install=- appimage=yes ai_file=ratrix ai_bytes=35416568 fuse2=no kind=AppImage
 rats-search dload=64203256 install=- appimage=yes ai_file=rats-search ai_bytes=64203256 fuse2=no kind=AppImage
 rattin-public dload=322591224 install=- appimage=yes ai_file=rattin-public ai_bytes=322591224 fuse2=no kind=AppImage
+raum dload=83007992 install=- appimage=yes ai_file=raum ai_bytes=83007992 fuse2=no kind=AppImage
 raven-nest dload=254905342 install=- appimage=yes ai_file=raven-nest.real ai_bytes=254905342 fuse2=yes kind=AppImage
 raven-reader dload=154184521 install=- appimage=yes ai_file=raven-reader.real ai_bytes=154184521 fuse2=yes kind=AppImage
 ravenswatchmodmanager dload=146819576 install=- appimage=yes ai_file=ravenswatchmodmanager ai_bytes=146819576 fuse2=no kind=AppImage
@@ -8455,9 +8457,12 @@ rivet dload=141706432 install=- appimage=yes ai_file=rivet.real ai_bytes=1417064
 riwaq-reader dload=93764088 install=- appimage=yes ai_file=riwaq-reader ai_bytes=93764088 fuse2=no kind=AppImage
 rizzo-pii dload=1450400248 install=- appimage=yes ai_file=rizzo-pii ai_bytes=1450400248 fuse2=no kind=AppImage
 rkdeveloptool-gui dload=48970232 install=- appimage=yes ai_file=rkdeveloptool-gui ai_bytes=48970232 fuse2=no kind=AppImage
+rkdevtool dload=87132664 install=- appimage=yes ai_file=rkdevtool ai_bytes=87132664 fuse2=no kind=AppImage
+rleapp dload=67504632 install=- appimage=yes ai_file=rleapp ai_bytes=67504632 fuse2=no kind=AppImage
 rma dload=117844472 install=- appimage=yes ai_file=rma ai_bytes=117844472 fuse2=no kind=AppImage
 rmdv dload=35636416 install=- appimage=yes ai_file=rmdv.real ai_bytes=35636416 fuse2=yes kind=AppImage
 rme-control-gui dload=108820984 install=- appimage=yes ai_file=rme-control-gui ai_bytes=108820984 fuse2=no kind=AppImage
+rmg dload=174995960 install=- appimage=yes ai_file=rmg ai_bytes=174995960 fuse2=no kind=AppImage
 rms-memory-mcp dload=137832952 install=- appimage=yes ai_file=rms-memory-mcp ai_bytes=137832952 fuse2=no kind=AppImage
 rms-threads-assistant-public dload=94341624 install=- appimage=yes ai_file=rms-threads-assistant-public ai_bytes=94341624 fuse2=no kind=AppImage
 rmw dload=7259343 install=- appimage=yes ai_file=rmw ai_bytes=7259343 fuse2=no kind=AppImage
@@ -9262,6 +9267,7 @@ speaktype dload=88975864 install=- appimage=yes ai_file=speaktype ai_bytes=88975
 speaky-miniplayer dload=79468399 install=- appimage=yes ai_file=speaky-miniplayer.real ai_bytes=79468399 fuse2=yes kind=AppImage
 spec2doc dload=88517112 install=- appimage=yes ai_file=spec2doc ai_bytes=88517112 fuse2=no kind=AppImage
 speclink dload=100776440 install=- appimage=yes ai_file=speclink ai_bytes=100776440 fuse2=no kind=AppImage
+specshell dload=125670957 install=- appimage=yes ai_file=specshell.real ai_bytes=125670957 fuse2=yes kind=AppImage
 specter-ai dload=181257980 install=- appimage=yes ai_file=specter-ai.real ai_bytes=181257980 fuse2=yes kind=AppImage
 spectra dload=50653688 install=- appimage=yes ai_file=spectra ai_bytes=50653688 fuse2=no kind=AppImage
 spectra-pdf dload=744548856 install=- appimage=yes ai_file=spectra-pdf ai_bytes=744548856 fuse2=no kind=AppImage
