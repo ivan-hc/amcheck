@@ -10824,6 +10824,7 @@ wayland defined=Wayland desktop=Wayland.desktop
 waypaper-engine defined=waypaper-engine desktop=waypaper-engine-bin.desktop
 waypoint defined=Waypoint desktop=waypoint.desktop
 wayswitch source=binary desktop=wayswitch-AM.desktop class=wayswitch
+wayvr source=binary desktop=wayvr-AM.desktop class=wayvr
 waywallen defined=org.waywallen.waywallen desktop=waywallen-AM.desktop
 wazo-desktop defined=Wazo Desktop desktop=wazo-desktop.desktop
 we-bluetooth-le-terminal defined=we-bluetooth-le-terminal desktop=we-bluetooth-le-terminal.desktop
@@ -10984,6 +10985,22 @@ wizardry-1-cht source=binary desktop=wizardry-1-cht-AM.desktop class=wizardry-1-
 wizestream defined=WizeStream Desktop desktop=WizeStream Desktop.desktop
 wiznoteplus defined=WizNotePlus desktop=wiznote.desktop
 wj-markdown-editor defined=wj-markdown-editor desktop=wj-markdown-editor.desktop
+wkp source=binary desktop=- class=wkp
+wlapse defined=wlapse desktop=wlapse-AM.desktop
+wled-gui defined=WLED desktop=wled-gui.desktop
+wled-toy defined=wledtoy desktop=wled-toy-AM.desktop
+wlib defined=wlib desktop=wlib-AM.desktop
+wljs-notebook defined=wljs-notebook desktop=wljs-notebook.desktop
+wmap defined=wmap desktop=wmap-AM.desktop
+wmimo defined=wmimo desktop=wmimo-AM.desktop
+wmux defined=wmux desktop=wmux-AM.desktop
+wnr defined=wnr desktop=wnr.desktop
+woeusb-ng defined=woeusb-ng desktop=woeusb-ng-AM.desktop
+wondershot defined=wondershot desktop=wondershot-AM.desktop
+wondersuite-ai-bug-bounty defined=wondersuite desktop=wondersuite-ai-bug-bounty-AM.desktop
+wonderwall defined=WonderWall desktop=wonderwall-AM.desktop
+woof-doom defined=io.github.fabiangreffrath.woof desktop=io.github.fabiangreffrath.woof.desktop
+woohoo-flight-school defined=woohoo-flight-school desktop=woohoo-flight-school-AM.desktop
 wootility defined=Wootility desktop=wootility.desktop
 wooting-analog-midi source=binary desktop=wooting-analog-midi.desktop class=wooting-analog-midi
 wootomation source=binary desktop=wootomation.desktop class=wootomation
