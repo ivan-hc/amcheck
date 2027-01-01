@@ -5,10 +5,12 @@
 0xchat-app-main defined=0xchat desktop=oxchat_app_main.desktop
 0xfx defined=0xfx desktop=0xfx.desktop
 0xsynth defined=0xsynth desktop=0xsynth-AM.desktop
+1-play defined=bbm-tube desktop=1-play-AM.desktop
 121gw-open-firmware defined=121gw-companion desktop=121gw-open-firmware-AM.desktop
 12to11 defined=12to11 desktop=12to11-AM.desktop
 1aivault defined=1AIVault desktop=1aivault-AM.desktop
 1devtool defined=1DevTool desktop=1devtool.desktop
+1devtool-native defined=1devtool-native desktop=1devtool-native-AM.desktop
 2048plus defined=love desktop=2048plus-AM.desktop
 20x defined=20x desktop=20x.desktop
 2fac defined=totp-vault desktop=2fac-AM.desktop
@@ -73,6 +75,7 @@ actiona defined=actiona desktop=actiona-AM.desktop
 actioneer-gtk defined=me.spaceinbox.actioneer desktop=me.spaceinbox.actioneer.desktop
 activitywatch defined=aw-qt desktop=activitywatch-AM.desktop
 actual defined=Actual desktop=actual.desktop
+acvx defined=acvx desktop=acvx-AM.desktop
 ada defined=Ada desktop=ada-app.desktop
 adawat defined=adawat desktop=adawat.desktop
 adbkit defined=com.drenzzz.adbkit desktop=com.drenzzz.adbkit.desktop
@@ -80,6 +83,8 @@ ade defined=ade-desktop desktop=ade-desktop.desktop
 ade-terminal defined=better-terminal desktop=ade-terminal-AM.desktop
 adelie defined=Adelie desktop=adelie.desktop
 adeorq defined=adeorq desktop=adeorq-AM.desktop
+adept-science defined=ADEPT Science desktop=adept-science.desktop
+adf defined=ADF Studio desktop=adf-studio.desktop
 adiman source=binary desktop=Adiman.desktop class=adiman
 adm defined=ADM-Go desktop=adm-AM.desktop
 adminlr defined=ADMINLR desktop=adminlr-desktop.desktop
@@ -93,9 +98,11 @@ advanced-rest-client defined=AdvancedRestClient desktop=advanced-rest-client.des
 adventuremods defined=io.github.astrovm.AdventureMods desktop=adventuremods-AM.desktop
 aegis defined=Aegis desktop=aegis.desktop
 aegisub defined=aegisub desktop=aegisub-AM.desktop
+aeri defined=ytm-rs desktop=ytm-rs.desktop
 aero-sync defined=aerosync desktop=AppRun.desktop
 aerofoil defined=AerofoilX desktop=aerofoil-AM.desktop
 aeroftp defined=aeroftp desktop=AeroFTP.desktop
+aerotest defined=AeroTest desktop=aerotest-desktop.desktop
 aes-lacrima defined=AES_Lacrima desktop=aes-lacrima.desktop
 aether defined=aether desktop=aether-AM.desktop
 aether-gui defined=aether-gui desktop=aether-gui-AM.desktop
@@ -126,6 +133,7 @@ agent-campus defined=Agent Campus desktop=agent-campus-desktop.desktop
 agent-comm-hub defined=agent-comm-hub-app desktop=agent-comm-hub-AM.desktop
 agent-console defined=agent-console desktop=agent-console-AM.desktop
 agent-desktop defined=Agent Desktop desktop=agent-desktop.desktop
+agent-dispatch defined=dispatch desktop=dispatch.desktop
 agent-durbar defined=agent-durbar desktop=agent-durbar.desktop
 agent-farm defined=Agent Farm desktop=agent-farm.desktop
 agent-garrett defined=agent-garrett desktop=agent-garrett-AM.desktop
@@ -228,6 +236,7 @@ aichat-ui defined=AIUI desktop=aiui.desktop
 aicoder defined=aicoder desktop=aicoder-AM.desktop
 aicoder-session-viewer defined=aicoder-session-viewer desktop=aicoder-session-viewer-AM.desktop
 aicodeswitch defined=AI Code Switch desktop=aicodeswitch.desktop
+aicsiy defined=aicsiy desktop=aicsiy.desktop
 aictionary defined=aictionary-re desktop=aictionary-AM.desktop
 aideagent defined=AideAgent desktop=aideagent-desktop.desktop
 aiden-agent defined=com.sambitcreate.aiden-agent desktop=com.sambitcreate.aiden-agent.desktop
@@ -249,6 +258,7 @@ aio-hub defined=aiohub desktop=aio-hub-AM.desktop
 aio-proxy defined=aio-proxy-desktop desktop=aio-proxy-desktop.desktop
 aio-webtoon-downloader defined=AIO Downloader desktop=aio-downloader-ui.desktop
 aioffice defined=aioffice desktop=aioffice.desktop
+aionios-native defined=aionios desktop=aionios-native-AM.desktop
 aipixel defined=aipixel desktop=aipixel-AM.desktop
 aipointer defined=AIPointer desktop=aipointer.desktop
 aiprompts defined=PromptManager desktop=aiprompts-AM.desktop
@@ -276,6 +286,7 @@ ak820-linux defined=ak820 desktop=ak820.desktop
 aka defined=aka desktop=aka-AM.desktop
 akasha defined=akasha desktop=akasha-AM.desktop
 akhenaten defined=akhenaten desktop=akhenaten-AM.desktop
+akp153-studio defined=AKP153Studio desktop=akp153-studio.desktop
 aktar defined=Aktar desktop=aktar-AM.desktop
 akuse defined=akuse desktop=akuse-beta.desktop
 al-muqri defined=al-muqri desktop=al-muqri-AM.desktop
@@ -300,6 +311,7 @@ alien-rpg defined=Alien RPG Tools desktop=alien-rpg-tools.desktop
 alien-tec-ui defined=Alien-Tec-UI desktop=alien-tec-ui.desktop
 alienation defined=alienation desktop=io.github.saulob.alienation_pc.desktop
 alienresurrection-recompilation defined=AlienResurrectionRecompilation desktop=alienresurrection-recompilation-AM.desktop
+alienstudio defined=alienstudio desktop=alienstudio-AM.desktop
 alike-studio defined=Alike Studio 2D desktop=alike.desktop
 alike-studio-2d defined=Alike Studio 2D desktop=alike.desktop
 all-internet-download-manager defined=aidm desktop=all-internet-download-manager-AM.desktop
@@ -310,6 +322,7 @@ alma defined=alma desktop=alma-AM.desktop
 almojarife defined=El Almojarife desktop=almojarife-desktop.desktop
 aloe defined=zen-pdf desktop=aloe-AM.desktop
 alolite defined=alolite-desktop desktop=alolite-AM.desktop
+alook defined=alook-desktop desktop=alook-AM.desktop
 aloud defined=app desktop=aloud-AM.desktop
 alpaka-desktop defined=alpaka-desktop desktop=alpaka-desktop-AM.desktop
 alpha defined=Alpha desktop=alpha.desktop
@@ -322,6 +335,7 @@ alterego-desktopassistant defined=alter-ego desktop=alterego-desktopassistant-AM
 altersend defined=AlterSend desktop=altersend.desktop
 altgo defined=altgo desktop=altgo-AM.desktop
 althar defined=althar desktop=althar.desktop
+altirrasdl defined=altirra desktop=altirrasdl-AM.desktop
 altitude defined=Altitude - Metrix Wallet desktop=altitude-metrix-wallet.desktop
 altrady defined=Altrady desktop=altrady.desktop
 alttp-dx defined=alttp-dx desktop=alttp-dx-AM.desktop
@@ -389,9 +403,11 @@ animashooter-junior defined=AnimaShooterJunior desktop=animashooter-junior-AM.de
 animashooter-pioneer defined=AnimaShooterPioneer desktop=animashooter-pioneer-AM.desktop
 animathio defined=animathio desktop=animathio-AM.desktop
 anime-cursor defined=anime-cursor-backend desktop=anime-cursor-AM.desktop
+animecaos defined=AnimeCaos desktop=animecaos-AM.desktop
 animecix defined=tr.com.animecix desktop=animecix-AM.desktop
 animecoin defined=default desktop=animecoin-AM.desktop
 animeko defined=animeko desktop=animeko-AM.desktop
+animeontrack defined=aot-scaffold desktop=animeontrack-AM.desktop
 animepahe-dl defined=animepahe-dl desktop=animepahe-dl-AM.desktop
 animevault defined=AnimeVault desktop=animevault.desktop
 animo defined=animo-desktop desktop=animo-AM.desktop
@@ -419,6 +435,7 @@ anora defined=app.anora.desktop desktop=anora.desktop
 another defined=Another desktop=another-AM.desktop
 another-one defined=another-one desktop=another-one-AM.desktop
 another-redis-desktop-manager defined=Another Redis Desktop Manager desktop=another-redis-desktop-manager.desktop
+anotherletsgorecomp defined=tk.weslie.AnotherLetsGoRecomp desktop=anotherletsgorecomp-AM.desktop
 anothervaporauth defined=ava desktop=anothervaporauth-AM.desktop
 anql defined=ANQL desktop=anql-AM.desktop
 ansel defined=ansel desktop=photos.ansel.Ansel.desktop
@@ -466,6 +483,8 @@ anyvector defined=io.github.toim22.AnyVector desktop=anyvector-AM.desktop
 anywhereai defined=AnywhereAI desktop=anywhereai-desktop.desktop
 anzeigenchef defined=anzeigenchef desktop=anzeigenchef-AM.desktop
 aobana defined=Aobana desktop=aobana.desktop
+aoer defined=aoer desktop=aoer-AM.desktop
+aorta defined=Aorta desktop=io.github.aarushvan.Aorta.desktop
 aperant defined=Aperant desktop=aperant.desktop
 apertrust defined=org.apertrust.Apertrust.Nightly desktop=apertrust-AM.desktop
 apex-kube-manager defined=apex-kube-manager desktop=apex-kube-manager-AM.desktop
@@ -495,6 +514,7 @@ apollo-patcher defined=io.github.bucanero.apollo_patcher desktop=apollo-patcher-
 app-hub defined=app-hub desktop=app-hub-AM.desktop
 app-outlet defined=App Outlet desktop=app-outlet.desktop
 apparition defined=Apparition desktop=apparition-AM.desktop
+appcord defined=appcord desktop=appcord-AM.desktop
 appemulon defined=appemulon desktop=appemulon-AM.desktop
 appflowy defined=AppFlowy desktop=appflowy-AM.desktop
 appglider defined=io.github.vyrnexis.AppGlider desktop=appglider.desktop
@@ -516,6 +536,7 @@ appimg source=binary desktop=- class=appimg
 appinstall source=binary desktop=- class=appinstall
 appium-inspector defined=io.appium.inspector desktop=appium-inspector.desktop
 apple-health-pro defined=healthpro desktop=healthpro.desktop
+apple-music-rust defined=apple-music-rust desktop=apple-music-rust-AM.desktop
 apple-pickup-watcher defined=apw-app desktop=apple-pickup-watcher-AM.desktop
 apple-store-inventory-monitor defined=guodao-radar desktop=apple-store-inventory-monitor-AM.desktop
 applio-app defined=applio-desktop desktop=applio-app-AM.desktop
@@ -524,6 +545,7 @@ appman-gui defined=io.github.appman_gui desktop=appman-gui-AM.desktop
 appmanager defined=com.github.AppManager desktop=appmanager-AM.desktop
 apps2samsung defined=Apps2Samsung desktop=apps2samsung.desktop
 appubot defined=appubot desktop=appubot.desktop
+appy-music defined=appy-music desktop=appy-music.desktop
 aprsmap defined=aprsmap desktop=aprsmap-AM.desktop
 aps-generator defined=APS-Generator desktop=APS-Generator.desktop
 aptakube defined=aptakube desktop=aptakube-AM.desktop
@@ -536,6 +558,7 @@ aquilum defined=aquilum-app desktop=aquilum-AM.desktop
 aqw-lodestar defined=AQW Lodestar desktop=aqw-lodestar.desktop
 ar-recomp defined=ActRaiserRecompBuilderWebView desktop=ActRaiserRecompBuilder.desktop
 aranym defined=aranym-jit desktop=aranym-AM.desktop
+arbora defined=arbora desktop=arbora-AM.desktop
 arc-chain defined=arc-desktop desktop=arc-chain-AM.desktop
 arc-studio defined=arc-studio-desktop desktop=arc-studio-AM.desktop
 arcade-gdx defined=arcadegdx desktop=arcade-gdx-AM.desktop
@@ -584,6 +607,7 @@ armsindex defined=armsindex desktop=armsindex-AM.desktop
 armsnes defined=arq_snes desktop=armsnes-AM.desktop
 arocrypt defined=AroCrypt desktop=arocrypt.desktop
 arokiyam-app defined=Arokiyam desktop=arokiyam.desktop
+arqnes defined=arq_nes desktop=arqnes-AM.desktop
 arrowdl defined=DownZemAll desktop=arrowdl-AM.desktop
 arroxy defined=com.arroxy.app desktop=com.arroxy.app.desktop
 ars-magica-character-generator defined=arm-app desktop=ars-magica-character-generator-AM.desktop
@@ -620,6 +644,7 @@ asgardex defined=com.asgardex.Asgardex desktop=asgardex.desktop
 ashigaru-desktop defined=Ashigaru desktop=Ashigaru.desktop
 ashirt defined=ashirt desktop=ashirt-AM.desktop
 ashlr-md defined=md-opener desktop=ashlr-md-AM.desktop
+asis defined=asis-music desktop=asis-AM.desktop
 asm-emulator defined=RenASM desktop=asm-emulator-AM.desktop
 asone defined=io.github.lucasterg.AsOne desktop=io.github.lucasterg.AsOne.desktop
 aspect defined=aspect desktop=aspect-AM.desktop
@@ -652,12 +677,14 @@ astrsk defined=astrsk desktop=electron.desktop
 astudio defined=AStudio desktop=astudio.desktop
 asunder defined=Asunder desktop=asunder-AM.desktop
 asura defined=Asura desktop=sh.asura.desktop
+asuras-wrath-recomp defined=asura_wrath_recomp desktop=asuras-wrath-recomp-AM.desktop
 asusdisplay defined=asusdisplay desktop=asusdisplay.desktop
 asyar defined=asyar desktop=asyar-AM.desktop
 atacut-free-video-editor defined=ATACUT desktop=atacut.desktop
 atari800 defined=atari800 desktop=atari800-AM.desktop
 atech-atelier defined=Atech Atelier desktop=dev.atech.Atelier.desktop
 atelier defined=atelier desktop=atelier-AM.desktop
+atermio defined=atermio desktop=atermio-AM.desktop
 athas defined=Athas desktop=Athas.desktop
 athen defined=athen-app desktop=athen-AM.desktop
 athena defined=ATHENA desktop=context-workspace-client.desktop
@@ -698,6 +725,7 @@ audiomoth-time-app defined=AudioMoth-Time desktop=audiomoth-time.desktop
 audiomoth-usb-microphone-app defined=AudioMoth-Mic desktop=audiomoth-mic.desktop
 audion defined=Audion desktop=audion-AM.desktop
 audionaut defined=Audionaut desktop=audionaut.desktop
+audiorelaysharp defined=AudioRelaySharp desktop=AudioRelaySharp.desktop
 audiorestorationvst defined=vrs desktop=audiorestorationvst-AM.desktop
 audiosync defined=audiosync-tauri desktop=audiosync-AM.desktop
 augur defined=Augur desktop=augur.desktop
@@ -727,6 +755,7 @@ auto-backpork defined=Auto-Backpork desktop=auto-backpork-AM.desktop
 auto-claude defined=Auto-Claude desktop=auto-claude-ui.desktop
 auto-wall defined=Auto-Wall desktop=Auto-Wall.desktop
 autoapply defined=AutoApply desktop=autoapply.desktop
+autobahn defined=autobahn_desktop desktop=autobahn-AM.desktop
 autobyteus-workspace defined=AutoByteus desktop=autobyteus.desktop
 autochart defined=Autochart desktop=Autochart.desktop
 autodock defined=autodock-desktop desktop=autodock-AM.desktop
@@ -735,6 +764,7 @@ autoglm-gui defined=AutoGLM GUI desktop=autoglm-gui.desktop
 autojob defined=jobloop desktop=jobloop.desktop
 automaker defined=Automaker desktop=automaker.desktop
 automarker-clay defined=com.acrilique.automarker desktop=automarker-clay-AM.desktop
+automatastudio defined=AutomataStudio desktop=automatastudio.desktop
 autopilotv defined=AutopilotV desktop=autopilotv.desktop
 autoptz defined=AutoPTZ desktop=autoptz-AM.desktop
 autoremesher defined=autoremesher desktop=autoremesher-AM.desktop
@@ -745,8 +775,10 @@ autosubsync defined=AutoSubSync desktop=AutoSubSync.desktop
 autotiler defined=autotiler desktop=autotiler-AM.desktop
 autotitrator-free defined=tcontroller-app desktop=autotitrator-free-AM.desktop
 autowright defined=ai.autowright.app desktop=ai.autowright.app.desktop
+autra defined=autosar-config-desktop desktop=autra-AM.desktop
 ava-nevis defined=avanevis desktop=avanevis.desktop
 avantgarde defined=AvantGarde desktop=zone.kuiper.avantgarde.desktop
+avatar-openrf defined=avatar-openrx desktop=avatar-openrf-AM.desktop
 avdl defined=avdl desktop=avdl-AM.desktop
 aventuras defined=aventura desktop=aventuras-AM.desktop
 aviateur defined=aviateur desktop=aviateur-AM.desktop
@@ -794,6 +826,7 @@ backspn defined=Backspn desktop=backspn-AM.desktop
 backstage defined=backstage desktop=backstage-AM.desktop
 backtickle defined=backtickle desktop=backtickle-AM.desktop
 badlion defined=Badlion Client desktop=BadlionClient.desktop
+bagscan defined=BagScan desktop=bagscan-AM.desktop
 bah-browser defined=Bah desktop=bah-browser.desktop
 bahnsparer defined=de.bahnsparer.app desktop=de.bahnsparer.app.desktop
 baijimangaviewer defined=baiji-manga-viewer desktop=baijimangaviewer-AM.desktop
@@ -831,6 +864,8 @@ barnacal defined=Barnacal desktop=barnacal.desktop
 barrel defined=barrel desktop=barrel-AM.desktop
 bartleby defined=bartleby desktop=bartleby-AM.desktop
 basa defined=dev.basa.Basa desktop=basa-AM.desktop
+basalt-desktop defined=BasaltDesktop desktop=BasaltDesktop.desktop
+basalt-forge defined=dev.giveen.basalt-forge desktop=basalt-forge.desktop
 basalt-launcher defined=basalt-launcher desktop=basalt-launcher-AM.desktop
 basecamp defined=basecamp-linux desktop=basecamp-AM.desktop
 basecraft defined=BaseCraft desktop=basecraft.desktop
@@ -842,12 +877,15 @@ basilisk defined=Basilisk desktop=basilisk.desktop
 basilisk2 defined=BasiliskII desktop=basilisk2-AM.desktop
 basiliskii defined=Basilisk II desktop=basiliskii-AM.desktop
 bastyon defined=pocketnet desktop=bastyon.desktop
+basychess defined=BasyChess desktop=basychess.desktop
 basyx-studio defined=BaSyx Studio desktop=studio.desktop
 bat source=binary desktop=- class=bat
 bat-desktop defined=bat desktop=bat-desktop-AM.desktop
 bat-extras source=binary desktop=- class=bat-extras
 batch-explorer defined=BatchExplorer desktop=batch-explorer.desktop
+batman-nes-recomp defined=batman-nes desktop=batman-nes-recomp-AM.desktop
 batorrent defined=batorrent desktop=batorrent-AM.desktop
+batterynotifier defined=BatteryNotifier desktop=BatteryNotifier.desktop
 battle-at-antares defined=io.github.crono141.battle-at-antares desktop=battle-at-antares-AM.desktop
 battlearenatoshindenrecomp defined=io.github.mstan.BattleArenaToshindenRecomp desktop=battlearenatoshindenrecomp-AM.desktop
 battlefield-1943-bc-recompilation defined=BF1943 Launcher desktop=battlefield-launcher.desktop
@@ -867,6 +905,7 @@ bazecor defined=Bazecor desktop=bazecor-AM.desktop
 bb defined=bb Nightly desktop=bb-nightly.desktop
 bbdump defined=bbdump desktop=bbdump.desktop
 bbg defined=Baiyuanneko's Blog Generator desktop=bbg.desktop
+bbm-tube defined=bbm-tube desktop=bbm-tube-AM.desktop
 bbport defined=bbport desktop=bbport.desktop
 bbt defined=bbt desktop=bbt-AM.desktop
 bcashjr-wallet defined=com.bcashjrwallet desktop=com.bcashjrwallet.desktop
@@ -885,12 +924,14 @@ beambench defined=beambench-tauri desktop=beambench-AM.desktop
 beamdeck defined=BeamDeck desktop=beamdeck.desktop
 beamng-earth defined=io.github.tecnagamer.beamng_earth desktop=beamng-earth-AM.desktop
 beamscope defined=Antenna Array Analysis desktop=antenna-array-analysis.desktop
+beamsen defined=beamsen desktop=beamsen-AM.desktop
 beandesk defined=BeanDesk desktop=beandesk-AM.desktop
 beardgit defined=beardgit desktop=beardgit-AM.desktop
 bearings defined=com.kamsiob.bearings desktop=com.kamsiob.bearings.desktop
 bearly defined=Bearly desktop=bearly.desktop
 bearpaw defined=bearpaw-desktop desktop=bearpaw-AM.desktop
 beat-data-generator defined=beat-data-generator desktop=beat-data-generator.desktop
+beatbangerauto-rework defined=BeatBangerAuto desktop=beatbangerauto-rework-AM.desktop
 beatboss defined=beatboss desktop=beatboss.desktop
 beatbyte defined=beatbyte desktop=beatbyte-AM.desktop
 beatconnect-client defined=Beatconnect Client desktop=beatconnect_client.desktop
@@ -922,6 +963,7 @@ bene defined=bene-app desktop=bene-AM.desktop
 berserkerquake2 defined=io.github.tx00100xt.BerserkerQuake2 desktop=berserkerquake2-AM.desktop
 bespok3d-desktop defined=Bespok3d Staging desktop=bespok3d.desktop
 besprited defined=besprited desktop=besprited.desktop
+betaflight defined=betaflight-app desktop=betaflight-AM.desktop
 betaflightassistant defined=betaflight-app desktop=betaflightassistant-AM.desktop
 better-agent-terminal defined=bat-server desktop=better-agent-terminal-AM.desktop
 better-code defined=BetterCode desktop=bettercode-desktop.desktop
@@ -950,6 +992,7 @@ bezique defined=bezique desktop=bezique-AM.desktop
 bforartists defined=Bforartists desktop=bforartists-AM.desktop
 bgsd defined=BGSD desktop=bgsd.desktop
 bhai defined=bhai desktop=bhai-AM.desktop
+bianca defined=dq5 desktop=bianca-AM.desktop
 bibavpn defined=bibavpn-desktop desktop=bibavpn-AM.desktop
 bibiocr defined=bibiocr desktop=bibiocr-AM.desktop
 bible-song-pro-studio defined=Bible Song Pro Studio desktop=bible-song-pro-studio.desktop
@@ -964,6 +1007,7 @@ bidsheet defined=BidSheet desktop=bidsheet.desktop
 biflow defined=BiFlow desktop=biflow-AM.desktop
 bifrost defined=bifrost-desktop desktop=bifrost-AM.desktop
 bifrost-emu defined=bifrost-installer desktop=bifrost-emu-AM.desktop
+bifrost-ro defined=Bifrost desktop=bifrost-launcher.desktop
 big-star-editor defined=bigstar desktop=bigstar.desktop
 bigbud defined=bigbud desktop=bigbud.desktop
 bigcode defined=bigcode desktop=bigcode.desktop
@@ -1016,6 +1060,7 @@ bitwarden defined=bitwarden desktop=bitwarden.desktop
 bitwig-theme-manager defined=bitwig-theme-manager desktop=bitwig-theme-manager-AM.desktop
 biu defined=Biu desktop=Biu.desktop
 biying defined=biying desktop=biying-AM.desktop
+bizlink defined=bizlink desktop=bizlink-AM.desktop
 bk source=binary desktop=- class=bk
 bk-study-desk defined=BKStudyDesk desktop=BKStudyDesk.desktop
 black-chocobo defined=io.github.sithlord48.blackchocobo desktop=black-chocobo-AM.desktop
@@ -1052,11 +1097,14 @@ blockbench defined=net.blockbench.blockbench desktop=net.blockbench.blockbench.d
 blockheads defined=blockheads-pc desktop=blockheads-AM.desktop
 blocksbeyondthestars defined=BlocksBeyondTheStars desktop=BlocksBeyondTheStars.desktop
 blockstream-green defined=Blockstream desktop=blockstream-green-AM.desktop
+blockwright defined=io.github.accidental_expert.Blockwright desktop=io.github.accidental_expert.Blockwright.desktop
 blog2epub defined=blog2epub desktop=blog2epub-AM.desktop
 blogly defined=Blogly desktop=blogly.desktop
 bloks defined=Bloks desktop=bloks-desktop.desktop
 bloks-agent defined=Bloks desktop=bloks.desktop
+blood-office defined=blood-office desktop=blood-office-AM.desktop
 bloodborne-android-rebuild-tool defined=bb-recomp desktop=bloodborne-android-rebuild-tool-AM.desktop
+bloodlust defined=io.github.yappologistic.BloodLust desktop=bloodlust-AM.desktop
 bloomee source=binary desktop=bloomee-AM.desktop class=bloomee
 bloomrpc defined=BloomRPC desktop=bloomrpc.desktop
 bloret-launcher defined=bloret-launcher desktop=bloret-launcher-AM.desktop
@@ -1070,6 +1118,7 @@ blue-nebula defined=blue-nebula desktop=blue-nebula-AM.desktop
 blueglow defined=BlueGlow desktop=blueglow-AM.desktop
 bluelink-refresh-token defined=BluelinkTokenGenerator desktop=bluelink-refresh-token-AM.desktop
 bluenostr defined=desktop desktop=bluenostr-AM.desktop
+blueorb defined=BlueOrb desktop=blueorb-AM.desktop
 blueprint defined=blueprint-studio desktop=blueprint-AM.desktop
 bluetuith source=binary desktop=- class=bluetuith
 bluewake defined=BlueWake desktop=bluewake-AM.desktop
@@ -1091,6 +1140,7 @@ boilr source=binary desktop=boilr-AM.desktop class=boilr
 boite-legacy defined=boite desktop=boite-legacy-AM.desktop
 bokuchi defined=bokuchi desktop=bokuchi-AM.desktop
 boladao defined=boladao desktop=boladao-AM.desktop
+bolttorrent defined=bolttorrent desktop=bolttorrent.desktop
 bombermanonlinerecomp defined=Bomberman Online Launcher desktop=bomberman-online-launcher.desktop
 bongo-cat-next defined=BongoCat Next desktop=bongo-cat-next-AM.desktop
 bongocat source=binary desktop=bongocat-AM.desktop class=bongocat
@@ -1098,6 +1148,7 @@ bonnextminecraftlauncher-rust defined=bonnext desktop=bonnextminecraftlauncher-r
 boo-chat-tw defined=BooChat desktop=boochat-tw.desktop
 boofer defined=boofer desktop=boofer-AM.desktop
 book-en defined=book-en desktop=book-en-AM.desktop
+book-haven defined=Book Haven desktop=book-haven.desktop
 book-manager defined=Book Manager desktop=book-manager.desktop
 bookdb defined=BookDB desktop=bookdb-AM.desktop
 bookmark-dlp defined=io.github.Neurofibromin.bookmark-dlp desktop=bookmark-dlp-AM.desktop
@@ -1117,8 +1168,11 @@ bootstrap-love2d-project defined=Template desktop=bootstrap-love2d-project-AM.de
 boracall defined=boracall desktop=boracall-AM.desktop
 boreal defined=windgate desktop=boreal-AM.desktop
 boris defined=boris-behav-obs desktop=boris-AM.desktop
+bosman-editor defined=bosman-editor desktop=bosman-editor-AM.desktop
+boson defined=boson desktop=boson-AM.desktop
 boss-claw defined=BossClaw desktop=bossclaw-desktop.desktop
 bosscat defined=bosscat desktop=bosscat-AM.desktop
+bot-or-fold defined=bot-or-fold desktop=bot-or-fold-AM.desktop
 botframework-emulator defined=Bot Framework Emulator desktop=@bfemulatormain.desktop
 botloft defined=Botloft desktop=botloft-AM.desktop
 botroster defined=botroster-app desktop=botroster-AM.desktop
@@ -1127,6 +1181,8 @@ bottles defined=bottles desktop=bottles-AM.desktop
 bottom source=binary desktop=- class=bottom
 botw-vr-recomp defined=savagewind desktop=savagewind.desktop
 bowerbird defined=bowerbird-desktop desktop=bowerbird-AM.desktop
+boxbox defined=dev.radhey.BoxBox desktop=dev.radhey.BoxBox.desktop
+boxcraft defined=ai.storyteller.boxcraft.nightly-v1 desktop=ai.storyteller.boxcraft.nightly-v1.desktop
 boxplayer defined=boxplayer-6 desktop=boxplayer-AM.desktop
 boxshelf-beta defined=Boxshelf desktop=boxshelf.desktop
 boxxy source=binary desktop=- class=boxxy
@@ -1151,6 +1207,8 @@ brave-origin defined=brave-origin desktop=brave-origin-AM.desktop
 bread defined=user.DEVLOPRR.bread desktop=bread-AM.desktop
 breadpilot defined=breadpilot desktop=breadpilot.desktop
 breaktimer defined=BreakTimer desktop=breaktimer.desktop
+breathoffire2snesrecomp defined=breath-of-fire-2 desktop=breathoffire2snesrecomp-AM.desktop
+breathoffire3psxrecomp defined=breath-of-fire-3 desktop=breathoffire3psxrecomp-AM.desktop
 breathoffiresnesrecomp defined=breath-of-fire desktop=breathoffiresnesrecomp-AM.desktop
 breezecode defined=Breeze Code desktop=breeze-code.desktop
 brewmate defined=BrewMate desktop=brewmate.desktop
@@ -1158,15 +1216,18 @@ briar source=binary desktop=briar-AM.desktop class=briar
 brickstore defined=dev.brickstore.BrickStore desktop=brickstore-AM.desktop
 bridge defined=Bridge desktop=megascans-bridge.desktop
 bridgeclip defined=BridgeClip desktop=bridgeclip.desktop
+bridgecraft defined=BridgeCraft desktop=bridgecraft.desktop
 brigadier defined=sh.brigadier.app desktop=sh.brigadier.app.desktop
 brisasync defined=BrisaSync desktop=brisasync-AM.desktop
 brisk defined=io.github.BrisklyDev.Brisk desktop=brisk.desktop
 brisqi defined=Brisqi desktop=brisqi.desktop
+britannia-relit defined=britannia-relit desktop=britannia-relit-AM.desktop
 broken-bond-recomp defined=broken_bond desktop=broken_bond.desktop
 bros35 defined=bros35 desktop=bros35-AM.desktop
 brows3 defined=brows3 desktop=brows3-AM.desktop
 browseros defined=chromium-browser desktop=browserclaw.desktop
 browservice defined=browservice desktop=browservice-AM.desktop
+brrr defined=brrr desktop=brrr-AM.desktop
 brs-emu-app defined=BrightScript Simulator desktop=brs-desktop.desktop
 bruno defined=Bruno desktop=bruno.desktop
 bruno-nightly defined=Bruno desktop=bruno.desktop
@@ -1202,6 +1263,7 @@ bunbun defined=bunbun desktop=bunbun-AM.desktop
 bunnychen-dailycost defined=dailycost-vault desktop=bunnychen-dailycost-AM.desktop
 bunnyfetch source=binary desktop=- class=bunnyfetch
 bunqdesktop defined=bunqDesktop desktop=bunqdesktop.desktop
+burette defined=burette desktop=burette-AM.desktop
 burning-series defined=Burning-Series desktop=burning-series-AM.desktop
 burnly defined=burnly desktop=burnly-AM.desktop
 burnmeter defined=claude-x2-tracker desktop=burnmeter-AM.desktop
@@ -1226,6 +1288,7 @@ bytescape defined=bytescape desktop=Bytescape.desktop
 bytespeichertrayicon defined=byteicon desktop=bytespeichertrayicon-AM.desktop
 bytetable defined=bytetable desktop=bytetable-AM.desktop
 bytune defined=bytune desktop=bytune.desktop
+bytween defined=bytween desktop=bytween-AM.desktop
 c-dogs-sdl defined=cdogs-sdl desktop=c-dogs-sdl-AM.desktop
 c-evo defined=net.zdechov.app.C-evo desktop=c-evo-AM.desktop
 c-ssh source=binary desktop=- class=c-ssh
@@ -1233,6 +1296,7 @@ c64kernalgenesis defined=C64KERNALGenesis desktop=c64kernalgenesis-AM.desktop
 cabal-desktop defined=Cabal desktop=cabal-desktop.desktop
 cabin defined=Cabin desktop=cabin.desktop
 cables-gl defined=cables desktop=cables.desktop
+cacharrito defined=io.github.javicordero.Cacharrito desktop=cacharrito-AM.desktop
 cachemire defined=cachemire desktop=cachemire.desktop
 cacher defined=Cacher desktop=cacher.desktop
 cachibot defined=CachiBot desktop=cachibot-desktop.desktop
@@ -1243,6 +1307,7 @@ cadcraft-nightly defined=ai.storyteller.cadcraft.nightly-v1 desktop=ai.storytell
 cadence defined=Cadence desktop=spotify-overlay.desktop
 cadencr defined=cadencr desktop=cadencr.desktop
 cadmus defined=cadmus desktop=cadmus-AM.desktop
+cadrega defined=cadrega-3 desktop=cadrega-3.desktop
 cadrs defined=cadrs desktop=cadrs.desktop
 cae defined=default desktop=cae-AM.desktop
 caelo defined=Caelo 2.0 desktop=caelo-desktop.desktop
@@ -1254,6 +1319,7 @@ cafe-code defined=cafe-code desktop=cafe-code.desktop
 cafe-launcher-avalonia defined=Cafe.Launcher desktop=cafe-launcher.desktop
 cairn defined=Cairn desktop=cairn.desktop
 cairn-app defined=cairn desktop=cairn-app-AM.desktop
+cajonera defined=cajonera desktop=cajonera-AM.desktop
 cake-wallet source=binary desktop=cake-wallet-AM.desktop class=cake-wallet
 cal-audio-analyzer defined=CAL Audio Analyzer desktop=cal-audio-analyzer.desktop
 calendar defined=org.Rabbit.Calendar desktop=calendar-AM.desktop
@@ -1275,6 +1341,7 @@ calm-fan defined=Fan desktop=calm-fan-AM.desktop
 calm-meditator defined=Meditator desktop=calm-meditator-AM.desktop
 calm-mondrian defined=Mondrian desktop=calm-mondrian-AM.desktop
 calmmd defined=calmmd desktop=calmmd-AM.desktop
+calypso defined=calypso desktop=calypso.desktop
 camber defined=camber desktop=camber.desktop
 cambuz-pdf defined=Cambuz PDF Reader desktop=cambuz-pdf-reader.desktop
 camcraft defined=camcraft desktop=camcraft-AM.desktop
@@ -1290,6 +1357,7 @@ cannonball defined=cannonball desktop=cannonball-AM.desktop
 canopod defined=canopod desktop=canopod-AM.desktop
 canopy-desktop defined=Canopy desktop=canopy.desktop
 canopy-ide defined=canopy desktop=canopy-ide-AM.desktop
+cantabox defined=cantabox-gui desktop=cantabox-AM.desktop
 cantio defined=Cantio desktop=cantio-desktop.desktop
 canto-widget defined=canto-widget desktop=canto-widget-AM.desktop
 cantus-daw defined=cantus desktop=com.cantusdaw.Cantus.desktop
@@ -1307,6 +1375,7 @@ captae defined=captae-desktop desktop=captae-AM.desktop
 captainfm defined=captainfm desktop=captainfm-AM.desktop
 captainrecomp defined=captaintoadrecomp desktop=captainrecomp-AM.desktop
 captivela-office defined=captivela-office desktop=captivela-office.desktop
+capturador defined=com.capturador.Capturador desktop=capturador-AM.desktop
 captureplayer defined=CapturePlayer desktop=captureplayer.desktop
 capubridge defined=app desktop=capubridge-AM.desktop
 capybudget defined=capybudget desktop=capybudget-AM.desktop
@@ -1320,6 +1389,7 @@ carcara-code defined=CarcaraCode desktop=CarcaraCode.desktop
 cardloader defined=cardloader desktop=cardloader-AM.desktop
 cardmirror defined=CardMirror desktop=cardmirror.desktop
 cardo defined=cardo desktop=cardo-AM.desktop
+cardomen defined=app-referencias desktop=cardomen-AM.desktop
 careless-whisper defined=careless-whisper desktop=careless-whisper-AM.desktop
 carelo defined=carelo desktop=carelo-AM.desktop
 caret defined=Caret desktop=caret.desktop
@@ -1361,6 +1431,7 @@ cate defined=Cate desktop=cate.desktop
 catenary defined=Catenary desktop=catenary.desktop
 caterm defined=caterm-app desktop=caterm-AM.desktop
 catfish defined=catfish desktop=catfish-AM.desktop
+catherine-full-body-pc defined=io.github.saulob.catherine_full_body_pc desktop=catherine-full-body-pc-AM.desktop
 cathode defined=io.github.andunieee.Cathode desktop=cathode-AM.desktop
 catlauncher defined=cat-launcher desktop=catlauncher-AM.desktop
 catpasswd-hash-extract defined=catpasswd-hash-extract desktop=catpasswd-hash-extract-AM.desktop
@@ -1393,6 +1464,7 @@ ccdeck defined=ccdeck-desktop desktop=ccdeck-desktop.desktop
 ccg-gateway defined=ccg-gateway desktop=ccg-gateway-AM.desktop
 ccg-switch defined=tauri-app desktop=ccg-switch-AM.desktop
 ccload-client defined=ccload-client desktop=ccload-client-AM.desktop
+ccloud-gui defined=ccloud desktop=ccloud-gui-AM.desktop
 ccmesh defined=ccmesh desktop=ccmesh-AM.desktop
 ccsm defined=CCSM desktop=ccsm.desktop
 ccswitch-ubuntu20 defined=cc-switch desktop=ccswitch-ubuntu20-AM.desktop
@@ -1452,6 +1524,7 @@ chatgpt-client defined=ChatGPT desktop=chatgpt.desktop
 chatgpt-community defined=codex-desktop desktop=codex-desktop.desktop
 chatgpt-conversation-pruner defined=ChatGPT Desktop Pruned Version desktop=chatgpt-desktop.desktop
 chatgpt-desktop defined=chatgpt desktop=chatgpt-desktop-AM.desktop
+chatgpt-dot-orb defined=ChatGPT Dot Orb desktop=chatgpt-dot-orb.desktop
 chatgpt-next-web defined=next-chat desktop=chatgpt-next-web-AM.desktop
 chatless defined=Chatless desktop=chatless-AM.desktop
 chatmcp defined=chatmcp desktop=chatmcp-AM.desktop
@@ -1498,6 +1571,7 @@ chimeradesk defined=chimera desktop=chimeradesk-AM.desktop
 chimeradesk-kvm defined=kvm-client desktop=chimeradesk-kvm-AM.desktop
 chimpstackr defined=chimpstackr desktop=chimpstackr-AM.desktop
 chinese-chess defined=Chinese-Chess desktop=chinese-chess-by-augus.desktop
+chipacabra defined=chipacabra-gui desktop=chipacabra-AM.desktop
 chipass defined=ChiPass desktop=chipass-AM.desktop
 chipdx defined=net.casualhacks.chipdx desktop=chipdx-AM.desktop
 chiphippo defined=Chip Hippo desktop=chiphippo.desktop
@@ -1511,6 +1585,7 @@ chord defined=chord desktop=chord-AM.desktop
 chordsketch defined=chordsketch-desktop desktop=chordsketch-AM.desktop
 choscordb defined=choscordb desktop=choscordb-AM.desktop
 chromaforge defined=com.emmertex.chromaforge desktop=com.emmertex.chromaforge.desktop
+chromascope defined=chromascope desktop=chromascope.desktop
 chrome-isolation defined=Chrome Isolation desktop=chrome-isolation.desktop
 chromium defined=chromium-browser desktop=chromium.desktop
 chromium-beta defined=chromium-browser desktop=chromium.desktop
@@ -1528,6 +1603,7 @@ ciaa-suite defined=embedded-ide desktop=ciaa-suite-AM.desktop
 cialai-platform defined=cialai-desktop desktop=cialai-platform-AM.desktop
 cicada source=binary desktop=- class=cicada
 cide defined=cide desktop=cide-AM.desktop
+ciel defined=Ciel desktop=ciel.desktop
 cige-chan defined=cige-chan desktop=cige-chan-AM.desktop
 cik defined=app desktop=cik-AM.desktop
 cilikube defined=website.cillian.cilikube desktop=website.cillian.cilikube.desktop
@@ -1555,6 +1631,7 @@ city-hub defined=City Hub desktop=cityhub.desktop
 civilcraft defined=civilcraft desktop=civilcraft-AM.desktop
 ciyue defined=org.eu.mumulhl.ciyue desktop=ciyue-AM.desktop
 ck3-dna-manager-qt defined=ck3-dna-manager-qt desktop=ck3-dna-manager-qt-AM.desktop
+clack defined=clack desktop=clack.desktop
 clagrange defined=clagrange desktop=fi.skyjake.clagrange.desktop
 claim-free-games defined=claim-free-games desktop=claim-free-games.desktop
 clamav-gui defined=clamav-gui desktop=clamav-gui-AM.desktop
@@ -1627,6 +1704,7 @@ clawpier defined=clawpier desktop=clawpier-AM.desktop
 claws-mail defined=claws-mail desktop=claws-mail-AM.desktop
 clawsquire defined=clawsquire desktop=clawsquire-AM.desktop
 clawwork defined=ClawWork desktop=@clawworkdesktop.desktop
+clayfighter64 defined=clayfighter64 desktop=clayfighter64-AM.desktop
 cleancode defined=CleanCode desktop=cleancode.desktop
 cleanmic defined=com.cleanmic.CleanMic desktop=cleanmic-AM.desktop
 cleanmylinux defined=cleanmylinux desktop=cleanmylinux-AM.desktop
@@ -1665,6 +1743,7 @@ clipgrab defined=clipgrab desktop=clipgrab-AM.desktop
 clipit defined=Clipit desktop=clipit.desktop
 clipleaf defined=clipleaf desktop=clipleaf-AM.desktop
 clipman defined=clipleaf desktop=clipman-AM.desktop
+clipmint defined=Clipmint desktop=clipmint.desktop
 clipper defined=clipper desktop=clipper-AM.desktop
 clippy defined=clippy desktop=clippy-AM.desktop
 clippy-vision defined=Clippy Vision desktop=clippy-vision.desktop
@@ -1680,6 +1759,7 @@ clk defined=clksignal desktop=clk-AM.desktop
 cloak defined=cloak desktop=cloak-AM.desktop
 cloaker defined=cloaker desktop=cloaker-AM.desktop
 cloakframe defined=CloakFrameApp desktop=CloakFrameApp.desktop
+clockwise-modded defined=clockwise desktop=clockwise-modded-AM.desktop
 cloister defined=cloister desktop=cloister-AM.desktop
 clone-hero-chart-manager defined=Clone Hero Chart Manager desktop=chm.desktop
 clonehero defined=clonehero desktop=clonehero-AM.desktop
@@ -1784,6 +1864,7 @@ coldmill defined=coldmill desktop=coldmill-AM.desktop
 coldplate defined=io.github.sknowledge1.Coldplate desktop=coldplate-AM.desktop
 colima-desk defined=cx.castle.colima-desk desktop=cx.castle.colima-desk.desktop
 colima-ui source=binary desktop=- class=colima-ui
+coliseum defined=Coliseum desktop=coliseum.desktop
 collaboraoffice defined=coda-qt desktop=collaboraoffice-AM.desktop
 collapseloader defined=collapseloader desktop=collapseloader-AM.desktop
 collider defined=collider desktop=collider-AM.desktop
@@ -1795,6 +1876,7 @@ colon defined=Colon desktop=colon.desktop
 colorgenerator defined=color-generator desktop=colorgenerator-AM.desktop
 colormc defined=colormc-min desktop=colormc-AM.desktop
 colorpicker defined=Colorpicker desktop=colorpicker-app.desktop
+colorsmith defined=colorsmith desktop=colorsmith-AM.desktop
 colorstatic-bash defined=colorstatic desktop=colorstatic-bash-AM.desktop
 coloryourmodel defined=color-your-model desktop=coloryourmodel-AM.desktop
 colosseum defined=colosseum desktop=colosseum-AM.desktop
@@ -1838,6 +1920,7 @@ concat defined=concat desktop=concat.desktop
 concord defined=Salinha desktop=salinha.desktop
 concordium-desktop-wallet defined=Concordium Desktop Wallet testnet desktop=concordium-desktop-wallet-testnet.desktop
 concrete defined=concrete desktop=concrete.desktop
+condemned-2-bloodshot-bloodier-edition defined=condemned2 desktop=condemned-2-bloodshot-bloodier-edition-AM.desktop
 condr defined=condr desktop=condr-AM.desktop
 conduction defined=Condution desktop=condution.desktop
 condui defined=condui desktop=condui-AM.desktop
@@ -1866,6 +1949,8 @@ constructcraft defined=constructcraft desktop=constructcraft.desktop
 container-desktop defined=container-desktop desktop=container-desktop-AM.desktop
 containerlab-app defined=Containerlab desktop=containerlab-desktop.desktop
 containerus defined=containerus desktop=containerus-AM.desktop
+content-manager-linux defined=cm-rs desktop=cm-rs.desktop
+context-garden defined=context-garden-app desktop=context-garden-AM.desktop
 context-heavy-diagrams defined=context-heavy-diagrams desktop=context-heavy-diagrams.desktop
 contop defined=contop-desktop desktop=contop-AM.desktop
 contour defined=org.contourterminal.Contour desktop=contour-AM.desktop
@@ -1905,6 +1990,7 @@ copyq defined=com.github.hluk.copyq desktop=copyq-AM.desktop
 copyspeak defined=copyspeech desktop=copyspeak-AM.desktop
 copyspeech defined=copyspeech desktop=copyspeech-AM.desktop
 copytranslator defined=copytranslator desktop=copytranslator.desktop
+corbase defined=corbase desktop=corbase-AM.desktop
 cordial source=binary desktop=- class=cordial
 cordlauncher defined=cordlauncher desktop=cord.launcher.desktop
 coreferry defined=app.corethic.CoreFerry desktop=coreferry-AM.desktop
@@ -1912,6 +1998,7 @@ coreops defined=coreops desktop=coreops-AM.desktop
 coreplay defined=coreplay desktop=coreplay.desktop
 coresound defined=CoreSound desktop=coresound-desktop.desktop
 corinzia defined=io.github.githuhl.corinzia desktop=corinzia-AM.desktop
+coris defined=dev.coris.Coris desktop=dev.coris.Coris.desktop
 cork-board defined=Cork Board desktop=cork-board.desktop
 corkscrew defined=corkscrew desktop=corkscrew-AM.desktop
 coroslink defined=C-LINK desktop=clink.desktop
@@ -1955,9 +2042,11 @@ cppdesk defined=cppdesk desktop=cppdesk-AM.desktop
 cpu-x defined=io.github.thetumultuousunicornofdarkness.cpu-x desktop=cpu-x-AM.desktop
 cpufetch source=binary desktop=- class=cpufetch
 cqrlog defined=cqrlog desktop=cqrlog-AM.desktop
+cqtdeployer defined=CQtDeployer desktop=cqtdeployer-AM.desktop
 cr1-u defined=chaosrings desktop=cr1-u-AM.desktop
 cr2xt defined=cr2xt desktop=cr2xt-AM.desktop
 crab-code-ide defined=CrabCode desktop=crabcode.desktop
+crab-player defined=io.github.mahziyarng98.crab-player desktop=crab-player-AM.desktop
 crabdrop defined=crabdrop desktop=crabdrop-AM.desktop
 crabfetch source=binary desktop=- class=crabfetch
 crabport defined=CrabPort desktop=crabport-AM.desktop
@@ -1967,6 +2056,7 @@ craft-anything defined=ai.storyteller.craft-anything desktop=ai.storyteller.craf
 craft-anything-nightly defined=ai.storyteller.craft-anything.nightly-v1 desktop=ai.storyteller.craft-anything.nightly-v1.desktop
 craft-launcher defined=ai.storyteller.artcraft-launcher desktop=ai.storyteller.artcraft-launcher.desktop
 craft-port defined=io.github.craftportapp.CraftPort desktop=craft-port-AM.desktop
+craftedworldrecomp defined=craftedworldrecomp desktop=craftedworldrecomp-AM.desktop
 craftos-pc defined=cc.craftos-pc.CraftOS-PC-Accelerated desktop=craftos-pc-AM.desktop
 craftspace defined=craftspace desktop=craftspace.desktop
 crankshaft defined=crankshaft desktop=crankshaft-AM.desktop
@@ -1975,7 +2065,9 @@ crash-twinsanity defined=crash-twinsanity desktop=crash-twinsanity-AM.desktop
 crashott-pc defined=crashrecomp desktop=crashott-pc-AM.desktop
 crawl-ncurses defined=org.develz.Crawl_console desktop=crawl-ncurses-AM.desktop
 crawl-tiles defined=org.develz.Crawl_tiles desktop=crawl-tiles-AM.desktop
+crawlcraft defined=io.github.byezel93.crawlcraft desktop=io.github.byezel93.crawlcraft.desktop
 crazy defined=ai-app-studio desktop=crazy-AM.desktop
+crazytaxi3recomp defined=crazytaxi3recomp desktop=crazytaxi3recomp-AM.desktop
 crbyok defined=crbyok-desktop desktop=crbyok-AM.desktop
 creality-print defined=CrealityPrint desktop=creality-print-AM.desktop
 creeper-qt defined=widgets desktop=creeper-qt-AM.desktop
@@ -1999,6 +2091,7 @@ croccospectrum defined=CroccoSpectrum desktop=croccospectrum.desktop
 crocell defined=net.wiseless.crocell desktop=crocell.desktop
 crock source=binary desktop=- class=crock
 cromagrally defined=io.jor.cromagrally desktop=cromagrally-AM.desktop
+cromaleta defined=Cromaleta desktop=io.github.sleepyyhctrr.cromaleta.desktop
 cromberg defined=Cromberg desktop=cromberg.desktop
 cromite defined=Chromium-browser desktop=cromite-AM.desktop
 cron-manager defined=Cron Manager desktop=cron-manager.desktop
@@ -2023,6 +2116,7 @@ crucible defined=crucible desktop=crucible-AM.desktop
 crunchyroll-linux defined=Crunchyroll desktop=crunchyroll-linux.desktop
 crunchyroll-ubuntu-desktop defined=crunchyroll-linux desktop=io.github.pulkitmundra.crunchyroll_ubuntu_desktop.desktop
 crush-forensics defined=crush desktop=crush-forensics-AM.desktop
+crustyfin defined=com.crustyfin.desktop desktop=com.crustyfin.desktop.desktop
 cry defined=cry desktop=cry-AM.desktop
 cryplicity defined=electron-react-boilerplate desktop=cryplicity-AM.desktop
 cryptainer defined=cryptainer desktop=cryptainer-AM.desktop
@@ -2032,6 +2126,7 @@ cryptocam-companion defined=com.tnibler.cryptocam-companion desktop=cryptocam-co
 cryptomator defined=org.cryptomator.launcher.Cryptomator$MainApp desktop=cryptomator-AM.desktop
 cryptr defined=Cryptr desktop=cryptr.desktop
 crystalexplorer defined=crystalexplorer desktop=crystalexplorer-AM.desktop
+cryzo-desktop defined=cryzo-desktop desktop=cryzo-desktop-AM.desktop
 cs-demo-manager defined=CS Demo Manager desktop=cs-demo-manager.desktop
 cscrypto defined=Cscrypto_Qt desktop=cscrypto-AM.desktop
 csoundqt defined=io.github.CsoundQt.CsoundQt desktop=csoundqt-AM.desktop
@@ -2048,8 +2143,10 @@ cubic-heroes defined=cubicheroes desktop=cubic-heroes-AM.desktop
 cubiclauncher defined=cubiclauncher desktop=cubiclauncher-AM.desktop
 cubicle defined=cubicle desktop=cubicle-AM.desktop
 cubicle-crew defined=Cubicle Crew desktop=cubicle-crew.desktop
+cubo defined=Cubo desktop=cubo.desktop
 cubyz defined=cubyz desktop=cubyz-AM.desktop
 cue source=binary desktop=- class=cue
+cuebot defined=io.github.cuebot.Cuebot.AppImage desktop=io.github.cuebot.Cuebot.desktop
 cuevivo defined=Cuevivo desktop=io.github.fantoma.cuevivo.desktop
 cullimingo defined=cc.nielsbox.cullimingo desktop=cullimingo.desktop
 culprit-sql-studio defined=culprit-app desktop=culprit-sql-studio-AM.desktop
@@ -2135,6 +2232,7 @@ dashhub defined=dashhub desktop=dashhub-AM.desktop
 dashi-taskboard defined=codex-taskboard-launcher desktop=dashi-taskboard-AM.desktop
 dashplayer defined=dashplayer desktop=dashplayer-AM.desktop
 dashy-app defined=dashy-app desktop=dashy-app.desktop
+data-connect defined=DataConnect desktop=data-connect-AM.desktop
 data-peek defined=data-peek desktop=data-peek.desktop
 database-dossier defined=database-dossier desktop=database-dossier-AM.desktop
 databeam defined=databeam desktop=databeam-AM.desktop
@@ -2208,6 +2306,7 @@ deckcraft defined=ai.storyteller.deckcraft desktop=ai.storyteller.deckcraft.desk
 deckcraft-nightly defined=ai.storyteller.deckcraft.nightly-v1 desktop=ai.storyteller.deckcraft.nightly-v1.desktop
 deckd defined=deckd desktop=deckd-AM.desktop
 deckle defined=deckle-desktop desktop=deckle-AM.desktop
+deckram32-keeper defined=DeckRAM32 desktop=deckram32-keeper.desktop
 deckwerk defined=DeckWerk desktop=deckwerk.desktop
 decky-sunshine-res-helper defined=installer_app desktop=decky-sunshine-res-helper-AM.desktop
 deco-chat defined=deco-chat-desktop desktop=deco.chat.desktop
@@ -2250,6 +2349,7 @@ defichain-app defined=DeFi Wallet desktop=defi-wallet.desktop
 defile defined=defile desktop=defile-AM.desktop
 defjamffny-recomp defined=DefJamRecompiled desktop=defjamffny-recomp-AM.desktop
 defold defined=Defold desktop=defold-AM.desktop
+defyxvpn defined=defyx_vpn desktop=defyxvpn-AM.desktop
 delive defined=DeLive desktop=delive.desktop
 delog defined=delog desktop=delog-AM.desktop
 delta source=binary desktop=- class=delta
@@ -2276,6 +2376,7 @@ deskly defined=Deskly desktop=deskly.desktop
 deskmate defined=deskmate desktop=deskmate-AM.desktop
 deskop-nano-cortex defined=desktop-nano-cortex desktop=deskop-nano-cortex-AM.desktop
 deskpad defined=deskpad desktop=deskpad-AM.desktop
+deskpanel defined=deskpanel desktop=deskpanel-AM.desktop
 deskport defined=io.github.keithxc.DeskPort desktop=deskport-AM.desktop
 deskreen defined=Deskreen CE desktop=deskreen-ce.desktop
 deskthing defined=DeskThing desktop=deskthing.desktop
@@ -2340,8 +2441,11 @@ diddy defined=Diddy desktop=Diddy.desktop
 die-engine defined=die desktop=io.github.horsicq.detect-it-easy.desktop
 differ defined=differ desktop=differ-AM.desktop
 diffforge-client defined=rust-diffforge desktop=diffforge-client-AM.desktop
+diffly defined=Diffly desktop=diffly.desktop
 diffpdf defined=DiffPDF desktop=diffpdf-AM.desktop
 diffre defined=diffre desktop=diffre-AM.desktop
+diffslicer defined=diffslicer desktop=diffslicer-AM.desktop
+diffstation defined=diffstation desktop=diffstation.desktop
 diffuse defined=diffuse desktop=diffuse-AM.desktop
 digdug-native defined=DigDug desktop=digdug-native-AM.desktop
 digicamwm defined=digicamwm desktop=digicamwm-AM.desktop
@@ -2367,6 +2471,7 @@ disass defined=default desktop=disass-AM.desktop
 disc-xplorer defined=disc-xplorer desktop=disc-xplorer-AM.desktop
 disccompressor-pro defined=disccompressor-pro desktop=disccompressor-pro.desktop
 disccraft defined=io.github.mOqOm.DiscCraft desktop=io.github.mOqOm.DiscCraft.desktop
+discko defined=discko desktop=discko.desktop
 discnativepro defined=DiscNativePro desktop=discnativepro-AM.desktop
 discophile defined=app.discophile.desktop desktop=discophile.desktop
 discord defined=discord desktop=discord-AM.desktop
@@ -2385,6 +2490,7 @@ diskhound defined=diskhound desktop=diskhound.desktop
 diskonaut source=binary desktop=- class=diskonaut
 diskpilot defined=DiskPilot desktop=diskpilot.desktop
 display-dj defined=display-dj desktop=display-dj-AM.desktop
+disruptorrecomp defined=DisruptorRecomp desktop=DisruptorRecomp.desktop
 dissent source=reverse-dns desktop=so.libdb.dissent.desktop class=so.libdb.dissent
 dissidia012-pc defined=dissidia012-bgm-maker desktop=dissidia012-pc-AM.desktop
 distrobox defined=distrobox desktop=distrobox-AM.desktop
@@ -2539,8 +2645,10 @@ drone-path defined=Drone Path desktop=drone-path.desktop
 dropbox defined=dropbox desktop=dropbox-AM.desktop
 dropbridge defined=drop-bridge desktop=dropbridge-AM.desktop
 dropocalypse defined=dropocalypse desktop=dropocalypse-AM.desktop
+droppen defined=Droppen desktop=Droppen.desktop
 droppoint defined=DropPoint desktop=droppoint.desktop
 dropquest defined=DropQuest desktop=guia-poe2-mano-imp.desktop
+dropshade defined=dev.samuelba.Dropshade desktop=dev.samuelba.Dropshade.desktop
 dropshrink defined=dropshrink desktop=dropshrink-AM.desktop
 dropy defined=dropy desktop=dropy-AM.desktop
 drover defined=Drover desktop=drover-AM.desktop
@@ -2564,6 +2672,7 @@ dsh-desktop-pet defined=dsh-desktop-pet desktop=dsh-desktop-pet-AM.desktop
 dsh-desktop-unofficial defined=DSH UO desktop=dsh-uo.desktop
 dsh-dock defined=dsh-dock desktop=dsh-dock-AM.desktop
 dsh-evoresearch defined=evoresearch-desktop desktop=dsh-evoresearch-AM.desktop
+dsh-go defined=io.github.ccch1mneyyy.dsh_go desktop=io.github.ccch1mneyyy.dsh_go.desktop
 dsh-java-desktop defined=dsh-java-desktop desktop=dsh-java-desktop-AM.desktop
 dsh-launcher defined=dsh-launcher desktop=dsh-launcher-AM.desktop
 dsh-memory defined=dsh-memory-desktop desktop=dsh-memory-AM.desktop
@@ -2584,6 +2693,7 @@ dstask source=binary desktop=- class=dstask
 dstx defined=org.dstx.gui desktop=dstx-AM.desktop
 dtmate source=binary desktop=- class=dtmate
 dua source=binary desktop=- class=dua
+dualfile defined=dualfile desktop=dualfile-AM.desktop
 dualion defined=Dualion desktop=dualion-AM.desktop
 dualsenseclient defined=DualSenseClient desktop=dualsenseclient-AM.desktop
 dub-studio defined=Dub-Studio desktop=dub-studio-AM.desktop
@@ -2598,6 +2708,7 @@ duduclaw defined=duduclaw-desktop-app desktop=duduclaw-AM.desktop
 duf source=binary desktop=- class=duf
 duix-avatar defined=Duix.Avatar desktop=duix.avatar.desktop
 dukebuilder defined=dukebuilder desktop=dukebuilder-AM.desktop
+dukemp-recon defined=dukemp desktop=dukemp-recon-AM.desktop
 dukto defined=dukto desktop=dukto-AM.desktop
 dune source=binary desktop=- class=dune
 dune-dedicated-server-manager defined=dune-dedicated-server-manager-app desktop=dune-dedicated-server-manager-AM.desktop
@@ -2665,6 +2776,7 @@ easyread defined=easyread desktop=easyread.desktop
 easyshell source=binary desktop=EasyShell.desktop class=easyshell
 easytag defined=easytag desktop=easytag-AM.desktop
 easytier-manager defined=easytier-manager desktop=easytier-manager.desktop
+easywolf defined=easywolf desktop=easywolf-AM.desktop
 eaw-revised defined=eawr desktop=eaw-revised-AM.desktop
 ebalistyka defined=ebalistyka desktop=ebalistyka-AM.desktop
 ebb defined=ebb desktop=ebb-AM.desktop
@@ -2674,6 +2786,7 @@ ebook-to-mindmap defined=ebook-to-mindmap desktop=ebook-to-mindmap-AM.desktop
 eca-desktop defined=ECA desktop=eca-desktop.desktop
 ecency-surfer defined=Ecency desktop=ecency-surfer.desktop
 echo-messenger defined=com.echo.echo_app desktop=echo.desktop
+echo-recomp defined=io.github.patrickksmdev.EchoRecomp desktop=echo-recomp-AM.desktop
 echo-transcribe defined=echo-transcribe desktop=echo-transcribe-AM.desktop
 echoes defined=Echoes desktop=echoes-AM.desktop
 echolect defined=Echolect desktop=echolect.desktop
@@ -2699,6 +2812,8 @@ edgestation defined=edgestation desktop=edgestation-AM.desktop
 edgeterm defined=edgeterm desktop=edgeterm-AM.desktop
 edimarkweb defined=edimarkweb desktop=edimarkweb-AM.desktop
 edit-net defined=edit.net desktop=edit-net-AM.desktop
+edit3270 defined=Edit3270 desktop=Edit3270.desktop
+editbrain defined=org.editbrain.editbrain desktop=editbrain-AM.desktop
 edithere defined=EditHere desktop=com.edithere.capture.desktop
 editora defined=com.editora.App desktop=editora.desktop
 eduke32 defined=Eduke32 desktop=eduke32-AM.desktop
@@ -2727,6 +2842,7 @@ eldumper defined=ElDumper desktop=eldumper.desktop
 elecdex defined=elecdex desktop=elecdex.desktop
 electerm defined=electerm desktop=electerm.desktop
 electorrent defined=Electorrent desktop=electorrent.desktop
+electrobench defined=electrobench desktop=electrobench-AM.desktop
 electrocrud defined=ElectroCRUD desktop=electrocrud.desktop
 electron-app-store defined=Electron Store desktop=electron-store.desktop
 electron-cash defined=electron-cash desktop=electron-cash.desktop
@@ -2763,6 +2879,7 @@ elmerstudio defined=elmerstudio desktop=elmerstudio-AM.desktop
 elphyre-walletshell defined=Elphyre-WalletShell desktop=elphyre-walletshell.desktop
 elpis defined=elpis-desktop desktop=elpis.desktop
 elvish source=binary desktop=- class=elvish
+elyagent defined=Ely desktop=ely.desktop
 elyoffice defined=ely-office desktop=elyoffice-AM.desktop
 elyprismlauncher defined=ElyPrismLauncher desktop=elyprismlauncher-AM.desktop
 elysiancode defined=Elysian Code desktop=elysian-code.desktop
@@ -2828,6 +2945,7 @@ entropy defined=entropy-eh desktop=entropy-eh.desktop
 enve defined=io.github.maurycyliebner.enve desktop=enve-AM.desktop
 envelopes defined=Envelopes desktop=envelopes.desktop
 envkey defined=EnvKey desktop=envkey.desktop
+envkit defined=envkit-shell desktop=envkit-AM.desktop
 envtunnel defined=envtunnel desktop=envtunnel-AM.desktop
 enzim-coder defined=dev.enzim.EnzimCoder desktop=dev.enzim.EnzimCoder.desktop
 eog defined=org.gnome.eog desktop=eog-AM.desktop
@@ -2899,6 +3017,7 @@ evernote defined=Evernote desktop=evernote.desktop
 everything-imu defined=everything-imu desktop=everything-imu-AM.desktop
 everything-ipod defined=ipod-wrapped desktop=everything-ipod-AM.desktop
 evince defined=org.gnome.Evince desktop=evince-AM.desktop
+evonet-desktop defined=evonet-desktop desktop=evonet-desktop-AM.desktop
 evoplex defined=evoplex desktop=evoplex-AM.desktop
 ewx-marketplace defined=EnergyWeb Marketplace desktop=ewf-marketplace.desktop
 exam1 defined=exam1 desktop=exam1.desktop
@@ -2907,6 +3026,7 @@ exameow defined=exameow desktop=exameow-AM.desktop
 excaliapp defined=excaliapp desktop=excaliapp-AM.desktop
 excalideck defined=excalideck desktop=excalideck-AM.desktop
 excalidraw-desktop defined=Excalidraw desktop=excalidraw.desktop
+excalidraw-rs defined=excalidraw-rs desktop=excalidraw-rs.desktop
 excel-parser-processor defined=Excel Parser Processor desktop=excel-parser-processor.desktop
 exe defined=eXeLearning desktop=eXeLearning.desktop
 exe-forge defined=exeforge desktop=exe-forge-AM.desktop
@@ -2928,6 +3048,7 @@ expert-streaming-engine defined=ese-studio desktop=expert-streaming-engine-AM.de
 expertisex defined=ExpertiseX desktop=expertisex.desktop
 explorook defined=Rookout Desktop App desktop=explorook.desktop
 exponential defined=at.exponential desktop=exponential-AM.desktop
+export2 defined=export2-desktop desktop=export2-AM.desktop
 exportoo defined=Exportoo desktop=exportoo.desktop
 exr-converter defined=exr_converter desktop=exr-converter-AM.desktop
 ext defined=ext desktop=ext-AM.desktop
@@ -2949,6 +3070,7 @@ eyestalker defined=eyestalkeroffline desktop=eyestalker-AM.desktop
 ez-tree defined=EZTree desktop=eztree.desktop
 eza source=binary desktop=- class=eza
 ezbids defined=ezBIDS desktop=ezbids-electron.desktop
+ezflash2-writer defined=ezflash2-writer desktop=ezflash2-writer-AM.desktop
 ezicode defined=ezicode desktop=ezicode.desktop
 ezup defined=ez-up desktop=ezup-AM.desktop
 f-crm defined=f-crm desktop=f-crm-AM.desktop
@@ -2961,6 +3083,7 @@ fabother-world defined=fabother-world desktop=fabother-world-AM.desktop
 face-crop-studio defined=fcs-qt desktop=face-crop-studio-AM.desktop
 facenox defined=Facenox desktop=facenox.desktop
 faceship defined=faceship-setup desktop=faceship-AM.desktop
+faceship-ps5 defined=faceship-ps5 desktop=faceship-ps5-AM.desktop
 factorai defined=factorai desktop=factorai-AM.desktop
 factoruide defined=factoruide-app desktop=factoruide-AM.desktop
 factwallet defined=electrum desktop=factwallet.desktop
@@ -3006,6 +3129,7 @@ faugus defined=io.github.Faugus.faugus-launcher desktop=faugus-AM.desktop
 faugus-launcher defined=io.github.Faugus.faugus-launcher desktop=faugus-launcher-AM.desktop
 fauxx defined=fauxx-desktop desktop=net.digitalgrease.FauxxDesktop.desktop
 favella1 defined=Favella Studio desktop=favella-studio.desktop
+faxina defined=local.faxina.Faxina desktop=faxina-AM.desktop
 fbreader defined=FBReader desktop=fbreader.desktop
 fbsat59 defined=fbsat59 desktop=fbsat59-AM.desktop
 fchat-horizon defined=Horizon desktop=horizon-electron.desktop
@@ -3037,6 +3161,7 @@ ferestre defined=io.github.icex.ferestre desktop=ferestre-AM.desktop
 fern defined=fern-tasks desktop=fern-tasks.desktop
 ferret defined=io.sofluffy.ferret desktop=io.sofluffy.ferret.desktop
 ferricone defined=io.github.nobledoodle.ferricone desktop=io.github.nobledoodle.ferricone.desktop
+ferris-idea defined=ferris-idea desktop=ferris-idea.desktop
 ferrisscope defined=ferrisscope desktop=ferrisscope-AM.desktop
 ferrite-console defined=ferrite-console-app desktop=ferrite-console-AM.desktop
 ferriteweazle defined=io.github.hobbo91.ferriteweazle desktop=ferriteweazle-AM.desktop
@@ -3075,6 +3200,7 @@ ficus defined=ficus desktop=ficus.desktop
 fiddler-everywhere defined=com.progress-telerik.fiddler desktop=fiddler-everywhere.desktop
 fidget defined=fidget desktop=fidget-AM.desktop
 fidias-database-migration-app defined=db-migration-app desktop=fidias-database-migration-app-AM.desktop
+fido2-manage defined=token2-key-manager desktop=fido2-manage-AM.desktop
 field-notes defined=field_notes desktop=field-notes-AM.desktop
 fieldcraft defined=io.github.tangencylabs.fieldcraft desktop=io.github.tangencylabs.fieldcraft.desktop
 fifo defined=Fifo desktop=fifo.desktop
@@ -3103,6 +3229,7 @@ fileman source=binary desktop=- class=fileman
 filen defined=Filen desktop=Filen.desktop
 filen-cli source=binary desktop=- class=filen-cli
 filepad defined=filepad desktop=filepad-AM.desktop
+files defined=org.gnome.Files desktop=files-gpui.desktop
 fileterm defined=fileterm desktop=fileterm-AM.desktop
 filex defined=filex desktop=filex-app.desktop
 filezilla defined=filezilla desktop=filezilla-AM.desktop
@@ -3116,6 +3243,7 @@ findx defined=findx2-gui desktop=findx-AM.desktop
 fingerprint-chromium defined=ungoogled-chromium desktop=fingerprint-chromium-AM.desktop
 fingrom defined=com.tercad.fingrom desktop=fingrom-AM.desktop
 fini defined=fini-app desktop=fini-AM.desktop
+finoinc defined=finoinc desktop=finoinc-AM.desktop
 firealpaca defined=FireAlpaca desktop=firealpaca-AM.desktop
 firecamp defined=Firecamp desktop=Firecamp.desktop
 firecraft defined=firecraft desktop=firecraft-AM.desktop
@@ -3152,6 +3280,7 @@ fizzy defined=fizzy desktop=fizzy.desktop
 fjord defined=fjord-app desktop=fjord-AM.desktop
 fjordlauncher defined=FjordLauncher desktop=fjordlauncher-AM.desktop
 fkie-multi-agent-suite defined=mas-gui desktop=fkie-multi-agent-suite-AM.desktop
+fl-modman defined=fl-modman desktop=fl-modman-AM.desktop
 flac-cast defined=flac-cast desktop=flac-cast-AM.desktop
 flac-verifier defined=flac-verifier-desktop desktop=flac-verifier-AM.desktop
 flaccompagnon defined=flaccompagnon-desktop desktop=flaccompagnon-AM.desktop
@@ -3165,6 +3294,7 @@ flash-transfer defined=flash-transfer desktop=flash-transfer-AM.desktop
 flashagent defined=flashagent desktop=flashagent-AM.desktop
 flashback defined=Flashback desktop=flashback.desktop
 flashback-raw-editor defined=LoFi Logic desktop=lofilogic.desktop
+flashforge-bridge defined=creator5-bridge desktop=flashforge-bridge-AM.desktop
 flashforgeui-electron defined=FlashForgeUI desktop=FlashForgeUI.desktop
 flashgbx defined=flashgbx desktop=flashgbx.desktop
 flashot defined=flashot desktop=flashot-AM.desktop
@@ -3180,6 +3310,8 @@ flclash defined=com.follow.clash desktop=FlClash.desktop
 flecten defined=Flecten desktop=flecten.desktop
 fleet defined=Fleet desktop=fleet.desktop
 fleetify defined=fleetify-app desktop=Fleetify.desktop
+flexuml defined=flexuml-desktop desktop=flexuml-AM.desktop
+flick defined=flick desktop=flick-AM.desktop
 flicky defined=Flicky desktop=flicky.desktop
 flightcore defined=FlightCore desktop=flightcore-AM.desktop
 flightdvr-studio defined=FlightDVRStudio desktop=flightdvr-studio.desktop
@@ -3208,6 +3340,7 @@ flow-navigator defined=flow-navigator desktop=flow-navigator-AM.desktop
 flow-reader defined=flow-reader desktop=flow-reader-AM.desktop
 flow-tracker defined=flow-tracker desktop=flow-tracker-AM.desktop
 flowacross defined=flowacross desktop=flowacross-AM.desktop
+flowcyto defined=flowcyto-desktop desktop=flowcyto-AM.desktop
 flowie defined=flowie.spokey.cn desktop=flowie.spokey.cn.desktop
 flowinity defined=Flowinity desktop=flowinity.desktop
 flowmap defined=flowmap desktop=flowmap-AM.desktop
@@ -3217,12 +3350,14 @@ flowscroll defined=FlowScroll desktop=flowscroll-AM.desktop
 flowtake defined=flowtake desktop=flowtake-AM.desktop
 flowvision defined=FlowVision desktop=@flowvisiondesktop.desktop
 flowz defined=flowz desktop=flowz-AM.desktop
+flowzip defined=flowzip-app desktop=flowzip-AM.desktop
 fluautoclicker defined=fluautoclicker desktop=fluautoclicker-AM.desktop
 flucto defined=Flucto desktop=flucto.desktop
 fluent-reader defined=fluent-reader desktop=fluent-reader.desktop
 fluentflame-reader defined=fluentflame-reader desktop=fluentflame-reader.desktop
 fluffychat defined=fluffyChat desktop=fluffychat-AM.desktop
 fluidcad defined=fluidcad-desktop desktop=fluidcad-desktop.desktop
+fluidcraft defined=fluidcraft desktop=fluidcraft-AM.desktop
 fluidvoice defined=fluidvoice desktop=fluidvoice-AM.desktop
 flut-renamer defined=flut-renamer desktop=flut-renamer-AM.desktop
 flutter defined=com.invoiceninja.InvoiceNinja desktop=com.invoiceninja.InvoiceNinja.desktop
@@ -3268,12 +3403,14 @@ focustrack defined=focustrack desktop=focustrack-AM.desktop
 focuswriter defined=focuswriter desktop=focuswriter-AM.desktop
 fofa-leak-search defined=fofa-leak-search desktop=fofa-leak-search-AM.desktop
 foghorn defined=foghorn desktop=foghorn.desktop
+folamc defined=folamc-installer desktop=folamc-AM.desktop
 folderskin defined=folderskin desktop=folderskin-AM.desktop
 folio defined=com.toolstack.Folio desktop=folio-AM.desktop
 folo defined=Folo desktop=Folo.desktop
 fongmi-player defined=fmplayer desktop=fmplayer.desktop
 fonos defined=fonos-desktop desktop=fonos-AM.desktop
 font-cipher defined=font-cipher desktop=font-cipher.desktop
+font-fumbler defined=font-fumbler desktop=font-fumbler-AM.desktop
 font-moeum defined=font-moeum desktop=font-moeum-AM.desktop
 fontbase defined=FontBase desktop=fontbase-app.desktop
 fontforge defined=fontforge desktop=org.fontforge.FontForge.desktop
@@ -3292,12 +3429,16 @@ forgehub defined=ForgeHub desktop=forgehub-app.desktop
 forgepilot defined=ForgePilot desktop=forgepilot.desktop
 forja defined=Forja desktop=@forjadesktop.desktop
 forkgram source=binary desktop=- class=forkgram
+forkline defined=Forkline desktop=forkline.desktop
 formal-ai defined=formal-ai Desktop desktop=formal-ai-desktop.desktop
 format-lab defined=com.warlordsoftwares.formatlab desktop=com.warlordsoftwares.formatlab.desktop
 formatusb defined=formatusb desktop=formatusb-AM.desktop
+formblocks defined=formblocks desktop=formblocks-AM.desktop
 formdam defined=formdam-desktop desktop=formdam-AM.desktop
 formicand defined=Formicand desktop=formicand.desktop
+formledger defined=formledger-desktop desktop=formledger-AM.desktop
 formportal defined=formportal desktop=formportal-AM.desktop
+formpublisher defined=formpublisher desktop=formpublisher-AM.desktop
 forsion defined=Forsion desktop=forsion-desktop.desktop
 forum-saver defined=tauri-app desktop=forum-saver-AM.desktop
 forumwatch defined=forumwatch desktop=forumwatch.desktop
@@ -3435,6 +3576,7 @@ fynodoro source=binary desktop=fynodoro-AM.desktop class=fynodoro
 fzerosnesrecomp defined=fzerosnesrecomp desktop=fzerosnesrecomp-AM.desktop
 fzf source=binary desktop=- class=fzf
 fzfr defined=fzfr desktop=fzfr-AM.desktop
+g-amp defined=gamp desktop=g-amp-AM.desktop
 g-helper-linux defined=ghelper desktop=ghelper.desktop
 g-toolbox defined=G-Toolbox desktop=g-toolbox.desktop
 g-v2ray defined=g2-v2ray desktop=g-v2ray-AM.desktop
@@ -3638,14 +3780,17 @@ gitr defined=gitr desktop=gitr-AM.desktop
 gitroot defined=gitroot desktop=gitroot-AM.desktop
 gitsight defined=GitSight desktop=gitsight.desktop
 gitstudio defined=GitStudio desktop=gitstudio-desktop.desktop
+gitsu defined=gitsu-app desktop=gitsu-AM.desktop
 gitty defined=gitty desktop=gitty.desktop
 gittyup defined=com.github.Murmele.Gittyup desktop=com.github.Murmele.Gittyup.desktop
 gitui source=binary desktop=- class=gitui
 gitust defined=gitust desktop=gitust.desktop
 gitviber defined=app.gitviber.desktop desktop=gitviber.desktop
 gitwand defined=gitwand-desktop desktop=gitwand-AM.desktop
+gitxium defined=cn.vanjay.GitXium desktop=cn.vanjay.GitXium.desktop
 giztui defined=giztui-desktop desktop=giztui-AM.desktop
 gjoa defined=gjoa desktop=gjoa-AM.desktop
+gl-player defined=gl-player-MainKt desktop=gl-iptv-player.desktop
 gl-warp2mp4 defined=GL_warp2mp4 desktop=gl-warp2mp4-AM.desktop
 glab source=binary desktop=- class=glab
 glance defined=glance desktop=glance-AM.desktop
@@ -3656,9 +3801,12 @@ glassline defined=space.mooncellar.rooftops desktop=space.mooncellar.rooftops.de
 glasstube defined=glasstube desktop=glasstube-AM.desktop
 glaxnimate defined=glaxnimate desktop=glaxnimate-AM.desktop
 gleditor defined=gleditor desktop=gleditor-AM.desktop
+gliderun defined=gliderun-desktop desktop=gliderun-AM.desktop
 glimpse defined=GLIMPSE desktop=glimpse.desktop
+glinko defined=LemonSees desktop=lemonsees.desktop
 glint defined=glint desktop=glint.desktop
 glissando defined=Glissando desktop=glissando-AM.desktop
+glitchless-build defined=gg.glitchless.build desktop=glitchless-build.desktop
 glm-prox-monitor defined=glm-overflow desktop=glm-prox-monitor-AM.desktop
 glm-tray defined=glm-tray desktop=glm-tray-AM.desktop
 global-platform-gui-qt defined=gp_gui desktop=global-platform-gui-qt-AM.desktop
@@ -3712,6 +3860,7 @@ gobbonet defined=gobbonet desktop=gobbonet-AM.desktop
 goblintown defined=Goblintown desktop=goblintown.desktop
 gobuster source=binary desktop=- class=gobuster
 god-of-war-sons-of-sparta defined=sons_of_sparta desktop=io.github.saulob.sons_of_sparta_pc.desktop
+godcli defined=linkit-ai desktop=linkit-ai.desktop
 godesk defined=GoDesk desktop=GoDesk.desktop
 godmode defined=GodMode desktop=godmode.desktop
 godot defined=Godot desktop=godot-AM.desktop
@@ -3729,6 +3878,7 @@ goldenballoon defined=mdkr64 desktop=goldenballoon-AM.desktop
 goldencheetah defined=GoldenCheetah desktop=goldencheetah-AM.desktop
 goldendict defined=org.goldendict.GoldenDict desktop=goldendict-AM.desktop
 goldendict-ng defined=GoldenDict-ng desktop=goldendict-ng-AM.desktop
+goldeneye-rogueagent-recompiled defined=goldeneye-ra desktop=goldeneye-rogueagent-recompiled-AM.desktop
 golem defined=Ryko.GodotHub desktop=Ryko.GodotHub.desktop
 golivebypass defined=com.golivebypass.gui desktop=golive-gui.desktop
 gomokuai defined=gomoku-ai desktop=gomoku-ai.desktop
@@ -3781,6 +3931,7 @@ gpupad defined=io.github.houmain.gpupad desktop=gpupad-AM.desktop
 gputube defined=gputube desktop=gputube-AM.desktop
 gqrx defined=dk.gqrx.gqrx desktop=gqrx-AM.desktop
 gquick defined=gquick desktop=gquick-AM.desktop
+grabit defined=grabit desktop=grabit.desktop
 grabscr defined=ru.thepeshka.grabscr desktop=grabscr-AM.desktop
 gradia defined=be.alexandervanhee.gradia desktop=gradia-AM.desktop
 gram defined=app.liten.Gram desktop=gram-AM.desktop
@@ -3794,11 +3945,13 @@ graphql-playground defined=GraphQL Playground desktop=graphql-playground-electro
 graphs defined=se.sjoerd.Graphs desktop=graphs-AM.desktop
 grapi defined=grapi desktop=grapi-AM.desktop
 gratis defined=com.gratis.desktop desktop=com.gratis.desktop
+gravewright defined=gravewright desktop=gravewright-AM.desktop
 graveyard-keeper-2-savegame-editor defined=graveyard-keeper-2-savegame-editor desktop=graveyard-keeper-2-savegame-editor-AM.desktop
 graviton defined=Graviton Editor desktop=graviton.desktop
 grayslate defined=Grayslate desktop=grayslate-AM.desktop
 grazysai defined=io.github.grazyping.GrazySAI desktop=grazysai-AM.desktop
 greenboy defined=hookshot-builder desktop=greenboy-AM.desktop
+greencam defined=com.greencam.GreenCam desktop=greencam-AM.desktop
 greenlight defined=Greenlight desktop=greenlight-desktop.desktop
 greentunnel defined=green-tunnel-desktop desktop=green-tunnel-desktop.desktop
 greybeard defined=Greybeard desktop=greybeard-companion.desktop
@@ -3845,6 +3998,8 @@ gt-dayn defined=GT-DAYN desktop=gt-dayn.desktop
 gt-muslimapp defined=gt-muslimapp desktop=gt-muslimapp-AM.desktop
 gt-sirm defined=GT-SIRM desktop=gt-sirm.desktop
 gt-stacer defined=gt-stacer desktop=gt-stacer-AM.desktop
+gt3-revisited defined=gt3r desktop=gt3-revisited-AM.desktop
+gt4-r-spec defined=gt4r desktop=gt4-r-spec-AM.desktop
 gt7-datalogger defined=io.github.jbhoorasingh.gt7-datalogger desktop=gt7-datalogger-AM.desktop
 gta-vcs-recomp defined=VCSLauncher desktop=gta-vcs-launcher.desktop
 gtasa-open-downgrader defined=me.xxanqw.gtasa-open-downgrader desktop=me.xxanqw.gtasa-open-downgrader.desktop
@@ -3888,9 +4043,11 @@ hades-emu defined=hades desktop=hades-emu-AM.desktop
 haejeokrisuai defined=haejeok-risuai desktop=haejeokrisuai-AM.desktop
 hairharpy defined=hairharpy desktop=hairharpy-AM.desktop
 hakimi-agent defined=hakimi-desktop desktop=hakimi-agent-AM.desktop
+halfdesk defined=halfdesk desktop=halfdesk.desktop
 hallucinate defined=hallucinate desktop=hallucinate-AM.desktop
 halo-3 defined=halo3 desktop=halo3.desktop
 halo-3-reloaded defined=halo3 desktop=halo3.desktop
+halo-reach defined=halo-reach desktop=halo-reach.desktop
 halo2-recomp defined=halo2-recomp desktop=halo2-recomp-AM.desktop
 halorim defined=glowframe-desktop desktop=halorim-AM.desktop
 hammer defined=hammer desktop=hammer-AM.desktop
@@ -3913,6 +4070,7 @@ harbor defined=harbor-app desktop=harbor-AM.desktop
 harbor-db defined=dev.harbordb.desktop desktop=dev.harbordb.desktop.desktop
 hard-corps-uprising defined=io.github.saulob.hard-corps-uprising desktop=io.github.saulob.hard-corps-uprising.desktop
 hardwarevisualizer defined=HardwareVisualizer desktop=hardwarevisualizer-AM.desktop
+hardwire defined=hardwire-tray desktop=hardwire-AM.desktop
 harmonoid defined=harmonoid desktop=harmonoid.desktop
 harmony-music defined=harmonymusic desktop=harmony-music-AM.desktop
 harness-kit defined=harness-kit-desktop desktop=harness-kit-AM.desktop
@@ -3948,10 +4106,13 @@ hctl source=binary desktop=- class=hctl
 hd-fpv-video-tool defined=hd_fpv_video_tool desktop=hd-fpv-video-tool-AM.desktop
 hdict defined=hdict desktop=hdict-AM.desktop
 hdlboard defined=HDLBoard desktop=io.github.rlangoy.HDLBoard.desktop
+hdremixenhanced defined=io.github.btr_rj.HDRemixEnhanced desktop=io.github.btr_rj.HDRemixEnhanced.desktop
 hdrezka-client defined=hdrezka-client desktop=hdrezka-client.desktop
 hdrmerge defined=hdrmerge desktop=hdrmerge-AM.desktop
 hdrview defined=HDRView desktop=io.github.wkjarosz.hdrview.desktop
+hdunrezka defined=hdrezka-client desktop=hdrezka-client.desktop
 hdwallet-desktop source=binary desktop=HDWallet.desktop class=HDWallet
+headcount source=binary desktop=- class=headcount
 headlamp defined=Headlamp desktop=headlamp.desktop
 headroom defined=headroom desktop=headroom-AM.desktop
 headroom-desktop defined=headroom-desktop desktop=headroom-desktop-AM.desktop
@@ -4009,6 +4170,7 @@ heroes-lore-decomp defined=heroes_lore desktop=heroes-lore-decomp-AM.desktop
 heroesprofile-uploader defined=Heroesprofile.Uploader desktop=Heroesprofile.Uploader.desktop
 heroic-games-launcher defined=Heroic desktop=heroic.desktop
 heronite defined=app.heronite.Heronite desktop=heronite-AM.desktop
+heros-tail-recompiled defined=io.github.fthomys.heros_tail_recompiled desktop=io.github.fthomys.heros_tail_recompiled.desktop
 heroscape-map-editor defined=hexoscape desktop=heroscape-map-editor-AM.desktop
 herta defined=Herta desktop=Herta.desktop
 hertzandhearts defined=hertz-and-hearts desktop=hertzandhearts-AM.desktop
@@ -4029,6 +4191,7 @@ hghub defined=huangguo-client desktop=hghub-AM.desktop
 hhd-ui defined=Handheld Daemon desktop=hhd-ui.desktop
 hibi defined=com.ryanaque.hibi desktop=com.ryanaque.hibi.desktop
 hibiki defined=hibiki desktop=hibiki-AM.desktop
+hibr defined=hibr-desktop desktop=hibr-AM.desktop
 hiddensteps defined=hiddensteps-desktop desktop=hiddensteps-AM.desktop
 hiddify-next defined=app.hiddify.com desktop=hiddify.desktop
 hide.me source=binary desktop=- class=hide.me
@@ -4047,6 +4210,7 @@ hippoxos defined=HippoxOS desktop=hippoxos-AM.desktop
 hirakusetupmanager defined=hiraku-setup-manager desktop=hirakusetupmanager-AM.desktop
 hisar defined=com.tryhisar.hisar desktop=hisar-AM.desktop
 histv-universal defined=histv desktop=histv-universal-AM.desktop
+hitch defined=hitch-os desktop=hitch-AM.desktop
 hitsounds-rs defined=dev.hitsounds-rs.app desktop=dev.hitsounds-rs.app.desktop
 hive defined=Hive desktop=hive.desktop
 hivedock defined=hivedock desktop=hivedock-AM.desktop
@@ -4059,6 +4223,7 @@ hoard-asset-manager defined=Hoard desktop=hoard-asset-manager-AM.desktop
 hobnob defined=Hobnob desktop=hobnob.desktop
 hoerbert-software defined=hoerbert desktop=hoerbert-software-AM.desktop
 hokit defined=HoKit desktop=ho-kit.desktop
+hokusai-bench defined=hokusai-bench desktop=hokusai-bench-AM.desktop
 holodisc defined=holodisc-desktop desktop=holodisc-AM.desktop
 holt defined=holt desktop=holt-AM.desktop
 holyscreen defined=app.holyscreen.presenter desktop=holyscreen-AM.desktop
@@ -4069,6 +4234,7 @@ homematic-manager defined=homematic-manager desktop=homematic-manager.desktop
 homeport defined=homeport desktop=homeport-AM.desktop
 honeycomb defined=Honeycomb desktop=honeycomb-AM.desktop
 honeydew defined=honeydew desktop=honeydew.desktop
+hongguo defined=hongguo desktop=hongguo-AM.desktop
 hongguo-drama defined=hongguo-drama desktop=hongguo-drama.desktop
 hongguo-shortdramabox defined=ShortDramaBox desktop=ShortDramaBox.desktop
 hongguo-tv defined=hongguo-tv desktop=hongguo-tv.desktop
@@ -4208,6 +4374,7 @@ ileapp defined=ileapp desktop=ileapp-AM.desktop
 illusion-agent defined=IllusionAgent desktop=IllusionAgent.desktop
 iloader defined=iloader desktop=iloader-AM.desktop
 ima2-gen defined=ima2 desktop=ima2-gen.desktop
+image-to-3d defined=image-to-3d desktop=image-to-3d-AM.desktop
 image-toolkit defined=image-toolkit desktop=image-toolkit-AM.desktop
 imageglass defined=ImageGlass desktop=io.github.d2phap.imageglass.desktop
 imagemagick defined=imagemagick desktop=imagemagick-AM.desktop
@@ -4273,6 +4440,7 @@ inkling defined=inkling-app desktop=inkling.desktop
 inknote defined=inknote desktop=inknote-AM.desktop
 inkognito defined=inkognito desktop=inkognito-AM.desktop
 inkscape defined=org.inkscape.Inkscape desktop=inkscape-AM.desktop
+inkstudio defined=ink-studio desktop=inkstudio-AM.desktop
 inktag defined=InkTagDesktop desktop=InkTagDesktop.desktop
 inkterface defined=inkterface desktop=inkterface-AM.desktop
 inkue defined=inkue desktop=inkue-AM.desktop
@@ -4336,6 +4504,7 @@ iris source=binary desktop=Iris.desktop class=iris
 iriunwebcam defined=iriunwebcam desktop=iriunwebcam-AM.desktop
 irodori-table defined=irodori-table-desktop desktop=irodori-table-AM.desktop
 iroh-fm defined=iroh-fm-desktop desktop=iroh-fm-AM.desktop
+iron-jarvis defined=Iron Jarvis desktop=iron-jarvis-desktop.desktop
 ironbullet source=binary desktop=ironbullet-AM.desktop class=ironbullet
 irontick defined=IronTick desktop=irontick-AM.desktop
 ironvise defined=ironvise-gui desktop=ironvise-AM.desktop
@@ -4376,6 +4545,7 @@ izunarecomp defined=izunarecomp desktop=izunarecomp-AM.desktop
 izwi defined=izwi-desktop desktop=izwi-AM.desktop
 jab defined=jab desktop=jab-AM.desktop
 jabref source=binary desktop=- class=jabref
+jackalope defined=jackalope-desktop desktop=jackalope-AM.desktop
 jackify defined=com.jackify.app desktop=jackify-AM.desktop
 jag defined=JaG desktop=jag-AM.desktop
 jagfx defined=jagfx desktop=jagfx-AM.desktop
@@ -4418,10 +4588,12 @@ jellytunes defined=jellytunes desktop=jellytunes.desktop
 jellyx-player defined=jellyx desktop=jellyx-player-AM.desktop
 jet-pilot defined=jet-pilot desktop=jet-pilot-AM.desktop
 jetbrains-toolbox-linux defined=jetbrains-toolbox desktop=jetbrains-toolbox-linux-AM.desktop
+jetfin defined=kattri desktop=jetfin-AM.desktop
 jetforcegemini-recompiled defined=jetforcegeminirecompiled desktop=jetforcegemini-recompiled-AM.desktop
 jetty defined=jetty desktop=jetty-AM.desktop
 jexiftoolgui defined=jexiftoolgui desktop=jexiftoolgui-AM.desktop
 jfcord defined=jfcord desktop=jfcord.desktop
+jfxchess defined=org-asdfjkl-jfxchess-gui-App desktop=jfxchess.desktop
 jgenesis defined=jgenesis desktop=jgenesis-AM.desktop
 jgenesis-cli defined=jgenesis-cli desktop=jgenesis-cli-AM.desktop
 jhentai defined=top.jtmonster.jhentai desktop=jhentai-AM.desktop
@@ -4462,6 +4634,7 @@ joystick-mapper defined=joystick-mapper desktop=joystick-mapper.desktop
 joystickgobloon defined=joystick-gobloon desktop=joystickgobloon-AM.desktop
 jpeg-viewer defined=com.jpegviewer.JpegViewer desktop=jpeg-viewer-AM.desktop
 jpg-glitch-electron defined=JPG Glitch desktop=jpg-glitch-electron.desktop
+jpla defined=jpla desktop=jpla-AM.desktop
 jq source=binary desktop=- class=jq
 jqp source=binary desktop=- class=jqp
 jreleaser defined=jreleaser desktop=jreleaser-AM.desktop
@@ -4474,10 +4647,12 @@ jsonforge defined=JsonForge desktop=jsonforge.desktop
 jsoninja defined=jsoninja desktop=jsoninja-AM.desktop
 jsonquery-gui defined=jsonquery_gui desktop=jsonquery_gui.desktop
 jsonui defined=configdeck desktop=jsonui-AM.desktop
+jstorrent defined=jstorrent-client desktop=jstorrent-AM.desktop
 juggernaut defined=Juggernaut desktop=juggernaut-desktop.desktop
 juicewrldapi-desktop defined=JuiceWRLD-API desktop=juicewrldapi-desktop.desktop
 julide defined=julide desktop=julide-AM.desktop
 julius defined=com.github.bvschaik.julius desktop=julius-AM.desktop
+july defined=July desktop=july-AM.desktop
 jumble defined=com.codytseng.jumble desktop=jumble.desktop
 jumperless-app defined=jumperless desktop=jumperless-app-AM.desktop
 junest source=binary desktop=- class=junest
@@ -4493,17 +4668,20 @@ jutukuva defined=Jutukuva desktop=jutukuva.desktop
 jw-launcher defined=JW Launcher desktop=jw-launcher.desktop
 k defined=K desktop=k.desktop
 k-lens defined=K-Lens desktop=k-lens.desktop
+k-share defined=com-kshare-desktop-MainKt desktop=k-share.desktop
 k-shell defined=kshell desktop=k-shell-AM.desktop
 k0 defined=k0 desktop=k0-AM.desktop
 k10s defined=k10s desktop=k10s-AM.desktop
 k1drive defined=io.github.kartas39.K1Drive desktop=k1drive-AM.desktop
 k1tty-tools defined=k1tty-tools desktop=k1tty-tools-AM.desktop
 k2-code defined=com.t3tools.K2Code desktop=k2code.desktop
+k2xpc defined=K2XPC desktop=k2xpc.desktop
 k8sdockside defined=k8sdockside desktop=k8sdockside-AM.desktop
 k8sight defined=k8sight desktop=k8sight.desktop
 kaas defined=Kaas desktop=kaas-AM.desktop
 kade defined=KADE desktop=kade.desktop
 kadium defined=Kadium desktop=kadium-AM.desktop
+kadooberry defined=kadooberry desktop=kadooberry-AM.desktop
 kaeri defined=app.kaeri.desktop desktop=kaeri-AM.desktop
 kaffeine defined=kaffeine desktop=kaffeine-AM.desktop
 kagan defined=kg desktop=kagan-AM.desktop
@@ -4516,6 +4694,7 @@ kaidan defined=Kaidan desktop=kaidan.desktop
 kaimen source=binary desktop=kaimen.desktop class=kaimen
 kaint defined=kaint desktop=kaint-AM.desktop
 kaizerhud-studio defined=kaizerhud desktop=kaizerhud-studio-AM.desktop
+kaji defined=dev.yldm.kaji desktop=dev.yldm.kaji.desktop
 kakera defined=kakera desktop=kakera-AM.desktop
 kalba defined=kalba desktop=kalba-AM.desktop
 kalc source=binary desktop=- class=kalc
@@ -4530,6 +4709,7 @@ kallamo defined=Kallamo desktop=Kallamo.desktop
 kanban defined=Kanban Pro desktop=kanban-pro.desktop
 kanbots defined=kanbots desktop=kanbots.desktop
 kando defined=menu.kando.Kando desktop=kando-AM.desktop
+kanekata defined=kanekata desktop=kanekata-AM.desktop
 kanivet defined=Kanivet desktop=kanivet-frontend.desktop
 kanji-dojo defined=Kanji Dojo desktop=kanji-dojo-AM.desktop
 kano-pdf-tool defined=kano_pdf_tool desktop=kano-pdf-tool-AM.desktop
@@ -4544,6 +4724,7 @@ kao defined=kao desktop=kao-AM.desktop
 kaon defined=dev.lorendb.kaon desktop=kaon-AM.desktop
 kappastream defined=kappastream desktop=kappastream-AM.desktop
 kaprotun defined=kaprotun desktop=kaprotun-AM.desktop
+kapsel defined=com.awaui.kapsel desktop=kapsel-AM.desktop
 kaptn defined=Kaptn desktop=react.desktop
 kapture defined=kapture desktop=kapture-AM.desktop
 karasu defined=karasu desktop=karasu-AM.desktop
@@ -4589,17 +4770,20 @@ keeperfx-tux-edition defined=keeperfx-launcher-qt desktop=keeperfx-tux-edition-A
 keepkey-desktop defined=KeepKey Desktop desktop=keepkey-desktop.desktop
 keeweb defined=keeweb desktop=keeweb.desktop
 kega-fusion defined=Fusion desktop=kega-fusion-AM.desktop
+kehpt defined=kehpt desktop=kehpt.desktop
 keibo-moneytracker-x86-64 source=binary desktop=keibo-moneytracker-x86-64-AM.desktop class=keibo-moneytracker-x86-64
 keisho defined=keisho desktop=keisho-AM.desktop
 kelados defined=Kelados desktop=kelados-desktop.desktop
 kelivo defined=com.psyche.kelivo desktop=com.psyche.kelivo.desktop
 kelpie defined=Kelpie desktop=kelpie.desktop
+kelvin defined=dev.kelvin.Kelvin desktop=kelvin-AM.desktop
 kement defined=KEMENT desktop=kement.desktop
 kennel defined=kennel desktop=kennel.desktop
 kenote defined=kenote desktop=kenote-AM.desktop
 kensaku defined=kensaku desktop=kensaku-AM.desktop
 kensidian defined=kensidian desktop=kensidian-AM.desktop
 kept defined=kept desktop=kept-AM.desktop
+keptbox defined=app.keptbox.desktop desktop=app.keptbox.desktop.desktop
 keqdroid defined=com.keqdroid.keqdroid desktop=keqdroid.desktop
 kerf defined=kerf-app desktop=kerf-AM.desktop
 kerminal defined=com.klpod221.Kerminal desktop=com.klpod221.Kerminal.desktop
@@ -4633,11 +4817,14 @@ keyroost defined=keyroost desktop=io.github.framefilter.keyroost.desktop
 keys defined=Keys desktop=keys.desktop
 keyscope defined=keyscope desktop=keyscope-AM.desktop
 keystore-explorer defined=org-kse-KSE desktop=kse.desktop
+keyup defined=karaoke desktop=keyup-AM.desktop
 keyviz defined=keyviz desktop=keyviz-AM.desktop
 kflash-gui defined=kflash_gui desktop=kflash-gui-AM.desktop
 kftray defined=kftray desktop=kftray-AM.desktop
 kget defined=kget desktop=kget.desktop
 kh2randomizer defined=kh2randomizer desktop=kh2randomizer-AM.desktop
+khana defined=khana desktop=khana.desktop
+khaoyu-board defined=khaoyu-board desktop=khaoyu-board-AM.desktop
 khayt defined=Khayt desktop=khayt.desktop
 kibi source=binary desktop=kibi.desktop class=kibi
 kibo defined=Kibo desktop=kibo.desktop
@@ -4653,6 +4840,7 @@ kikakuka defined=Kikakuka desktop=kikakuka-AM.desktop
 kiki defined=Kiki desktop=kiki-desktop.desktop
 kikoe defined=io.github.first_storm.Kikoe desktop=kikoe-AM.desktop
 kiku defined=Kiku desktop=kiku.desktop
+killerbench defined=KillerBench desktop=KillerBench.desktop
 kiln defined=kiln desktop=kiln-AM.desktop
 kimaitray defined=kimaitray desktop=kimaitray-AM.desktop
 kimi-code-rs defined=kimi-code-desktop desktop=kimi-code-rs-AM.desktop
@@ -4672,6 +4860,7 @@ kinetube defined=KineTube desktop=kinetube.desktop
 king-kong-recompiled defined=king_kong desktop=king-kong-recompiled-AM.desktop
 king-pong defined=KingPong desktop=com.kingalexgilbert.KingPong.desktop
 kingscode defined=kingscode-desktop desktop=kingscode-AM.desktop
+kino defined=kino desktop=kino.desktop
 kino-ssh-manager defined=ssh-manager desktop=kino-ssh-manager-AM.desktop
 kinodisc defined=kinodisc-desktop desktop=kinodisc-AM.desktop
 kinopio defined=Kinopio desktop=Kinopio.desktop
@@ -4680,6 +4869,7 @@ kinora defined=kinora desktop=kinora.desktop
 kirby-epic-yarn-recomp defined=kirby-native desktop=kirby-epic-yarn-recomp-AM.desktop
 kirby-forgotten-land-recompiled defined=ForgottenLand desktop=kirby-forgotten-land-recompiled-AM.desktop
 kirbysuperstarpc defined=kirbysuperstar desktop=kirbysuperstarpc-AM.desktop
+kiri defined=kiri desktop=kiri.desktop
 kiri-moto defined=KiriMoto desktop=grid-apps.desktop
 kirin defined=sh.tropical.kirin desktop=sh.tropical.kirin.desktop
 kirin-tool defined=kirin-tool desktop=kirin-tool-AM.desktop
@@ -4758,20 +4948,24 @@ koder defined=aixplain desktop=koder.desktop
 kofra defined=kofra-desktop desktop=kofra-AM.desktop
 koggerapp defined=KoggerApp desktop=koggerapp-AM.desktop
 koha-offline-circulation defined=kohaofflinecirculation desktop=koha-offline-circulation-AM.desktop
+kohjoh defined=johjoh desktop=kohjoh-AM.desktop
 koi defined=Koi desktop=koi-0-AM.desktop
 koishi-desktop defined=chat.koishi.desktop desktop=koishi-desktop-AM.desktop
 kolada defined=kolada desktop=kolada.desktop
 kolourpaint defined=kolourpaint desktop=kolourpaint-AM.desktop
 koma defined=koma desktop=koma-AM.desktop
 koma-studio defined=Koma Studio desktop=koma-studio.desktop
+komabot defined=com.komabot.app desktop=com.komabot.app.desktop
 komai defined=komai desktop=cc.etke.komai.desktop
 komet defined=komet desktop=komet.desktop
 komi-store defined=github-store desktop=komi-store-AM.desktop
 kompacter defined=io.github.KXZer0.Kompacter desktop=io.github.KXZer0.Kompacter.desktop
+kona defined=kona desktop=kona.desktop
 kondi defined=kondi desktop=kondi-AM.desktop
 kondo source=binary desktop=- class=kondo
 konjugate defined=konjugate desktop=com.konjugate.Konjugate.desktop
 konrul defined=konrul desktop=com.plyg.AirLink.desktop
+kontomate defined=KontoMate desktop=kontomate.desktop
 koodo-reader defined=Koodo Reader desktop=koodo-reader.desktop
 kooix-cut defined=kooix-cut-gui desktop=kooix-cut-AM.desktop
 kookapictura defined=pictura desktop=kookapictura-AM.desktop
@@ -4786,6 +4980,7 @@ koreader-nightly defined=rocks.koreader.KOReader desktop=koreader-nightly-AM.des
 kos-emojis defined=kos-emojis desktop=kos-emojis-AM.desktop
 kosmos defined=kosmos desktop=kosmos.desktop
 kotatogram defined=KotatogramDesktop desktop=kotatogramdesktop.desktop
+kotobashu defined=kotobashu desktop=kotobashu-AM.desktop
 kotodama defined=kotodama desktop=kotodama-AM.desktop
 koushi-matrix defined=koushi-desktop desktop=koushi-matrix-AM.desktop
 kova defined=kova desktop=kova-AM.desktop
@@ -4809,6 +5004,7 @@ krunker-civilian-client defined=krunker-civilian-client desktop=krunker-civilian
 kryoto-desktop defined=kryoto-desktop desktop=kryoto-desktop-AM.desktop
 krypolybot defined=Krypt PolyBot desktop=krypt-polybot.desktop
 krytrader defined=Krypt Trader desktop=krypt-trader.desktop
+kryu-android-sdk-manager defined=kryu-android-sdk-manager desktop=kryu-android-sdk-manager-AM.desktop
 ksnip defined=org.ksnip.ksnip desktop=ksnip-AM.desktop
 kstars defined=kstars desktop=kstars-AM.desktop
 ktorrent defined=org.kde.ktorrent desktop=ktorrent-AM.desktop
@@ -4830,6 +5026,7 @@ kubetower defined=kubetower desktop=kubetower-AM.desktop
 kubeverse defined=KubeVerse desktop=KubeVerse.desktop
 kubik defined=io.github.dionatansimioni.kubik desktop=kubik-AM.desktop
 kubiki defined=kubiki desktop=kubiki-AM.desktop
+kubushka defined=kubushka desktop=kubushka.desktop
 kuby defined=kuby desktop=kuby-AM.desktop
 kucedr defined=Kucedr desktop=kucedr-desktop.desktop
 kudu defined=Kudu desktop=kudu.desktop
@@ -4870,6 +5067,7 @@ laborany defined=LaborAny desktop=laborany.desktop
 labplot defined=org.kde.labplot desktop=labplot-AM.desktop
 lache-mon-android defined=lache_mon_android desktop=lache-mon-android-AM.desktop
 lachesis defined=Lachesis desktop=@lachesiselectron-main.desktop
+lactic defined=lactic desktop=Lactic Preview.desktop
 ladybird defined=org.ladybird.Ladybird desktop=ladybird-AM.desktop
 lagrange defined=lagrange desktop=fi.skyjake.Lagrange.desktop
 laidout defined=laidout desktop=laidout-AM.desktop
@@ -4901,6 +5099,7 @@ laqta defined=io.github.etherll.Laqta desktop=io.github.etherll.Laqta.desktop
 laralinux defined=laralinux desktop=laralinux-AM.desktop
 lararadio defined=LaraRadio desktop=LaraRadio.desktop
 laravel-kit defined=Laravel Kit desktop=laravel-kit.desktop
+larecomp defined=larecomp desktop=dev.larecomp.launcher.desktop
 larpvit defined=larpvit desktop=larpvit-AM.desktop
 lasrecomp defined=lasrecomp desktop=lasrecomp-AM.desktop
 lasso defined=throne-desktop desktop=lasso-AM.desktop
@@ -4911,6 +5110,7 @@ lataris defined=lataris-desktop desktop=lataris-AM.desktop
 latch defined=Latch desktop=latch.desktop
 latent-library defined=latent-library desktop=latent-library-AM.desktop
 latent-model-organizer defined=Latent Model Organizer desktop=latent-model-organizer-desktop.desktop
+latte-books defined=latte-books desktop=latte-books-AM.desktop
 lattes-manager defined=lattes-app desktop=lattes-manager-AM.desktop
 lattice defined=research-writer desktop=lattice-AM.desktop
 lattice-term defined=lattice-term desktop=lattice-term-AM.desktop
@@ -4948,6 +5148,7 @@ leafdesk defined=Leafdesk desktop=leafdesk-desktop.desktop
 leafflasher-pc defined=LeafFlasher desktop=leafflasher.desktop
 leaflet defined=com.potatoproject.notes desktop=leaflet-AM.desktop
 leagent defined=leagent-desktop desktop=leagent-desktop.desktop
+leandoc defined=leandoc desktop=io.github.abooodbah.leandoc.desktop
 leanmark defined=io.github.abooodbah.leanmark desktop=leanmark-AM.desktop
 leanrows defined=io.github.abooodbah.leanrows desktop=leanrows-AM.desktop
 leanstudio defined=leanstudio desktop=leanstudio-AM.desktop
@@ -4967,3 +5168,799 @@ leeef-reader defined=leeef_reader desktop=leeef-reader-AM.desktop
 leepanel defined=leepanel desktop=leepanel-AM.desktop
 legacy-scrobbler defined=Legacy Scrobbler desktop=legacy-scrobbler-AM.desktop
 legacylauncher defined=org-springframework-boot-loader-PropertiesLauncher desktop=legacylauncher-AM.desktop
+legcord defined=legcord desktop=legcord.desktop
+lege defined=lege desktop=lege-AM.desktop
+legendary-kingdoms defined=com.games.LegendaryKingdoms desktop=legendary-kingdoms-AM.desktop
+legio defined=legio desktop=legio-AM.desktop
+legion2 defined=legion2 desktop=legion2-AM.desktop
+legit defined=legit-app desktop=legit-AM.desktop
+lekis-music defined=dev.lekis.lekis desktop=dev.lekis.lekis.desktop
+lemon defined=lemon-lime desktop=lemon-AM.desktop
+lemonade defined=lemonade-app desktop=lemonade.desktop
+lemonsees defined=LemonSees desktop=lemonsees.desktop
+lenovo-legion-control defined=com.encomjp.legion-settings desktop=lenovo-legion-control-AM.desktop
+lenovomotofirmwaredownloader defined=LenovoMotoFirmwareDown desktop=lenovomotofirmwaredownloader-AM.desktop
+lens defined=lens desktop=lens-desktop.desktop
+lensborder-pro defined=app desktop=lensborder-pro-AM.desktop
+lenslaber defined=LensLaber desktop=lenslaber-AM.desktop
+lenslink defined=lenslink desktop=lenslink-AM.desktop
+lenspect defined=io.github.vmkspv.lenspect desktop=lenspect-AM.desktop
+lenstica defined=lenstica desktop=Lenstica.desktop
+leocad defined=leocad desktop=leocad-AM.desktop
+leolink defined=leolink desktop=io.github.tombueng.leolink.desktop
+leominigames defined=leominigames desktop=leominigames-AM.desktop
+leomoon-subfix defined=com.leomoon.SubFix desktop=leomoon-subfix-AM.desktop
+leon defined=com.svenjacobs.app.leon desktop=leon-AM.desktop
+leonardo defined=com-ross-leonardo-LeonardoApp desktop=com-ross-leonardo-LeonardoApp.desktop
+leonflix defined=Leonflix desktop=leonflix.desktop
+lepton defined=Lepton desktop=lepton.desktop
+lerxu defined=Lerxu desktop=lerxu.desktop
+lescovex defined=lescovex desktop=lescovex.desktop
+leshade defined=leshade desktop=leshade-AM.desktop
+less3 defined=less3 desktop=less3-AM.desktop
+lessai defined=lessai desktop=lessai-AM.desktop
+lets-bend defined=BluesHarpBendingApp desktop=lets-bend-AM.desktop
+letsflutssh defined=letsflutssh desktop=letsflutssh.desktop
+leviathan defined=Leviathan desktop=leviathan.desktop
+levior defined=io.gitlab.levior desktop=levior-AM.desktop
+lexi-game-translator defined=Lexi desktop=lexi.desktop
+lexido source=binary desktop=- class=lexido
+lexiglance defined=io.github.mattfor.lexiglance desktop=lexiglance-AM.desktop
+lexopen defined=LexOpen desktop=lexopen.desktop
+lf source=binary desktop=- class=lf
+lf-botonera-de-efectos defined=tauri-app desktop=lf-botonera-de-efectos-AM.desktop
+lf2-port defined=io.github.SomeoneIsWorking.lf2-port desktop=lf2-port-AM.desktop
+lgl-papercutter defined=com.linuxgamerlife.lgl-papercutter desktop=lgl-papercutter-AM.desktop
+lhsync defined=lhsync desktop=lhsync-AM.desktop
+liang-desktop-pet defined=Liang Desktop Pet desktop=liang-desktop-pet.desktop
+libassist defined=LibAssist desktop=libassist.desktop
+libation defined=Libation desktop=libation-AM.desktop
+libertem defined=libertem desktop=libertem-AM.desktop
+libr-agent defined=libragent desktop=libr-agent-AM.desktop
+libra-nextgen defined=Libra Desktop desktop=libra-desktop.desktop
+libraos-next defined=com.libraos.next desktop=com.libraos.next.desktop
+libre-dt-lab defined=libre-dt-lab desktop=org.libredtlab.libredtlab.desktop
+libre-panel defined=libre-panel desktop=libre-panel-AM.desktop
+librecad defined=librecad desktop=librecad-AM.desktop
+librecalculator defined=libre-calculator-desktop desktop=librecalculator-AM.desktop
+libreconnect defined=libreconnect desktop=libreconnect-AM.desktop
+librecorsa defined=LibreCorsa desktop=librecorsa-desktop.desktop
+librefastbootfirmwareflasher defined=lfff-gui desktop=librefastbootfirmwareflasher-AM.desktop
+libreflash defined=libreflash desktop=libreflash-AM.desktop
+libregate defined=libregate desktop=io.github.zrebar.libregate.desktop
+librelane source=binary desktop=- class=librelane
+libremines defined=libremines desktop=libremines-AM.desktop
+libreoffice defined=libreoffice-startcenter desktop=startcenter.desktop
+librepaint defined=librepaint desktop=io.github.serika12345.librepaint.desktop
+librepcb defined=org.librepcb.LibrePCB desktop=librepcb-AM.desktop
+librepdf defined=LibrePDF Studio desktop=librepdf-studio.desktop
+libreremoteplay source=binary desktop=- class=libreremoteplay
+librescore defined=librescore desktop=librescore-AM.desktop
+libresplit defined=libresplit desktop=libresplit-AM.desktop
+libresprite defined=libresprite desktop=libresprite.desktop
+libretoon defined=libretoon desktop=libretoon-AM.desktop
+libretto defined=Libretto desktop=libretto-desktop.desktop
+libretune defined=libretune desktop=libretune-AM.desktop
+librewolf defined=librewolf desktop=net.librewolf.LibreWolf.desktop
+licasa defined=licasa desktop=licasa-AM.desktop
+lichii defined=lichii desktop=io.github.zortos293.lichii.desktop
+lichtblick source=binary desktop=lichtblick-AM.desktop class=lichtblick
+lienetwork defined=com.lie2srvv.network desktop=LieNetwork.desktop
+life-parental-control defined=life-parental-control desktop=life-parental-control.desktop
+lifeglance defined=lifeglance desktop=lifeglance.desktop
+lifeline defined=lifeline-app desktop=lifeline-AM.desktop
+lifer defined=lifer-desktop desktop=lifer-AM.desktop
+liftgate defined=liftgate-desktop desktop=liftgate-desktop.desktop
+light-git-client defined=Light-Git desktop=light-git-client.desktop
+light-matter defined=org.hexmode.light-matter desktop=light-matter.desktop
+light-phone-manager defined=Light Phone Manager desktop=light-phone-manager.desktop
+lightcraft defined=ai.storyteller.lightcraft desktop=ai.storyteller.lightcraft.desktop
+lightcraft-nightly defined=ai.storyteller.lightcraft.nightly-v1 desktop=ai.storyteller.lightcraft.nightly-v1.desktop
+lighter defined=io.github.lighter_app.lighter desktop=io.github.lighter_app.lighter.desktop
+lightforge defined=pro.tuxcore.Lightforge desktop=pro.tuxcore.Lightforge.desktop
+lighthouse defined=Lighthouse desktop=lighthouse-AM.desktop
+lightmeetspiano defined=lightmeetspiano desktop=lightmeetspiano-AM.desktop
+lightning defined=Lightning desktop=lightning-app.desktop
+lightning-p2p defined=lightning-p2p desktop=lightning-p2p-AM.desktop
+lightning-peach-wallet defined=Peach Wallet desktop=lightning-peach-wallet.desktop
+lightread defined=lightread desktop=lightread-AM.desktop
+lightroom-classic-on-linux defined=lightroom.exe desktop=lightroom-classic-on-linux.desktop
+lightvideo defined=lightvideo desktop=lightvideo-AM.desktop
+lightzone defined=lightzone desktop=lightzone-AM.desktop
+liground defined=liground desktop=liground.desktop
+liketaskmanager defined=LikeTaskManager desktop=liketaskmanager-AM.desktop
+liko-12 source=binary desktop=liko-12-handler-AM.desktop class=liko-12
+lil-buddy defined=Lil Buddy desktop=lil-buddy-AM.desktop
+lila-player defined=Lila desktop=lila-player-AM.desktop
+lilygo-spark defined=LILYGO Spark desktop=lilygo-spark.desktop
+lilytub defined=lilytub-studio desktop=lilytub-AM.desktop
+limboo defined=Limboo desktop=Limboo.desktop
+limn defined=limn-app desktop=limn-AM.desktop
+limo-cad defined=limo-cad desktop=limo-cad.desktop
+limoniter defined=com.limoniter.Limoniter desktop=com.limoniter.Limoniter.desktop
+limpet defined=limpet desktop=limpet.desktop
+limusic defined=limusic-native desktop=limusic-native.desktop
+limux defined=dev.limux.linux desktop=dev.limux.linux.desktop
+linc defined=linc desktop=linc-AM.desktop
+lincom defined=lincom-app desktop=lincom-AM.desktop
+lindbergh-loader defined=lindbergh-loader desktop=lindbergh-loader-AM.desktop
+lindo defined=lindo-desktop desktop=lindo-AM.desktop
+lindvb defined=io.github.thommy87.LinDVB desktop=lindvb-AM.desktop
+lineae defined=lineae desktop=lineae-AM.desktop
+linedancer defined=linedancer desktop=linedancer-AM.desktop
+linefeed defined=linefeed-gui desktop=linefeed-AM.desktop
+linetta defined=linetta-desktop desktop=linetta-AM.desktop
+liney defined=dev.cytechteam.liney desktop=dev.cytechteam.liney.desktop
+linger defined=linger-client desktop=linger-AM.desktop
+linguagacha defined=LinguaGacha desktop=linguagacha.desktop
+linguareader defined=LinguaReader desktop=LinguaReader.desktop
+lingueez defined=Lingueez desktop=Lingueez.desktop
+linjun defined=霖君 desktop=linjun.desktop
+link-helm defined=link-helm-desktop desktop=link-helm-AM.desktop
+linkcode defined=LinkCode desktop=linkcode.desktop
+linked defined=linked desktop=linked.desktop
+linker defined=dev.linker.app desktop=dev.linker.app.desktop
+linkgauge defined=linkgauge desktop=linkgauge-AM.desktop
+linkjobclient defined=Lynccontainer desktop=linkjobclient-AM.desktop
+linkora defined=linkora desktop=linkora-AM.desktop
+linkquisition defined=linkquisition desktop=linkquisition-AM.desktop
+linksight defined=linksight desktop=LinkSight.desktop
+linkstudio defined=dls-gui desktop=linkstudio.desktop
+linnet defined=linnet desktop=linnet-AM.desktop
+linnex-desktop source=binary desktop=- class=linnex-desktop
+linphone defined=linphone desktop=linphone-AM.desktop
+lintd defined=lintd desktop=lintd-AM.desktop
+linuwu-sense-gui defined=linuwu-sense-gui desktop=linuwu-sense-gui-AM.desktop
+linux-command-library defined=linuxcommandlibrary desktop=linux-command-library-AM.desktop
+linux-intel-undervolt-gui defined=UndervoltGUI desktop=linux-intel-undervolt-gui.desktop
+linuxaircombat defined=lac desktop=linuxaircombat-AM.desktop
+linuxdeploy source=binary desktop=- class=linuxdeploy
+linuxdeployqt source=binary desktop=linuxdeployqt.desktop class=linuxdeployqt
+linuxqq defined=QQ desktop=qq.desktop
+linuxtoys defined=linuxtoys.py desktop=linuxtoys-AM.desktop
+linuxwallpaper defined=tauri-app desktop=linuxwallpaper-AM.desktop
+linwood-butterfly defined=dev.linwood.butterfly desktop=linwood-butterfly-AM.desktop
+linxira-zeta defined=Zeta desktop=zeta-desktop.desktop
+linxiv defined=linxiv-app desktop=linxiv-AM.desktop
+lionssh defined=lion-ssh desktop=lionssh-AM.desktop
+lipwise defined=lipwise desktop=lipwise-AM.desktop
+liquidframes defined=liquidframes desktop=liquidframes-AM.desktop
+liquidlauncher defined=liquidlauncher desktop=liquidlauncher-AM.desktop
+lirah defined=lirah desktop=lirah-AM.desktop
+lisk-desktop defined=Lisk desktop=lisk-desktop.desktop
+listen.moe defined=LISTEN.moe desktop=listen.moe-desktop-app.desktop
+listen1-desktop defined=Listen1 desktop=listen1.desktop
+listenmoe defined=io.github.noobping.listenmoe desktop=listenmoe-AM.desktop
+listexteditor defined=亿方听力大师 desktop=listexteditor.desktop
+lite-explorer defined=liteexplorer desktop=lite-explorer-AM.desktop
+lite-md-viewer defined=WTMD desktop=lite-md-viewer.desktop
+lite-xl defined=org.lite_xl.lite_xl desktop=org.lite_xl.lite_xl.desktop
+liteconnect defined=LiteConnect desktop=lite-connect.desktop
+litecord defined=litecord desktop=litecord-AM.desktop
+litedb defined=LiteDB desktop=litedb-AM.desktop
+litefin defined=litefin desktop=litefin-AM.desktop
+liteide defined=liteide desktop=liteide-AM.desktop
+litematica-nova defined=Litematica-Nova desktop=Litematica Nova.desktop
+litematicapreview defined=LitematicaPreview desktop=dev.litematica.preview.desktop
+liteterm defined=guishell-tauri desktop=liteterm-AM.desktop
+lithic-uk defined=Lithic desktop=lithic-uk-AM.desktop
+litime source=binary desktop=- class=litime
+little-apartment-big-city defined=little-apartment desktop=little-apartment-big-city-AM.desktop
+little-launcher defined=io.github.RyanEwen.LittleLauncher desktop=io.github.RyanEwen.LittleLauncher.desktop
+littleplanet defined=littleplanet desktop=littleplanet.desktop
+live-plus-plus defined=live++ desktop=live-plus-plus.desktop
+live-translation defined=live-translation desktop=live-translation-AM.desktop
+live-video-magnification source=binary desktop=- class=live-video-magnification
+liveagent defined=liveagent desktop=liveagent-AM.desktop
+liveclaw defined=LiveClaw desktop=liveclaw.desktop
+livefaceswap defined=LiveFaceSwap desktop=livefaceswap-desktop.desktop
+liveme-pro-tools defined=LiveMe Pro Tools desktop=liveme-pro-tools.desktop
+liveplay defined=LivePlay desktop=liveplay.desktop
+livesub defined=livesub desktop=livesub.desktop
+livi defined=LIVI desktop=dev.f-io.livi.desktop
+lk-harness defined=LK Harness desktop=lk-harness.desktop
+llama-recipe-manager defined=llama-recipe-manager desktop=llama-recipe-manager-AM.desktop
+llama-server-manager defined=llama-server-manager desktop=llama-server-manager-AM.desktop
+llauncher defined=llauncher desktop=llauncher-AM.desktop
+llm-advisor defined=llm-advisor desktop=llm-advisor-AM.desktop
+llm-hub defined=app.llmhub.Desktop desktop=app.llmhub.Desktop.desktop
+llm-manager defined=llm-manager desktop=llm-manager-AM.desktop
+llm-model-manager defined=LLM Model Manager desktop=llm-model-manager.desktop
+llm-protocol-gateway defined=LLM Protocol Gateway desktop=llm-protocol-gateway.desktop
+llm-wiki defined=llm-wiki desktop=llm-wiki-AM.desktop
+llmspeedtest defined=llm-speedtest desktop=llmspeedtest-AM.desktop
+lm-clipper defined=Lunar Clipper desktop=lm-clipper.desktop
+lm-studio-bench defined=io.github.Ajimaru.LMStudioBench desktop=lm-studio-bench-AM.desktop
+lmms defined=lmms desktop=lmms-AM.desktop
+lmstudio defined=ai.elementlabs.lmstudio desktop=ai.elementlabs.lmstudio.desktop
+lnwjud defined=lnwjud desktop=lnwjud-AM.desktop
+lnxngfmsdm defined=lnxngfmsdm desktop=lnxngfmsdm-AM.desktop
+loa-logs defined=loa-logs desktop=loa-logs-AM.desktop
+loach defined=loach desktop=loach-AM.desktop
+loaderly defined=com.loaderly.app desktop=com.loaderly.app.desktop
+loadout defined=loadout desktop=loadout-AM.desktop
+loaf-fm defined=loaf desktop=loaf-fm-AM.desktop
+loams defined=loams-desktop desktop=loams-desktop.desktop
+lobby source=binary desktop=- class=lobby
+lobehub defined=LobeHub desktop=lobehub-desktop-canary.desktop
+lobole defined=org.lobole.Lobole desktop=lobole-AM.desktop
+loby defined=Loby desktop=loby-AM.desktop
+loca defined=loca-desktop desktop=loca-AM.desktop
+locademy defined=locademy desktop=locademy-AM.desktop
+local-ai-route defined=local-ai-route desktop=local-ai-route-AM.desktop
+local-browser defined=Local Browser desktop=local-browser.desktop
+local-lake-notes defined=local-lake-notes desktop=local-lake-notes-AM.desktop
+local-mcp defined=localmcp desktop=local-mcp-AM.desktop
+local-notebook-lm-app defined=Local NotebookLM desktop=local-notebooklm-app.desktop
+local-operator-ui defined=Local Operator desktop=local-operator-ui.desktop
+local-security-pass-vault defined=vaultpass-desktop desktop=local-security-pass-vault-AM.desktop
+local-upscale defined=localsr-next desktop=local-upscale-AM.desktop
+localbrain defined=localbrain desktop=localbrain-AM.desktop
+localchat defined=LocalChat desktop=localchat.desktop
+localflow defined=localflow desktop=localflow-AM.desktop
+localgen-new defined=localgen desktop=localgen-new-AM.desktop
+localguard defined=localguard-gui desktop=localguard-AM.desktop
+localheart defined=localheart desktop=localheart-AM.desktop
+localhost-hub defined=localhost-hub desktop=localhost-hub-AM.desktop
+localitfy defined=localtify desktop=localtify.desktop
+localleaf defined=localleaf desktop=localleaf-AM.desktop
+locally-uncensored defined=locally-uncensored desktop=locally-uncensored-AM.desktop
+localmind defined=localmind desktop=localmind-AM.desktop
+localrouter defined=localrouter desktop=localrouter-AM.desktop
+localscribe defined=localscribe desktop=localscribe-AM.desktop
+localsend defined=org.localsend.localsend_app desktop=org.localsend.localsend_app.desktop
+localstack-explorer defined=LocalStack Explorer desktop=@localstack-explorerdesktop.desktop
+localwallet defined=localwallet desktop=localwallet-AM.desktop
+localwrap-electron defined=LocalWrap desktop=localwrap.desktop
+localyapper defined=localyapper desktop=localyapper-AM.desktop
+locaryn defined=locaryn-desktop desktop=locaryn-AM.desktop
+locator-labs-app defined=LocatorLabs desktop=locatorlabs.desktop
+lociant defined=io.lociant.Lociant desktop=lociant-AM.desktop
+lockbook-cli source=binary desktop=- class=lockbook-cli
+lockbook-desktop source=binary desktop=lockbook-desktop-AM.desktop class=lockbook-desktop
+lockbox-local defined=lockbox-local desktop=lockbox-local-AM.desktop
+locknote-ai defined=locknote-ai desktop=locknote-ai-AM.desktop
+lockra defined=lockra-desktop desktop=lockra-AM.desktop
+lockroot defined=Lockroot desktop=lockroot.desktop
+locust defined=locust desktop=locust.desktop
+lode defined=lode desktop=lode-AM.desktop
+loenn source=binary desktop=loenn-handler-AM.desktop class=loenn
+lofi defined=lofi desktop=lofi.desktop
+log4ym defined=log4ym desktop=log4ym-desktop.desktop
+logcat-on defined=logcat-on desktop=logcat-on-AM.desktop
+logcatview defined=logcat-view desktop=logcatview-AM.desktop
+logdeck defined=LogDeck desktop=logdeck.desktop
+logia defined=logia desktop=logia-AM.desktop
+loginized defined=Loginized desktop=loginized.desktop
+logpile defined=Logpile desktop=logpile.desktop
+logseq defined=Logseq desktop=logseq.desktop
+logseq-og defined=Logseq OG desktop=Logseq-OG.desktop
+logsquirl defined=logsquirl desktop=logsquirl-AM.desktop
+loka defined=loka desktop=loka-AM.desktop
+loki defined=Lowkey Media Viewer desktop=loki.desktop
+lokus defined=lokus-desktop desktop=lokus-AM.desktop
+lolping defined=lolping desktop=lolping.desktop
+long-screenshot defined=longscreenshot desktop=long-screenshot-AM.desktop
+lookatstudy defined=LookatStudy desktop=lookatstudy.desktop
+loom defined=Loom Desktop desktop=loom-desktop.desktop
+loomtrak defined=LoomTrak desktop=loomtrak.desktop
+loongport defined=LoongPort desktop=loongport-AM.desktop
+looofix defined=LooofiX desktop=looofix.desktop
+loop defined=Loop desktop=loop.desktop
+loopauditioneer defined=LoopAuditioneer desktop=loopauditioneer-AM.desktop
+loopcraft defined=ai.storyteller.loopcraft.nightly-v1 desktop=ai.storyteller.loopcraft.nightly-v1.desktop
+looper defined=com.looper.player desktop=com.looper.player.desktop
+loot-table defined=loot-table desktop=loot-table-AM.desktop
+loqa-apps defined=loqa-desktop desktop=loqa-apps-AM.desktop
+lora-studio defined=lora-studio desktop=lora-studio-AM.desktop
+lorastudio defined=lorastudio desktop=lorastudio-AM.desktop
+lore defined=Lore desktop=lore.desktop
+lore-forge defined=Lore Forge desktop=lore-forge.desktop
+lorecraft defined=lorecraft desktop=lorecraft-AM.desktop
+lorenz defined=lorenz desktop=lorenz-AM.desktop
+loricad defined=loricad desktop=loricad.desktop
+lorien defined=Lorien desktop=lorien-AM.desktop
+lossless-cut defined=losslesscut desktop=losslesscut.desktop
+lost-paradise defined=lost-paradise desktop=lost-paradise-AM.desktop
+lostark-explorer defined=LostArkExplorer desktop=lostark-explorer-AM.desktop
+lostkit-electron defined=LostKit-2 desktop=lostkit-2-by-losthq-team.desktop
+lostodysseyrecomp defined=io.github.freefrank.LostOdysseyRecomp desktop=lostodysseyrecomp-AM.desktop
+lotei-qflipper defined=qFlipper desktop=lotei-qflipper-AM.desktop
+lotti defined=Lotti desktop=lotti-AM.desktop
+loudr defined=loudr desktop=loudr-AM.desktop
+loukai defined=Loukai Karaoke desktop=loukai-app.desktop
+loungecat-desktop defined=LoungeCat desktop=io.github.binkiewka.LoungeCat.desktop
+loupe defined=loupe desktop=loupe-AM.desktop
+love defined=love desktop=love-AM.desktop
+lovelace defined=Lovelace desktop=lovelace-AM.desktop
+lovelive defined=LoveLive音乐播放器 desktop=lovelive-music-player.desktop
+lovesay source=binary desktop=- class=lovesay
+lovr defined=lovr desktop=lovr-AM.desktop
+lovr-playspace defined=lovr-playspace desktop=lovr-playspace-AM.desktop
+lovshot defined=lovshot desktop=lovshot-AM.desktop
+lowfi source=binary desktop=- class=lowfi
+lownotes defined=lownotes desktop=lownotes.desktop
+lp-engine defined=loveplus desktop=lp-engine-AM.desktop
+lpm defined=lpm-desktop desktop=lpm.desktop
+lpub3d defined=lpub3d desktop=lpub3d-AM.desktop
+lrc defined=lrc-desktop desktop=lrc-AM.desktop
+lrcget defined=lrcget desktop=lrcget-AM.desktop
+lrp-mnm defined=lrp_mnm desktop=lrp-mnm-AM.desktop
+lsd source=binary desktop=- class=lsd
+lspanel defined=lspanel desktop=lspanel-AM.desktop
+lstack defined=LStack desktop=lstack.desktop
+ltc-program-changes defined=LTC Program Changes desktop=ltc-program-changes.desktop
+ltools defined=ltools desktop=ltools-AM.desktop
+ltx-desktop defined=LTX Desktop desktop=ltx-desktop.desktop
+luanti defined=luanti desktop=luanti-AM.desktop
+lucerne defined=lucerne desktop=lucerne-AM.desktop
+lucid defined=Lucid desktop=lucid.desktop
+lucidagentide defined=LucidAgentIDE desktop=lucidagentide-desktop.desktop
+lucidssh defined=LucidSSH desktop=lucidssh.desktop
+lucy defined=Lucy desktop=lucy-ai.desktop
+ludo defined=Ludo desktop=ludo-AM.desktop
+luducard defined=luducard-tauri desktop=luducard-AM.desktop
+ludusavi source=binary desktop=ludusavi-AM.desktop class=ludusavi
+luffy-create defined=Luffy Create desktop=luffy-create.desktop
+lug-helper defined=org.starcitizen_lug.lug-helper desktop=lug-helper-AM.desktop
+lugforth defined=lugforth desktop=lugforth-AM.desktop
+lukan defined=lukan-desktop desktop=lukan-AM.desktop
+luluconnect defined=lulupet desktop=lulupet.desktop
+lumabrowser defined=LumaBrowser desktop=lumabrowser.desktop
+lume defined=lume desktop=lume-AM.desktop
+lumela defined=lumela desktop=lumela-AM.desktop
+lumen defined=Lumen desktop=lumen-AM.desktop
+lumi defined=Lumi desktop=lumi.desktop
+lumi-ai defined=lumi-ai desktop=lumi-ai-AM.desktop
+lumichats-offline-llm defined=LumiChats desktop=lumichats-offline-llm-AM.desktop
+lumina defined=lumina desktop=lumina-AM.desktop
+lumina-note defined=Lumina Note desktop=lumina-note.desktop
+luminakraftlauncher defined=luminakraft-launcher desktop=luminakraftlauncher-AM.desktop
+luminary defined=luminary-desktop desktop=luminary-AM.desktop
+luminastock defined=LuminaStock desktop=luminastock.desktop
+luminous defined=LuminousMusicPlayer desktop=luminous-AM.desktop
+lumisync defined=lumisync desktop=lumisync-AM.desktop
+lumitype defined=lumitype desktop=lumitype-AM.desktop
+lumiverse defined=lumiverse-tray desktop=lumiverse-AM.desktop
+lumo defined=lumo desktop=lumo-AM.desktop
+lumovi defined=Lumovi desktop=lumovi.desktop
+lumtub defined=io.github.lumtub.nsh desktop=io.github.lumtub.nsh.desktop
+luna defined=luna desktop=luna.desktop
+lunacraft defined=lunacraft desktop=lunacraft-AM.desktop
+lunar-client defined=lunarclient desktop=lunarclient.desktop
+lunatask defined=Lunatask desktop=lunatask.desktop
+lune defined=lune desktop=lune-AM.desktop
+lunex defined=lunex desktop=lunex-AM.desktop
+lunodb defined=lunodb desktop=lunodb.desktop
+luogu-markdown-editor defined=luogu-markdown-editor desktop=洛谷 Markdown 编辑器.desktop
+luominest defined=LuomiNest desktop=luominest-desktop.desktop
+luotopia defined=luotopia desktop=luotopia.desktop
+lurkloot defined=lurkloot-desktop desktop=lurkloot-AM.desktop
+lutris defined=net.lutris.Lutris desktop=lutris-AM.desktop
+lutris-gamepad-ui defined=lutris gamepad ui desktop=lutris-gamepad-ui.desktop
+lux-tty defined=lux-tty desktop=lux-tty-AM.desktop
+luxclient defined=Lux desktop=lux.desktop
+luxe defined=luxe desktop=luxe-AM.desktop
+luxmc defined=luxmc desktop=luxmc-AM.desktop
+luxtunes defined=luxtunes desktop=luxtunes.desktop
+lv-studio defined=lv-studio desktop=lv-studio.desktop
+lvgl-editor defined=io.lvgl.pro-editor desktop=io.lvgl.pro-editor.desktop
+lvji-travel defined=lvji desktop=lvji.desktop
+lwa-fm source=binary desktop=- class=lwa-fm
+lwe defined=lwe-shell desktop=lwe-AM.desktop
+lwfg defined=lfg-linux desktop=lwfg-AM.desktop
+lx-music-am defined=lx-music-am desktop=lx-music-am-AM.desktop
+lx-music-desktop defined=lx-music-desktop desktop=lx-music-desktop.desktop
+lx-notepad defined=com.progomon.LxNotepad desktop=lx-notepad-AM.desktop
+lxtask defined=lxtask desktop=lxtask-AM.desktop
+lyceum defined=Lyceum desktop=lyceum.desktop
+lychi-core defined=lychi-app desktop=lychi-core-AM.desktop
+lycosa defined=lycosa-desktop desktop=lycosa-AM.desktop
+lydia defined=lydia desktop=lydia.desktop
+lykeion defined=Lykeion desktop=lykeion.desktop
+lynel-desktop defined=Lynel Desktop desktop=lynel-desktop.desktop
+lynko defined=lynko desktop=lynko-AM.desktop
+lynn-desktop defined=lynn-desktop desktop=lynn-desktop-AM.desktop
+lynote-notetaker defined=Lynote NoteTaker desktop=lynote-notetaker.desktop
+lynx defined=lynx-app desktop=lynx-AM.desktop
+lynx-share defined=com.lynx_share.LYNX desktop=lynx-share-AM.desktop
+lyon defined=app desktop=lyon-AM.desktop
+lyra defined=Lyra desktop=Lyra.desktop
+lyra-music defined=lyra-music desktop=lyra-music.desktop
+lyrenne defined=com-lyrenne-desktop-MainKt desktop=lyrenne.desktop
+lyric-display-app defined=LyricDisplay desktop=lyric-display-app.desktop
+lyricade defined=lyricade desktop=lyricade-AM.desktop
+lyricistant defined=Lyricistant desktop=lyricistant.desktop
+lyricpane defined=lyricpane desktop=lyricpane-AM.desktop
+lz-multicam-planner defined=LZ Multicam Planner desktop=lz-multicam-planner.desktop
+m defined=m desktop=m.desktop
+m3u8quicker defined=m3u8quicker desktop=m3u8quicker-AM.desktop
+m5uploader defined=m5uploader desktop=m5uploader-AM.desktop
+m7wall defined=m7wall desktop=m7wall-AM.desktop
+m88m defined=m88m desktop=m88m-AM.desktop
+mabiao defined=mabiao desktop=mabiao-AM.desktop
+macaco defined=Macaco desktop=macaco.desktop
+macchina source=binary desktop=- class=macchina
+macgram defined=macgram desktop=macgram-AM.desktop
+machete-ps5-backup-manager defined=machete desktop=machete-ps5-backup-manager-AM.desktop
+macpipegui defined=MacPipeGUI Multi desktop=macpipegui-multi.desktop
+macrohardtodo defined=macrohard-todo desktop=macrohardtodo-AM.desktop
+macronyx defined=Macronyx desktop=macronyx.desktop
+macsigner defined=macsigner-app desktop=MacSigner.desktop
+macusanite defined=macusanite desktop=macusanite-AM.desktop
+madedit defined=MadEdit desktop=madedit.desktop
+madhav defined=Madhav desktop=madhav.desktop
+maestro defined=Maestro desktop=maestro.desktop
+magekit-app defined=MageKit desktop=magekit-app-AM.desktop
+magento2-upgrade-gui defined=magento2-upgrade-gui desktop=magento2-upgrade-gui.desktop
+mages defined=Mages desktop=io.github.mlm_games.mages.desktop
+maggba defined=arq_gba desktop=maggba-AM.desktop
+magic defined=magic desktop=magic-AM.desktop
+magicfountain defined=magicfountain desktop=magicfountain-AM.desktop
+magicterm defined=Magic Term desktop=@magictermdesktop.desktop
+magiespdf defined=Magies Office desktop=magies-office.desktop
+magna-urbis defined=magna-urbis-v2-desktop desktop=magna-urbis-AM.desktop
+magnetite defined=magnetite desktop=magnetite.desktop
+magneto defined=magneto-app desktop=magneto-AM.desktop
+magnifico defined=io.github.wfpaisa.Magnifico desktop=magnifico-AM.desktop
+magnolia defined=magnolia desktop=magnolia-AM.desktop
+magnolie-organizer defined=magnolie-organizer desktop=magnolie-organizer-AM.desktop
+magpie defined=magpie desktop=magpie-AM.desktop
+magpie-rust defined=magpie-rust-desktop desktop=magpie-rust-AM.desktop
+mah defined=mah desktop=mah-AM.desktop
+mahjong-utils-app defined=mahjong-utils-app desktop=mahjong-utils-app-AM.desktop
+mahodown defined=mahodown desktop=mahodown-AM.desktop
+maia defined=io.github.yappologistic.Maia desktop=io.github.yappologistic.Maia.desktop
+maicord defined=io.github.maj113.MaiCord desktop=io.github.maj113.MaiCord.desktop
+mail defined=com.flectar.mail desktop=com.flectar.mail.desktop
+mail-forwardemail-net defined=forwardemail-desktop desktop=mail-forwardemail-net-AM.desktop
+mail2api defined=mail2api-desktop desktop=mail2api-AM.desktop
+mailaggregator-rs defined=mailaggregator desktop=mailaggregator-rs-AM.desktop
+mailboat defined=Mailboat desktop=mailboat-AM.desktop
+mailcraft defined=saint.dev.MailCraft desktop=saint.dev.MailCraft.desktop
+mailcraft-ucs defined=io.github.billsecond.mailcraft desktop=io.github.billsecond.mailcraft.desktop
+maildesk defined=maildesk desktop=maildesk-AM.desktop
+mailmanager defined=ccmtc-mail desktop=mailmanager-AM.desktop
+mailove defined=org.mailove.Mailove desktop=mailove-AM.desktop
+mailspring-linux defined=mailspring desktop=mailspring-linux-AM.desktop
+mailx defined=mailx-desktop desktop=mailx-AM.desktop
+mainbound defined=mainbound desktop=mainbound-AM.desktop
+maisim defined=maisim desktop=maisim-AM.desktop
+makagiga defined=org-makagiga-Main desktop=makagiga.desktop
+make-my-figure defined=MakeMyFigure desktop=make-my-figure-AM.desktop
+make-your-choice defined=io.github.crweul.MakeYourChoice desktop=io.github.crweul.MakeYourChoice.desktop
+maker-studio defined=maker-studio desktop=maker-studio-AM.desktop
+makhber defined=com.github.makhber.Makhber desktop=makhber-AM.desktop
+makoclient defined=mako-launcher desktop=mako-launcher.desktop
+makokaragenerator-app defined=makokara-generator desktop=makokara-generator.desktop
+makoureactor defined=io.github.myst6re.makoureactor desktop=makoureactor-AM.desktop
+makroplus defined=makroplus desktop=makroplus.desktop
+malfuture defined=malfuture desktop=malfuture-AM.desktop
+malgel defined=dev.malgel.Malgel desktop=dev.malgel.Malgel.desktop
+malhound defined=malhound desktop=malhound-AM.desktop
+malice defined=Malice desktop=malice-AM.desktop
+malware-analysis-asphdex defined=AsphDex desktop=AsphDex.desktop
+mamba defined=Mamba desktop=minimal-downloader.desktop
+mame defined=mame desktop=mame-AM.desktop
+mameuix defined=mameuix desktop=mameuix-AM.desktop
+managefreak defined=ManageFreak desktop=managefreak.desktop
+manager-io defined=Manager desktop=manager.desktop
+manbo-tts defined=manbo-tts desktop=manbo-tts-AM.desktop
+mandelbulber2 defined=mandelbulber2 desktop=mandelbulber2-AM.desktop
+manent defined=manent desktop=manent-AM.desktop
+manga-cleaner defined=manga-cleaner desktop=manga-cleaner-AM.desktop
+manga-reader defined=Manga Library desktop=manga-library.desktop
+manga-tui source=binary desktop=- class=manga-tui
+manga-typesetter defined=app desktop=Pear.desktop
+mangabox defined=MangaBox desktop=mangabox.desktop
+mangadesk source=binary desktop=- class=mangadesk
+mangajanaigui defined=mangajanai-gui desktop=mangajanaigui-AM.desktop
+mangal source=binary desktop=- class=mangal
+mangbandclient defined=mangclient desktop=mangbandclient-AM.desktop
+mango defined=mango desktop=mango-AM.desktop
+mangodisk defined=MangoDisk desktop=mangodisk-AM.desktop
+mangojuice defined=io.github.radiolamp.mangojuice desktop=mangojuice-AM.desktop
+mangoverlay defined=mangoverlay desktop=mangoverlay-AM.desktop
+maniadrive source=binary desktop=maniadrive-AM.desktop class=maniadrive
+manicule defined=manicule desktop=manicule-AM.desktop
+manim-blocks source=binary desktop=- class=manim-blocks
+mannager-source defined=net.tsuza.mannager desktop=net.tsuza.mannager.desktop
+manta defined=manta desktop=manta-AM.desktop
+mantpro defined=mantpro desktop=mantpro-AM.desktop
+map-matching-2 defined=map_matching_2 desktop=map-matching-2-AM.desktop
+map-to-glb defined=map-to-glb desktop=map-to-glb-AM.desktop
+mapeo defined=Mapeo desktop=mapeo-desktop.desktop
+mapiah source=binary desktop=- class=mapiah
+mapic defined=mapic desktop=mapic-AM.desktop
+maplateditor defined=MaplatEditor desktop=maplat-editor.desktop
+mapng defined=MapNG desktop=mapng-desktop.desktop
+mapollage defined=Mapollage desktop=mapollage-AM.desktop
+mapsetverifier defined=mapsetverifier desktop=mapsetverifier.desktop
+mapton defined=Mapton desktop=mapton-AM.desktop
+mapxr defined=mapxr desktop=mapxr-AM.desktop
+maratone defined=MARATONE desktop=io.github.yasneg616.maratone.desktop
+marchen-player defined=marchen desktop=marchen.desktop
+marea defined=marea desktop=marea.desktop
+marina defined=Marina desktop=marina.desktop
+mariokart64recomp defined=MarioKart64Recompiled desktop=mariokart64recomp-AM.desktop
+mariokartsupercircuitrecomp defined=MarioKartSuperCircuitRecomp desktop=mariokartsupercircuitrecomp-AM.desktop
+marionette defined=gg.puppetmaster.marionette-rune desktop=marionette-AM.desktop
+marix defined=Marix desktop=marix.desktop
+mark-bricks defined=mark-bricks desktop=mark-bricks-AM.desktop
+mark-mind defined=Mark Mind desktop=mind.desktop
+mark-o-down defined=mark_o_down desktop=mark-o-down-AM.desktop
+mark-shot defined=io.github.jswysnemc.MarkShot desktop=mark-shot-AM.desktop
+marka defined=marka desktop=marka-AM.desktop
+markd defined=Markd desktop=Markd.desktop
+markdown-cornell-notes defined=markdown-cornell-notes desktop=markdown-cornell-notes.desktop
+markdown-editor defined=md-editor desktop=markdown-editor-AM.desktop
+markdown-explorer defined=markdown-explorer desktop=markdown-explorer.desktop
+markdown-reader defined=app desktop=markdown-reader-AM.desktop
+markflowy defined=markflowy desktop=markflowy-AM.desktop
+marking defined=MarKing desktop=marking-AM.desktop
+markion defined=markion desktop=markion-AM.desktop
+markitdown-gui defined=MarkItDown desktop=markitdown-gui-AM.desktop
+markman defined=markman desktop=markman.desktop
+markmello defined=MarkMello desktop=markmello.desktop
+marknote defined=marknote desktop=marknote-AM.desktop
+markpad defined=Markpad desktop=markpad-AM.desktop
+markpdfdown-desktop defined=MarkPDFdown desktop=markpdfdown.desktop
+markra defined=markra desktop=markra-AM.desktop
+markright defined=app desktop=markright-AM.desktop
+marktext defined=marktext desktop=marktext.desktop
+markupcraft defined=markupcraft desktop=markupcraft-AM.desktop
+markus defined=Markus desktop=markus.desktop
+markview defined=markview desktop=markview-AM.desktop
+marky defined=marky desktop=marky-AM.desktop
+marlin defined=marlin desktop=marlin-AM.desktop
+marlin-conf defined=marlin-conf desktop=marlin-conf.desktop
+marqueelauncher defined=app.marqueelauncher.MarqueeLauncher desktop=app.marqueelauncher.MarqueeLauncher.desktop
+marrow defined=Marrow desktop=marrow.desktop
+mars-editor-app defined=mars-editor desktop=mars-editor-app-AM.desktop
+marstip defined=marstip desktop=marstip-AM.desktop
+martian defined=Martian-alpha desktop=martian.desktop
+marvel-champions-digital-game defined=marvel-champions desktop=marvel-champions-digital-game-AM.desktop
+marvel-ultimate-alliance defined=io.github.saulob.marvel-ultimate-alliance desktop=io.github.saulob.marvel-ultimate-alliance.desktop
+marvin defined=Marvin desktop=marvin.desktop
+masame defined=masame desktop=masame-AM.desktop
+maskit defined=Maskit desktop=maskit-AM.desktop
+mast defined=mast-desktop desktop=mast-AM.desktop
+master-pdf-editor defined=mpe5 desktop=master-pdf-editor-AM.desktop
+masterkey defined=com.gitlab.guillermop.MasterKey desktop=masterkey-AM.desktop
+mastervyrn defined=mastervyrn desktop=mastervyrn-AM.desktop
+mastra-desktop defined=MastraWork desktop=mastra-desktop.desktop
+mastui defined=mastui desktop=mastui-AM.desktop
+mate-calculator defined=mate-calc desktop=mate-calculator-AM.desktop
+mate-system-monitor defined=mate-system-monitor desktop=mate-system-monitor-AM.desktop
+material-viewer defined=materialviewer desktop=material-viewer-AM.desktop
+materialcraft defined=materialcraft desktop=materialcraft-AM.desktop
+materialfy defined=materialfy desktop=materialfy.desktop
+materialious defined=us.materialio.Materialious desktop=materialious.desktop
+materializr defined=Materializr desktop=materializr.desktop
+materialxplayground defined=MaterialX Playground desktop=materialx-playground-desktop.desktop
+mathcasv2 defined=mc-notebook desktop=mathcas.desktop
+mathcha-notebook defined=Mathcha Notebook desktop=math-notebook.desktop
+mathilda defined=mathilda desktop=mathilda-AM.desktop
+matjari source=binary desktop=- class=matjari
+matlivre defined=matlivre desktop=matlivre.desktop
+matm source=binary desktop=- class=matm
+matrix-duo source=binary desktop=- class=matrix-duo
+maud defined=maud desktop=maud-AM.desktop
+maui-sherpa defined=codes.redth.mauisherpa desktop=codes.redth.mauisherpa.desktop
+mawejs defined=mawejs desktop=mawejs.desktop
+maximafictionbookeditor defined=mfbe desktop=mfbe.desktop
+maximumtrainer-redux defined=maximumtrainer desktop=maximumtrainer-redux-AM.desktop
+maxvideoplayer defined=max-video-player desktop=maxvideoplayer-AM.desktop
+mayo defined="AppRun.wrapped", "Mayo" desktop=pro.fougue.mayo.desktop
+mazesolver defined=mazesolver desktop=mazesolver-AM.desktop
+mbcord defined=mbcord desktop=mbcord.desktop
+mbscada-rs defined=mbscada desktop=mbscada-rs-AM.desktop
+mc-gdk-launcher-gui defined=com.mc.gdk.launcher desktop=com.mc.gdk.launcher.desktop
+mc707-toolbox defined=MC707-101 Toolbox desktop=mc707-toolbox.desktop
+mced defined=Minecraft Config Editor desktop=minecraft-config-editor-desktop.desktop
+mcfly source=binary desktop=- class=mcfly
+mcp-desktop defined=desktop desktop=mcp-desktop-AM.desktop
+mcp-manager defined=brightwing-mcp-manager desktop=mcp-manager-AM.desktop
+mcp-mux defined=McpMux desktop=mcp-mux-AM.desktop
+mcp-ssh-manager defined=SSH Manager desktop=ssh-manager-desktop.desktop
+mcpanel defined=mcpanel desktop=mcpanel-AM.desktop
+mcpelauncher defined=mcpelauncher-ui-qt desktop=mcpelauncher-AM.desktop
+mcpelauncher-manifest defined=mcpelauncher-ui-qt desktop=mcpelauncher-manifest-AM.desktop
+mcpodcast defined=McPodcast desktop=mcpodcast.desktop
+mcpx defined=mcpx desktop=mcpx-desktop.desktop
+md-editor defined=md-editor desktop=md-editor-AM.desktop
+md-reader defined=md-reader desktop=md-reader-AM.desktop
+md-viewer defined=MD Viewer desktop=md-viewer.desktop
+md3l defined=MD3L desktop=md3l-AM.desktop
+mdcat source=binary desktop=- class=mdcat
+mdcz defined=MDCz desktop=mdcz.desktop
+mdhero defined=mdhero desktop=mdhero-AM.desktop
+mdict-editor source=binary desktop=- class=mdict-editor
+mdl defined=MDL desktop=mdl.desktop
+mdpad defined=MDPad desktop=mdpad-AM.desktop
+mdsilo-app defined=mdsilo desktop=mdsilo-app-AM.desktop
+mdview defined=Markdown Viewer desktop=mdview.desktop
+mdzip-studio defined=MDZip Studio desktop=mdzip-studio.desktop
+measur defined=MEASUR desktop=MEASUR.desktop
+measurelab defined=audio-tools desktop=measurelab-AM.desktop
+mechbox defined=MechBox desktop=mechbox.desktop
+mechcommander-re defined=mcg desktop=mechcommander-re-AM.desktop
+mechtype defined=mech-type desktop=mechtype-AM.desktop
+mechvibes defined=mechvibes desktop=mechvibes-AM.desktop
+medaltv defined=medaltv-linux desktop=medaltv-AM.desktop
+media-downloader defined=media-downloader desktop=media-downloader-AM.desktop
+media-dupes defined=media-dupes desktop=media-dupes.desktop
+media-hoarder defined=Media Hoarder desktop=media-hoarder.desktop
+media-sort defined=MediaSort desktop=MediaSort.desktop
+media-toolbox defined=Media Toolbox desktop=media-toolbox.desktop
+mediachips defined=MediaChips desktop=mediachips.desktop
+mediacompresshub defined=压缩坞 desktop=media-compress-hub.desktop
+mediaelch defined=MediaElch desktop=mediaelch-AM.desktop
+mediaflick-desktop defined=io.github.phob.MediaFlickDesktop desktop=io.github.phob.MediaFlickDesktop.desktop
+mediaharbor defined=mediaharbor desktop=mediaharbor-AM.desktop
+medialyze defined=MediaLyze desktop=medialyze-desktop.desktop
+mediathek-plus defined=mediathek-extractor desktop=mediathek-plus-AM.desktop
+mediathekview defined=mediathek-Main desktop=de.mediathekview.MediathekView.desktop
+mediatidy defined=MediaTidy desktop=mediatidy-AM.desktop
+mednafen defined=mednafen desktop=mednafen-AM.desktop
+medusa-clip defined=Medusa Clip desktop=medusaclip-desktop.desktop
+medusa-pos defined=medusa-pos desktop=medusa-pos-AM.desktop
+meduza-music defined=meduza-music desktop=org.meduzamusic.MeduzaMusic.desktop
+meetmind defined=meetmind desktop=meetmind.desktop
+megacubo defined=Megacubo desktop=megacubo.desktop
+megaglest defined=megaglest desktop=megaglest-AM.desktop
+megaman64recomp defined=MegaMan64Recompiled desktop=megaman64recomp-AM.desktop
+megamanx4recomp defined=io.github.mstan.MegaManX4Recomp desktop=megamanx4recomp-AM.desktop
+megamanx5recomp defined=io.github.mstan.MegaManX5Recomp desktop=megamanx5recomp-AM.desktop
+megamanxsnesrecomp defined=megamanx desktop=megamanxsnesrecomp-AM.desktop
+meganimus defined=io.github.kyuyrii.meganimus desktop=io.github.kyuyrii.meganimus.desktop
+megawhisper defined=io.github.dxvsi.megawhisper desktop=megawhisper-AM.desktop
+meguri defined=Meguri desktop=meguri.desktop
+meiro defined=meiro desktop=meiro.desktop
+meitouclient defined=MeitouLauncher desktop=MeitouLauncher.desktop
+meka-studio defined=meka-studio-desktop desktop=meka-studio-AM.desktop
+meld-rs defined=org.gnome.meld-rs desktop=meld-rs-AM.desktop
+melee-pc defined=melee desktop=melee-pc-AM.desktop
+melia-app defined=melia desktop=Melia.desktop
+mellowplayer defined=MellowPlayer desktop=mellowplayer.desktop
+melocoton defined=melocoton desktop=melocoton-AM.desktop
+melodex-music defined=melodex desktop=melodex-music-AM.desktop
+melodia defined=io.github.kenansalar.Tunebirch desktop=io.github.kenansalar.Tunebirch.desktop
+melodie defined=Mélodie desktop=melodie.desktop
+melomaniac defined=Melomaniac desktop=melomaniac.desktop
+melonds defined=net.kuribo64.melonDS desktop=melonds-AM.desktop
+melonmix defined=com.vitormm.MelonMix desktop=melonmix-AM.desktop
+mem defined=mem desktop=mem-AM.desktop
+memeity defined=memeity desktop=memeity-AM.desktop
+memento defined=memento desktop=memento-AM.desktop
+memez defined=memez desktop=memez.desktop
+memo defined=Memo desktop=memo-AM.desktop
+memocash defined=Memo desktop=Memo.desktop
+memocast defined=Memocast desktop=cn.memocast.app.desktop
+memoir defined=memoir desktop=memoir-AM.desktop
+memoria defined=Memoria desktop=memoria.desktop
+memory-card defined=memory-card desktop=memory-card-AM.desktop
+memory-forge-rs defined=memory-forge desktop=memory-forge-rs-AM.desktop
+memory-fort defined=MemoryFort desktop=memory-fort.desktop
+memorycheck defined=memory-check desktop=memorycheck-AM.desktop
+memoryport defined=uc-tauri desktop=memoryport-AM.desktop
+memospot defined=memospot desktop=memospot-AM.desktop
+memosync defined=memosync desktop=memosync.desktop
+memoto defined=MeMoTo desktop=memoto-AM.desktop
+memry defined=memrynote desktop=memrynote.desktop
+memrylab defined=memory-palace desktop=memrylab-AM.desktop
+memv defined=mv-app desktop=memv-AM.desktop
+mendeley defined=Mendeley Reference Manager desktop=mendeley-reference-manager.desktop
+menyoki source=binary desktop=- class=menyoki
+meow-sql defined=meowsql desktop=meow-sql-AM.desktop
+meowc defined=com.miaomiaowux.app desktop=meowx.desktop
+merakcode defined=merakcode-desktop desktop=merakcode-desktop.desktop
+mercek defined=Mercek desktop=mercek-AM.desktop
+mercury defined=org.rhizomatica.mercury desktop=mercury-AM.desktop
+mercurygram defined=Mercurygram desktop=mercurygram-AM.desktop
+merframe defined=merframe desktop=merframe-AM.desktop
+mergeon defined=io.github.spilveru.Mergeon desktop=io.github.spilveru.Mergeon.desktop
+mergers defined=mergers desktop=mergers-AM.desktop
+mergev defined=mergev desktop=mergev-AM.desktop
+meridian defined=Meridian desktop=meridian.desktop
+meridian-browser defined=Meridian desktop=meridian-browser.desktop
+mermarkeditor defined=mdreader desktop=mermarkeditor-AM.desktop
+meron defined=jp.nonbili.meron.standalone desktop=meron-AM.desktop
+meru defined=Meru desktop=meru.desktop
+mes-outils defined=mes-outils desktop=mes-outils.desktop
+mesa defined=env desktop=mesa-AM.desktop
+mesh-client defined=mesh-client desktop=mesh-client.desktop
+mesh-ui defined=Mesh UI desktop=mesh-ui.desktop
+meshchatx defined=com.meshchatx.app desktop=meshchatx-desktop.desktop
+meshcoat defined=MeshCoat desktop=meshcoat.desktop
+meshcommunityplanner defined=mesh-community-planner desktop=meshcommunityplanner-AM.desktop
+meshcore-open defined=com.meshcore.meshcore_open desktop=meshcore-open-AM.desktop
+meshcore-open-tak defined=meshcore-open-tak desktop=meshcore-open-tak-AM.desktop
+meshcraft defined=meshcraft desktop=meshcraft-AM.desktop
+mesheditor defined=Mesh Editor desktop=mesheditor.desktop
+meshinspector defined=MeshInspector desktop=meshinspector-AM.desktop
+meshlab defined=meshlab desktop=meshlab-AM.desktop
+meshmill defined=undefined desktop=meshmill.desktop
+meshshift defined=MeshShift desktop=meshshift.desktop
+meshsync defined=meshsync desktop=meshsync.desktop
+meshtalk defined=meshtalk-desktop desktop=meshtalk-AM.desktop
+meshtastic defined=meshtastic-desktop desktop=meshtastic-AM.desktop
+meshtastic-plus defined=meshplus desktop=meshplus.desktop
+meshtastic-visualizer defined=meshtastic_visualizer desktop=meshtastic-visualizer-AM.desktop
+messenger defined=viewdock-messenger-next desktop=messenger-AM.desktop
+messenger-desktop-client-unofficial defined=Messenger Desktop (Unofficial) desktop=messenger-desktop-unofficial.desktop
+meta-grabber defined=Meta Grabber desktop=meta-grabber.desktop
+metabuli-app defined=Metabuli App desktop=metabuli-app.desktop
+metaclean defined=metaclean desktop=metaclean-AM.desktop
+metacubexd defined=metacubexd desktop=metacubexd.desktop
+metadata-cleaner source=binary desktop=- class=metadata-cleaner
+metadatazero defined=metadatazero desktop=metadatazero-AM.desktop
+metafold defined=MetaFold desktop=metafold.desktop
+metagrid defined=metagrid desktop=metagrid-AM.desktop
+meterm defined=meterm desktop=meterm-AM.desktop
+metermaid defined=metermaid desktop=metermaid-AM.desktop
+metis defined=metis-docs-gui desktop=metis-AM.desktop
+metismesh-hq defined=metis-mesh-hq desktop=metis-mesh-hq.desktop
+metrik defined=metrik desktop=metrik-AM.desktop
+metrofuse defined=MetroFuse desktop=metrofuse.desktop
+metroid-dread-recomp defined=MetroidDread desktop=metroid-dread.desktop
+metroidprimehuntersrecomp defined=MetroidPrimeHuntersRecomp desktop=metroidprimehuntersrecomp-AM.desktop
+metrolist defined=com.metrolist.desktop desktop=metrolist-AM.desktop
+metrozero defined=MetroZero desktop=metrozero.desktop
+meuxe defined=meuxe-desktop desktop=meuxe-AM.desktop
+mewtion defined=dev.mewtion.Overlay desktop=mewtion-AM.desktop
+mezzotint defined=io.github.TerrorSquad.Mezzotint desktop=mezzotint-AM.desktop
+mgba defined=mGBA desktop=mgba-AM.desktop
+mgp-vn-tool defined=mgp-vn-tool desktop=mgp-vn-tool-AM.desktop
+mgs-snakes defined=mgs-snakes desktop=mgs-snakes-AM.desktop
+mgsone-recomp defined=MGSRecomp desktop=io.github.mgsrecomp.MGSRecomp.desktop
+mgzon-cli defined=MGZON GUI desktop=mgzon-gui.desktop
+mhgu-definitive-edition defined=mhgu-de-installer desktop=mhgu-de-installer.desktop
+mhgu-save-editor defined=mhgu-save-editor desktop=mhgu-save-editor.desktop
+mhywarp defined=MHYWarp desktop=mhywarp.desktop
+miaogu-notepad defined=miaogu-notepad desktop=miaogu-notepad-AM.desktop
+miaominal defined=miaominal desktop=miaominal-AM.desktop
+miaz defined=io.github.t00m.MiAZ desktop=miaz-AM.desktop
+mica-slicer defined=mica-slicer desktop=mica-slicer.desktop
+michoplay defined=michoplay desktop=michoplay-AM.desktop
+micky defined=Micky desktop=micky.desktop
+microbot-launcher defined=Microbot Launcher desktop=microbot-launcher.desktop
+microbrowser defined=microbrowser desktop=microbrowser.desktop
+microemacs defined=jme desktop=microemacs-AM.desktop
+micropad defined=µPad desktop=micropad.desktop
+micropolis defined=micropolisj-Micropolis desktop=io.github.dheid.micropolis.desktop
+microsoft-edge defined=microsoft-edge desktop=microsoft-edge.desktop
+microsoft-edge-beta defined=microsoft-edge-beta desktop=microsoft-edge-beta.desktop
+microsoft-edge-dev defined=microsoft-edge-dev desktop=microsoft-edge-dev.desktop
+microtpct defined=MicroTPCT desktop=microtpct-AM.desktop
+micser defined=Micser desktop=Micser.desktop
+middle-earth-player defined=Middle-Earth Player desktop=middle-earth-player.desktop
+midi-captain-max defined=config-editor desktop=midi-captain-max-AM.desktop
+midnight-club-3-redub defined=mcdub3remix desktop=io.github.dea7hsmiless.ReDUB.desktop
+midori defined=midori desktop=midori.desktop
+midori-vpn-desktop defined=midorivpn-desktop desktop=midori-vpn-desktop-AM.desktop
+miesimulatorgui defined=MieSimulatorGUI desktop=miesimulatorgui-AM.desktop
+miga defined=miga-app desktop=miga-AM.desktop
+mightymike defined=mightymike desktop=mightymike-AM.desktop
+mignon-ui defined=mignon-ui desktop=mignon-ui-AM.desktop
+migu defined=Migu desktop=migu.desktop
+migurdex defined=migurdex desktop=migurdex-AM.desktop
+mihrab defined=Mihrab desktop=mihrab.desktop
+mikrotitan defined=janas-studio desktop=mikrotitan-AM.desktop
+milagre defined=milagre desktop=milagre.desktop
+milkdown-editor defined=milkdown-editor desktop=milkdown-editor-AM.desktop
+milkytracker defined=milkytracker desktop=milkytracker-AM.desktop
+mimi defined=mimi desktop=mimi-AM.desktop
+mimic-flow defined=Mimic Flow desktop=mimic-flow.desktop
+mimick defined=dev.nicx.mimick desktop=dev.nicx.mimick.desktop
+mimo-studio defined=MiMo Studio desktop=mimo-studio.desktop
+mimvox defined=mimvox desktop=mimvox-AM.desktop
+mind-cleaner defined=mind-cleaner desktop=mind-cleaner-AM.desktop
+mindflock defined=MindFlock desktop=mindflock-desktop.desktop
+mindflow defined=MindFlow desktop=mindflow.desktop
+mindgraph-notes defined=MindGraph Notes desktop=mindgraph-notes.desktop
+mindmapp defined=Mindmapp desktop=mindmapp.desktop
+mindmapvault-foss defined=MindMapVault-foss desktop=mindmapvault-foss-AM.desktop
+mindnotes-pro defined=mindnotes-pro desktop=mindnotes-pro.desktop
+mindroom-chat defined=mindroom-chat desktop=mindroom-chat.desktop
+mine-craft.io defined=io.mine-craft.App desktop=mine-craft.io.desktop
