@@ -10951,6 +10951,8 @@ vi-ime defined=vi-im desktop=vi-ime-AM.desktop
 via defined=VIA desktop=via-nativia.desktop
 via-desktop source=binary desktop=via-desktop-AM.desktop class=via-desktop
 vial defined=Vial desktop=vial-AM.desktop
+vibe-assistant defined=hivedock desktop=vibe-assistant-AM.desktop
+vibe-desktop defined=le-chat-desktop desktop=vibe.desktop
 vibe-pet defined=Vibe Pet desktop=vibe-pet.desktop
 vibe-shot defined=vibeshot desktop=vibeshot.desktop
 vibe-station defined=vibe-station-desktop desktop=vibe-station-AM.desktop
@@ -11410,6 +11412,24 @@ wispr-flow-linux defined=Wispr Flow desktop=ai.wisprflow.WisprFlow.desktop
 wispterm source=binary desktop=- class=wispterm
 witch-time defined=witch-time desktop=witch-time-AM.desktop
 wives defined=wives desktop=wives-AM.desktop
+wivrn defined=io.github.wivrn.wivrn desktop=wivrn-AM.desktop
+wizardry-1-cht defined=wizardry-cht desktop=wizardry-1-cht-AM.desktop
+wizestream defined=WizeStream Desktop desktop=WizeStream Desktop.desktop
+wiznoteplus defined=WizNotePlus desktop=wiznote.desktop
+wj-markdown-editor defined=wj-markdown-editor desktop=wj-markdown-editor.desktop
+wkp source=binary desktop=- class=wkp
+wlapse defined=wlapse desktop=wlapse-AM.desktop
+wled-gui defined=WLED desktop=wled-gui.desktop
+wled-toy defined=wledtoy desktop=wled-toy-AM.desktop
+wlib defined=wlib desktop=wlib-AM.desktop
+wljs-notebook defined=wljs-notebook desktop=wljs-notebook.desktop
+wmap defined=wmap desktop=wmap-AM.desktop
+wmimo defined=wmimo desktop=wmimo-AM.desktop
+wmux defined=wmux desktop=wmux-AM.desktop
+wnr defined=wnr desktop=wnr.desktop
+woeusb-ng defined=woeusb-ng desktop=woeusb-ng-AM.desktop
+woke defined=woke desktop=woke-AM.desktop
+wolai defined=wolai desktop=wolai.desktop
 wondershot defined=wondershot desktop=wondershot-AM.desktop
 wondersuite-ai-bug-bounty defined=wondersuite desktop=wondersuite-ai-bug-bounty-AM.desktop
 wonderwall defined=WonderWall desktop=wonderwall-AM.desktop

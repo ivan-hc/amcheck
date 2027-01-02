@@ -2142,6 +2142,9 @@ wireferry opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 wireframesketcher opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 wireskein opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 wiretrace opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
+wivrn opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-
+wlapse opengl=no vulkan=no opengl_missing=- vulkan_missing=-
+woeusb-ng opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 wondershot opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
 woof-doom opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 woohoo-flight-school opengl=no vulkan=no opengl_missing=- vulkan_missing=-
