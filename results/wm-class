@@ -577,6 +577,7 @@ archisteamfarm source=binary desktop=archisteamfarm-AM.desktop class=archisteamf
 archiveweb.page defined=ArchiveWeb.page desktop=ArchiveWeb.page.desktop
 archr-flasher defined=archr-flasher desktop=archr-flasher-AM.desktop
 archtoys defined=archtoys desktop=archtoys.desktop
+ardia defined=ardia desktop=ardia.desktop
 ardudeck defined=ArduDeck desktop=ardudeck.desktop
 arduino-ide defined=Arduino IDE desktop=arduino-ide.desktop
 arduinoeditor defined=ArduinoEditor desktop=arduinoeditor-AM.desktop
@@ -1050,6 +1051,7 @@ birdfont defined=birdfont desktop=birdfont.desktop
 birdman64 defined=birdman64 desktop=birdman64.desktop
 birdnet-analyzer defined=BirdNET-Analyzer-GUI desktop=birdnet-analyzer.desktop
 birds-kitchen defined=Birds Kitchen desktop=birdskitchen.desktop
+birdy-wants-crisps defined=Birdy desktop=birdy-wants-crisps-AM.desktop
 bit defined=bit desktop=bit-AM.desktop
 bitbox-wallet defined=bitbox desktop=bitbox-wallet-AM.desktop
 bitchord-x defined=com-music-bitchord-desktop-MainKt desktop=bitchord.desktop
@@ -1422,6 +1424,7 @@ castdeck-local defined=castdeck desktop=castdeck-local-AM.desktop
 casterr defined=Casterr desktop=casterr.desktop
 castersoundboard defined=io.github.covarianttensor.CasterSoundboard desktop=castersoundboard-AM.desktop
 castle defined=Castle desktop=Castle.desktop
+cat-a-shooter source=binary desktop=cat-a-shooter-handler-AM.desktop class=cat-a-shooter
 cat-pad defined=cat-pad desktop=cat-pad.desktop
 cataclysm-tlg defined=cataclysm-tlg-tiles desktop=cataclysm-tlg-AM.desktop
 catacombgl defined=CatacombGL desktop=catacombgl-AM.desktop

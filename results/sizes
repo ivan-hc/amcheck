@@ -577,6 +577,7 @@ archisteamfarm dload=18856918 install=46961958 appimage=no ai_file=- ai_bytes=- 
 archiveweb.page dload=130071556 install=- appimage=yes ai_file=archiveweb.page ai_bytes=130071556 fuse2=no kind=AppImage
 archr-flasher dload=87804408 install=- appimage=yes ai_file=archr-flasher ai_bytes=87804408 fuse2=no kind=AppImage
 archtoys dload=15485432 install=- appimage=yes ai_file=archtoys ai_bytes=15485432 fuse2=no kind=AppImage
+ardia dload=254093816 install=- appimage=yes ai_file=ardia ai_bytes=254093816 fuse2=no kind=AppImage
 ardudeck dload=258583532 install=- appimage=yes ai_file=ardudeck.real ai_bytes=258583532 fuse2=yes kind=AppImage
 arduino-ide dload=205407957 install=- appimage=yes ai_file=arduino-ide.real ai_bytes=205407957 fuse2=yes kind=AppImage
 arduinoeditor dload=93592056 install=- appimage=yes ai_file=arduinoeditor ai_bytes=93592056 fuse2=no kind=AppImage
@@ -1050,6 +1051,7 @@ birdfont dload=50042048 install=- appimage=yes ai_file=birdfont.real ai_bytes=50
 birdman64 dload=82495992 install=- appimage=yes ai_file=birdman64 ai_bytes=82495992 fuse2=no kind=AppImage
 birdnet-analyzer dload=1140529656 install=- appimage=yes ai_file=birdnet-analyzer ai_bytes=1140529656 fuse2=no kind=AppImage
 birds-kitchen dload=235703379 install=- appimage=yes ai_file=birds-kitchen.real ai_bytes=235703379 fuse2=yes kind=AppImage
+birdy-wants-crisps dload=69052920 install=- appimage=yes ai_file=birdy-wants-crisps ai_bytes=69052920 fuse2=no kind=AppImage
 bit dload=94902776 install=- appimage=yes ai_file=bit ai_bytes=94902776 fuse2=no kind=AppImage
 bitbox-wallet dload=210674880 install=- appimage=yes ai_file=bitbox-wallet.real ai_bytes=210674880 fuse2=yes kind=AppImage
 bitchord-x dload=328284664 install=- appimage=yes ai_file=bitchord-x ai_bytes=328284664 fuse2=no kind=AppImage
@@ -1422,6 +1424,7 @@ castdeck-local dload=287309824 install=- appimage=yes ai_file=castdeck-local ai_
 casterr dload=111655120 install=- appimage=yes ai_file=casterr.real ai_bytes=111655120 fuse2=yes kind=AppImage
 castersoundboard dload=140442104 install=- appimage=yes ai_file=castersoundboard ai_bytes=140442104 fuse2=no kind=AppImage
 castle dload=45697528 install=- appimage=yes ai_file=castle ai_bytes=45697528 fuse2=no kind=AppImage
+cat-a-shooter dload=10557944 install=- appimage=yes ai_file=cat-a-shooter ai_bytes=10557944 fuse2=no kind=AppImage
 cat-pad dload=128889873 install=- appimage=yes ai_file=cat-pad.real ai_bytes=128889873 fuse2=yes kind=AppImage
 cataclysm-tlg dload=49363138 install=- appimage=yes ai_file=cataclysm-tlg ai_bytes=49363138 fuse2=no kind=AppImage
 catacombgl dload=18277454 install=- appimage=yes ai_file=catacombgl ai_bytes=18277454 fuse2=no kind=AppImage

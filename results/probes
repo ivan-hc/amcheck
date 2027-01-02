@@ -232,6 +232,7 @@ carton opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 cartridges opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 casm opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 castdeck-local opengl=no vulkan=no opengl_missing=- vulkan_missing=-
+cat-a-shooter opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 cataclysm-tlg opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 catacombgl opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 catapult opengl=no vulkan=no opengl_missing=- vulkan_missing=-
